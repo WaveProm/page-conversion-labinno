@@ -29,8 +29,9 @@ export default function BgSection({
         ) : (
           <img src={bg} alt="" className={`${fitClass} w-full h-full`} />
         )}
+        {/* Overlay seulement sur desktop */}
         <div
-          className="absolute inset-0 bg-black"
+          className="absolute inset-0 bg-black lg:block hidden"
           style={{ opacity: overlayOpacity }}
         />
       </div>
