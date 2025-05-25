@@ -1,0 +1,43 @@
+export default function BgSection({
+  bg,
+  overlayOpacity = 0.5,
+  children,
+  className = "",
+  type = "image",
+  objectFit = "cover",
+}) {
+  const fitClass =
+    objectFit === "contain"
+      ? "object-contain"
+      : objectFit === "cover"
+      ? "object-cover"
+      : "object-cover";
+
+  return (
+    <section
+      className={`relative w-full h-auto lg:min-h-screen flex flex-col justify-start lg:justify-center ${className}`}
+    >
+      <div className="relative w-full h-auto lg:absolute lg:inset-0 lg:h-full z-0">
+        {type === "video" ? (
+          <video
+            src={bg}
+            autoPlay
+            muted
+            loop
+            className={`${fitClass} w-full h-full`}
+          />
+        ) : (
+          <img src={bg} alt="" className={`${fitClass} w-full h-full`} />
+        )}
+        <div
+          className="absolute inset-0 bg-black"
+          style={{ opacity: overlayOpacity }}
+        />
+      </div>
+
+      <div className="relative z-10 h-auto flex items-start lg:items-center justify-start p-8 pt-12 text-black lg:text-white lg:pl-24">
+        <div className="w-full lg:max-w-[50%]">{children}</div>
+      </div>
+    </section>
+  );
+}
