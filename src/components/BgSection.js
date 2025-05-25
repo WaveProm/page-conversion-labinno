@@ -15,7 +15,7 @@ export default function BgSection({
 
   return (
     <section
-      className={`relative w-full h-auto lg:min-h-screen flex flex-col justify-start lg:justify-center ${className}`}
+      className={`relative w-full h-auto lg:min-h-screen flex flex-col justify-start lg:justify-center lg:mb-0 mb-32 ${className}`}
     >
       <div className="relative w-full h-auto lg:absolute lg:inset-0 lg:h-full z-0">
         {type === "video" ? (
@@ -27,7 +27,11 @@ export default function BgSection({
             className={`${fitClass} w-full h-full`}
           />
         ) : (
-          <img src={bg} alt="" className={`${fitClass} w-full h-full`} />
+          <img
+            src={bg}
+            alt=""
+            className={`${fitClass} w-full h-full max-h-[50vh] md:max-h-[50vh] lg:max-h-full`}
+          />
         )}
         {/* Overlay seulement sur desktop */}
         <div
@@ -36,7 +40,7 @@ export default function BgSection({
         />
       </div>
 
-      <div className="relative z-10 h-auto flex items-start lg:items-center justify-start p-8 pt-12 text-black lg:text-white lg:pl-24">
+      <div className="relative z-10 h-auto flex items-start lg:items-center justify-start p-8 pt-12 text-gray-400 lg:text-white lg:pl-24">
         <div className="w-full lg:max-w-[50%]">{children}</div>
       </div>
     </section>

@@ -12,35 +12,22 @@ export default function Main() {
         className="text-white"
       >
         <div>
-          <h1 className="text-4xl font-bold">Élevez vos standards</h1>
-          <p className="mt-4">
-            Une rénovation pensée pour durer, pilotée avec précision.
-          </p>
-          <p>
-            Contrary to popular belief, Lorem Ipsum is not simply random text.
-            It has roots in a piece of classical Latin literature from 45 BC,
-            making it over 2000 years old. Richard McClintock, a Latin professor
-            at Hampden-Sydney College in Virginia, looked up one of the more
-            obscure Latin words, consectetur, from a Lorem Ipsum passage, and
-            going through the cites of the word in classical literature,
-            discovered the undoubtable source. Lorem Ipsum comes from sections
-            1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes
-            of Good and Evil) by Cicero, written in 45 BC. This book is a
-            treatise on the theory of ethics, very popular during the
-            Renaissance. The first line of Lorem Ipsum, "Lorem ipsum dolor sit
-            amet..", comes from a line in section 1.10.32. The standard chunk of
-            Lorem Ipsum used since the 1500s is reproduced below for those
-            interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et
-            Malorum" by Cicero are also reproduced in their exact original form,
-            accompanied by English versions from the 1914 translation by H.
-            Rackham.
+          <h1 className="font-bold text-4xl">
+            Il y a des instants que l’on ne partage pas.
+          </h1>
+          <h1 className="font-bold text-4xl">
+            Des projets que l’on ne raconte qu’à voix basse.
+          </h1>
+          <p className="mt-4 text-xl max-w-xl">
+            Si vous êtes ici, peut-être que ce moment vous est arrivé.
           </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA>Obtenez un devis offert</CTA>
-            <CTA>Appelez directement</CTA>
+            <CTA>Entrer en relation confidentielle</CTA>
           </div>
+          <small>*Sans engagement, à votre rythme</small>
         </div>
       </BgSection>
+
       <BgSection
         bg="lake-geneva.mp4"
         overlayOpacity={0.66}
@@ -48,35 +35,23 @@ export default function Main() {
         className="text-white"
       >
         <div>
-          <h1 className="text-4xl font-bold">Élevez vos standards</h1>
-          <p className="mt-4">
-            Une rénovation pensée pour durer, pilotée avec précision.
+          <h1 className="font-bold text-3xl">
+            Ce que vous ressentez est juste
+          </h1>
+          <p className="mt-4 max-w-xl">
+            L’excitation. Le doute. L’envie de ne pas se tromper. Vous êtes à ce
+            moment rare où l’intuition rencontre la décision.
           </p>
-          <p>
-            Contrary to popular belief, Lorem Ipsum is not simply random text.
-            It has roots in a piece of classical Latin literature from 45 BC,
-            making it over 2000 years old. Richard McClintock, a Latin professor
-            at Hampden-Sydney College in Virginia, looked up one of the more
-            obscure Latin words, consectetur, from a Lorem Ipsum passage, and
-            going through the cites of the word in classical literature,
-            discovered the undoubtable source. Lorem Ipsum comes from sections
-            1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes
-            of Good and Evil) by Cicero, written in 45 BC. This book is a
-            treatise on the theory of ethics, very popular during the
-            Renaissance. The first line of Lorem Ipsum, "Lorem ipsum dolor sit
-            amet..", comes from a line in section 1.10.32. The standard chunk of
-            Lorem Ipsum used since the 1500s is reproduced below for those
-            interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et
-            Malorum" by Cicero are also reproduced in their exact original form,
-            accompanied by English versions from the 1914 translation by H.
-            Rackham.
+          <p className="mt-2">
+            Ce que vous allez créer ne servira pas qu’à vivre. Il portera votre
+            empreinte.
           </p>
-          <div className="flex flex-row gap-2 my-4">
-            <CTA>Obtenez un devis offert</CTA>
-            <CTA>Appelez directement</CTA>
-          </div>
+          <p className="mt-2 italic">
+            &mdash; Il deviendra une part de votre héritage.
+          </p>
         </div>
       </BgSection>
+
       <BgSection
         bg="HH.png"
         overlayOpacity={0.55}
@@ -85,43 +60,52 @@ export default function Main() {
         className="text-white"
       >
         <div>
-          <h1 className="text-4xl font-bold">Élevez vos standards</h1>
-
-          <p className="pl-4 border-l-4 border-[#b7985d] text-sm italic lg:text-white/90 mt-4">
-            Contrary to popular belief, Lorem Ipsum is not simply random text.
-            It has roots in a piece of classical Latin literature from 45 BC,
-            making it over 2000 years old. Richard McClintock, a Latin professor
-            at Hampden-Sydney College in Virginia, looked up one of the more...
+          <h1 className="font-bold text-3xl">
+            Une expertise bien au-delà de la construction
+          </h1>
+          <p className="mt-4">
+            Nous limitons volontairement le nombre de projets.
           </p>
-
+          <p>Car ici, il n’est pas question de rapidité. Ni de standard.</p>
+          <p>Mais d’une œuvre privée, pensée pour durer.</p>
+          <p
+            className="pl-4 border-l-4 border-[#d2ba86]
+ text-sm italic lg:text-white/90 my-10"
+          >
+            Ce que vous entreprenez n’est pas un chantier. C’est une décision
+            intime. Un passage. Un instant où l’on ne fait pas que bâtir des
+            murs — on dessine un avenir.
+          </p>
           <div className="flex flex-row gap-2 my-4">
             <CTA>Obtenez un devis offert</CTA>
             <CTA>Appelez directement</CTA>
           </div>
         </div>
       </BgSection>
+
       <BgSection
         overlayOpacity={0}
         type="image"
         objectFit="contain"
-        className="text-white"
+        className="text-black"
       >
         <div>
-          <h1 className="text-4xl font-bold">Élevez vos standards</h1>
-
-          <p className="text-black mt-4">
-            Contrary to popular belief, Lorem Ipsum is not simply random text.
-            It has roots in a piece of classical Latin literature from 45 BC,
-            making it over 2000 years old. Richard McClintock, a Latin professor
-            at Hampden-Sydney College in Virginia, looked up one of the more...
+          <h1 className="font-bold text-3xl">Ce lieu n’existe pas encore</h1>
+          <p className="text-gray-400 mt-4 max-w-xl">
+            Mais vous en portez déjà la forme. Un espace pour vous. Pour aimer.
+            Pour accueillir. Pour laisser une trace.
           </p>
-
+          <p className=" text-gray-400 mt-2">
+            Ce que vous entreprenez aujourd’hui n’est pas un projet. C’est une
+            œuvre personnelle. Un ancrage. Peut-être même un héritage.
+          </p>
           <div className="flex flex-row gap-2 my-4">
             <CTA>Obtenez un devis offert</CTA>
             <CTA>Appelez directement</CTA>
           </div>
         </div>
       </BgSection>
+
       <BgSection
         bg="birds.mp4"
         overlayOpacity={0.55}
@@ -130,21 +114,21 @@ export default function Main() {
         className="text-white"
       >
         <div>
-          <h1 className="text-4xl font-bold">Passez à l'action. Aujourd'hui ou demain.</h1>
-
-          <p>
-            Contrary to popular belief, Lorem Ipsum is not simply random text.
-            It has roots in a piece of classical Latin literature from 45 BC,
-            making it over 2000 years old. Richard McClintock, a Latin professor
-            at Hampden-Sydney College in Virginia, looked up one of the more...
+          <h1 className="font-bold text-3xl">
+            Une rencontre. Rien de plus. Rien de moins.
+          </h1>
+          <p className="mt-4 max-w-xl">
+            Si ces mots résonnent, alors la suite se fera naturellement.
           </p>
-
+          <p className="mt-2">
+            Une voix. Un regard. Un moment vrai, sans engagement.
+          </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA>Obtenez un devis offert</CTA>
-            <CTA>Appelez directement</CTA>
+            <CTA>Entrer en relation confidentielle</CTA>
           </div>
         </div>
       </BgSection>
+
       <CAL />
     </main>
   );
