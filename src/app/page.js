@@ -28,7 +28,14 @@ export default function Main() {
             réservant votre consultation offerte en 30 secondes.
           </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA href="tel:+41766359652">Appelez directement</CTA>
+            <CTA
+              onClick={() => {
+                const el = document.getElementById("calendrier");
+                if (el) el.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Je réserve ma consultation offerte
+            </CTA>
           </div>
           <small>*Rapide et sans engagement</small>
           <h1 className="font-bold text-4xl mt-2 italic">
@@ -111,10 +118,10 @@ export default function Main() {
                 if (el) el.scrollIntoView({ behavior: "smooth" });
               }}
             >
-              Réserver un appel
+              Je réserve ma consultation offerte
             </CTA>
 
-            <CTA href="tel:+41766359652">Appelez directement</CTA>
+            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
           </div>
         </div>
       </BgSection>
@@ -166,10 +173,10 @@ export default function Main() {
                 if (el) el.scrollIntoView({ behavior: "smooth" });
               }}
             >
-              Réserver un appel
+              Je réserve ma consultation offerte
             </CTA>
 
-            <CTA href="tel:+41766359652">Appelez directement</CTA>
+            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
           </div>
         </div>
       </BgSection>
@@ -233,8 +240,10 @@ export default function Main() {
                 if (el) el.scrollIntoView({ behavior: "smooth" });
               }}
             >
-              Réserver un appel
+              Je réserve ma consultation offerte
             </CTA>
+
+            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
           </div>
         </div>
       </BgSection>
@@ -305,7 +314,16 @@ export default function Main() {
             Appelez-nous dès maintenant pour y voir plus clair en un instant.
           </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA href="tel:+41766359652">Appelez directement</CTA>
+            <CTA
+              onClick={() => {
+                const el = document.getElementById("calendrier");
+                if (el) el.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Je réserve ma consultation offerte
+            </CTA>
+
+            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
           </div>
         </div>
       </BgSection>
