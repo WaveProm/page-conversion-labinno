@@ -30,10 +30,9 @@ export default function BgSection({
           <img
             src={bg}
             alt=""
-            className={`${fitClass} w-full h-full max-h-[50vh] md:max-h-[50vh] lg:max-h-full`}
+            className={`${fitClass} w-full h-full max-h-[50vh] md:max-h-[50vh] lg:max-h-2/3`}
           />
         )}
-        {/* Overlay seulement sur desktop */}
         <div
           className="absolute inset-0 bg-black lg:block hidden"
           style={{ opacity: overlayOpacity }}
@@ -41,7 +40,7 @@ export default function BgSection({
       </div>
 
       <div className="relative z-10 h-auto flex items-start lg:items-center justify-start p-8 pt-12 text-gray-400 lg:text-white lg:pl-24">
-        <div className="w-full lg:max-w-[50%]">{children}</div>
+        <div className="w-full lg:max-w-[55%]">{children}</div>
       </div>
     </section>
   );
