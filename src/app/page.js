@@ -27,7 +27,7 @@ export default function Main() {
             Obtenez votre étude de conception et votre estimation budgétaire en
             réservant votre consultation offerte en 30 secondes.
           </p>
-          <div className="flex flex-col gap-2 my-4 text-center md:flex-row lg:flex-row">
+          <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
             <CTA
               onClick={() => {
                 const el = document.getElementById("calendrier");
@@ -166,7 +166,7 @@ export default function Main() {
             résultat qui vous correspond à 100%, des premières idées jusqu’aux
             finitions.
           </p>
-          <div className="flex flex-col gap-2 my-4 text-center md:flex-row lg:flex-row">
+          <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
             <CTA
               onClick={() => {
                 const el = document.getElementById("calendrier");
@@ -233,7 +233,7 @@ export default function Main() {
             Vous emménagez dans votre villa avec une tranquillité d’esprit
             totale après un chantier mené sans stress et sans imprévu.
           </p>
-          <div className="flex flex-col gap-2 my-4 text-center md:flex-row lg:flex-row">
+          <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
             <CTA
               onClick={() => {
                 const el = document.getElementById("calendrier");
@@ -313,7 +313,7 @@ export default function Main() {
           <p className="text-gray-400 mt-4 max-w-xl italic">
             Appelez-nous dès maintenant pour y voir plus clair en un instant.
           </p>
-          <div className="flex flex-col gap-2 my-4 text-center md:flex-row lg:flex-row">
+          <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
             <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
           </div>
         </div>
