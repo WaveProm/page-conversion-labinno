@@ -5,6 +5,7 @@ export default function BgSection({
   className = "",
   type = "image",
   objectFit = "cover",
+  fetchPriority = "auto",
 }) {
   const fitClass =
     objectFit === "contain"
@@ -27,6 +28,7 @@ export default function BgSection({
             playsInline
             preload="auto"
             disablePictureInPicture
+            fetchPriority={fetchPriority}
             className={`${fitClass} w-full h-full`}
           />
         ) : (
