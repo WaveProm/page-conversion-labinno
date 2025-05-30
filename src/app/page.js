@@ -53,20 +53,16 @@ export default function Main() {
         <div>
           <h1 className="font-bold text-3xl">Ces situations vous parlent ?</h1>
           <p className="mt-4">
-            La construction d’une villa entraîne des questionnements et c’est
-            normal :
+            <span className="text-[#d2ba86]">&mdash;</span> Vous avez une idée
+            de projet en tête, mais vous ne savez pas par où commencer
           </p>
           <p className="mt-4">
-            &mdash; Vous avez une idée de projet en tête, mais vous ne savez pas
-            par où commencer
+            <span className="text-[#d2ba86]">&mdash;</span> Vous ne savez pas à
+            qui faire confiance pour un projet aussi important
           </p>
           <p className="mt-4">
-            &mdash; Vous ne savez pas à qui faire confiance pour un projet aussi
-            important
-          </p>
-          <p className="mt-4">
-            &mdash; Vous voulez faire les bons choix et valider votre projet
-            avec un expert
+            <span className="text-[#d2ba86]">&mdash;</span> Vous voulez faire
+            les bons choix et valider votre projet avec un expert
           </p>
         </div>
       </BgSection>
