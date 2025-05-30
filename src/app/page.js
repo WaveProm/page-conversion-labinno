@@ -10,7 +10,7 @@ export default function Main() {
   return (
     <main className="w-screen">
       <BgSection
-        bg="labinno-hero.mp4"
+        bg="labinno-new-hero.mp4"
         overlayOpacity={0.66}
         type="video"
         className="text-white"
@@ -290,7 +290,7 @@ export default function Main() {
         objectFit="contain"
         className=""
       >
-        <div>
+        <div id="contact">
           <h1 className="font-bold text-3xl">
             Pas encore le moment pour votre consultation ?
           </h1>
