@@ -25,6 +25,8 @@ export default function BgSection({
             muted
             loop
             playsInline
+            preload="auto"
+            disablePictureInPicture
             className={`${fitClass} w-full h-full`}
           />
         ) : (
