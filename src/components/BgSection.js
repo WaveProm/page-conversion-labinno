@@ -24,6 +24,7 @@ export default function BgSection({
             autoPlay
             muted
             loop
+            playsInline
             className={`${fitClass} w-full h-full`}
           />
         ) : (

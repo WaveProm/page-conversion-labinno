@@ -45,7 +45,7 @@ export default function Main() {
             réservant votre consultation offerte en 30 secondes.
           </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA>Je réserve ma consultation offerte</CTA>
+            <CTA href="tel:+41766359652">Appelez directement</CTA>
           </div>
           <small>*Rapide et sans engagement</small>
           <h1 className="font-bold text-4xl mt-2 italic">
@@ -122,8 +122,16 @@ export default function Main() {
             tranquillité d’esprit totale à ses clients.
           </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA>Obtenez un devis offert</CTA>
-            <CTA>Appelez directement</CTA>
+            <CTA
+              onClick={() => {
+                const el = document.getElementById("calendrier");
+                if (el) el.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Réserver un appel
+            </CTA>
+
+            <CTA href="tel:+41766359652">Appelez directement</CTA>
           </div>
         </div>
       </BgSection>
@@ -169,8 +177,16 @@ export default function Main() {
             finitions.
           </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA>Obtenez un devis offert</CTA>
-            <CTA>Appelez directement</CTA>
+            <CTA
+              onClick={() => {
+                const el = document.getElementById("calendrier");
+                if (el) el.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Réserver un appel
+            </CTA>
+
+            <CTA href="tel:+41766359652">Appelez directement</CTA>
           </div>
         </div>
       </BgSection>
@@ -228,17 +244,19 @@ export default function Main() {
             totale après un chantier mené sans stress et sans imprévu.
           </p>
           <div className="flex flex-row gap-2 my-4">
-            <CTA>Entrer en relation confidentielle</CTA>
+            <CTA
+              onClick={() => {
+                const el = document.getElementById("calendrier");
+                if (el) el.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Réserver un appel
+            </CTA>
           </div>
         </div>
       </BgSection>
 
-      <BgSection
-        overlayOpacity={0}
-        type="image"
-        objectFit="contain"
-        className=""
-      >
+      <BgSection overlayOpacity={0} type="image" objectFit="cover" className="">
         <div>
           <h1 className="font-bold text-3xl">
             Et si votre villa d’exception commençait aujourd’hui ?
