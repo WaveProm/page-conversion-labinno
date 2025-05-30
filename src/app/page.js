@@ -3,27 +3,10 @@
 import BgSection from "../components/BgSection";
 import CTA from "../components/CTA";
 import CAL from "../components/CAL";
-import Lenis from "lenis";
-import { useEffect } from "react";
+import useLenisScroll from "@/components/hooks/useLenisScroll";
 
 export default function Main() {
-  useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.1,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smooth: true,
-      smoothTouch: false,
-    });
-
-    function raf(time) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
-
-    return () => lenis.destroy();
-  }, []);
+  useLenisScroll();
   return (
     <main className="w-screen">
       <BgSection
@@ -321,6 +304,9 @@ export default function Main() {
           <p className="text-gray-400 mt-4 max-w-xl italic">
             Appelez-nous dès maintenant pour y voir plus clair en un instant.
           </p>
+          <div className="flex flex-row gap-2 my-4">
+            <CTA href="tel:+41766359652">Appelez directement</CTA>
+          </div>
         </div>
       </BgSection>
     </main>
