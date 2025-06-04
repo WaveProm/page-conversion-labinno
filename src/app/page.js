@@ -5,6 +5,7 @@ import CTA from "../components/CTA";
 import CAL from "../components/CAL";
 import Footer from "../components/Footer";
 import useLenisScroll from "@/components/hooks/useLenisScroll";
+import ReviewCard from "@/components/ReviewCard";
 
 export default function Main() {
   useLenisScroll();
@@ -17,6 +18,7 @@ export default function Main() {
         className="text-white"
       >
         <div>
+          <h1 className="font-bold text-4xl mt-2">+ 15 ans d’expérience</h1>
           <p className="font-bold text-4xl mb-2">
             Futur propriétaire de villa en Suisse romande ?
           </p>
@@ -39,10 +41,13 @@ export default function Main() {
             </CTA>
           </div>
           <small>*Rapide et sans engagement</small>
-          <h1 className="font-bold text-4xl mt-2 italic">
-            + 15 ans d’expérience
-          </h1>
         </div>
+        <ReviewCard name="Jane Doe" photo="/HH.png" rating={5}>
+          Labinno vous accompagne dans tous vos projets avec sérieux,
+          responsabilité et transparence. Disposant d'une expérience technique
+          complexe, Hanane et son équipe sauront répondre à vos rêves pour mener
+          à bien votre opération de construction.
+        </ReviewCard>
       </BgSection>
 
       <BgSection
