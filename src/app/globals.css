@@ -25,9 +25,13 @@ h2 {
   font-weight: 400;
 }
 
+small,
+p {
+  font-weight: 300;
+}
+
 p {
   line-height: 1.2;
-  font-weight: 200;
 }
 
 p,
