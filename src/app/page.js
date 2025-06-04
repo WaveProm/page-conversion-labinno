@@ -3,6 +3,7 @@
 import BgSection from "../components/BgSection";
 import CTA from "../components/CTA";
 import CAL from "../components/CAL";
+import Footer from "../components/Footer";
 import useLenisScroll from "@/components/hooks/useLenisScroll";
 
 export default function Main() {
@@ -314,6 +315,7 @@ export default function Main() {
           </div>
         </div>
       </BgSection>
+      <Footer />
     </main>
   );
 }
