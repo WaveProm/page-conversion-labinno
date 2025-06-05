@@ -10,7 +10,7 @@ export function useIntersectionObserver() {
             : entry.target.classList.remove("visible");
         });
       },
-      { threshold: 0.5 }
+      { threshold: 0.3 }
     );
 
     const targets = document.querySelectorAll(".section-content");

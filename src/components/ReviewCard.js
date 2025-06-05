@@ -8,7 +8,7 @@ export default function ReviewCard({
   className,
 }) {
   const stars = Array.from({ length: 5 }, (_, i) => (
-    <span key={i} className={i < rating ? "text-yellow-400" : "text-gray-400"}>
+    <span key={i} className={i < rating ? "text-[#d2ba86]" : "text-gray-600"}>
       <small>★</small>
     </span>
   ));
