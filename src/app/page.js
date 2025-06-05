@@ -9,7 +9,7 @@ import ReviewCarousel from "@/components/ReviewCarousel";
 import { useIntersectionObserver } from "@/components/hooks/useIO";
 
 export default function Main() {
-  useLenisScroll();
+  //useLenisScroll();
   useIntersectionObserver();
   return (
     <main className="w-screen">
