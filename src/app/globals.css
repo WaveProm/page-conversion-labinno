@@ -57,3 +57,12 @@ ul li {
 .fade-in {
   animation: fadeIn 0.3s ease-in-out;
 }
+
+.section-content {
+  opacity: 0;
+  transition: opacity 0.7s ease-out;
+}
+
+.section-content.visible {
+  opacity: 1;
+}

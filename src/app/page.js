@@ -5,12 +5,12 @@ import CTA from "../components/CTA";
 import CAL from "../components/CAL";
 import Footer from "../components/Footer";
 import useLenisScroll from "@/components/hooks/useLenisScroll";
-import ReviewCard from "@/components/ReviewCard";
-import reviews from "@/components/maps/reviews";
 import ReviewCarousel from "@/components/ReviewCarousel";
+import { useIntersectionObserver } from "@/components/hooks/useIO";
 
 export default function Main() {
   useLenisScroll();
+  useIntersectionObserver();
   return (
     <main className="w-screen">
       <BgSection
