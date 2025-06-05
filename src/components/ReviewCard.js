@@ -9,7 +9,7 @@ export default function ReviewCard({
 }) {
   const stars = Array.from({ length: 5 }, (_, i) => (
     <span key={i} className={i < rating ? "text-[#d2ba86]" : "text-gray-600"}>
-      <small>★</small>
+      ★
     </span>
   ));
 
@@ -21,7 +21,7 @@ export default function ReviewCard({
           alt={`Photo de ${name}`}
           width={48}
           height={48}
-          className="rounded-full w-[48px] h-[48px] object-cover"
+          className="rounded-full w-12 h-12 object-cover"
         />
         <div>
           <p className="font-semibold text-sm">{name}</p>

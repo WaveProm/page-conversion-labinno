@@ -14,6 +14,7 @@ export default function ReviewCarousel() {
 
   return (
     <div className="flex items-center justify-center w-full lg:w-[60%] space-x-2 h-[220px] lg:h-[300px]">
+      
       {/* Flèche gauche */}
       <button
         onClick={prev}

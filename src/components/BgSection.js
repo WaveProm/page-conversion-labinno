@@ -1,3 +1,6 @@
+"use client";
+import useParallax from "@/components/hooks/useParallax";
+
 export default function BgSection({
   bg,
   overlayOpacity = 0.5,
@@ -7,6 +10,8 @@ export default function BgSection({
   objectFit = "cover",
   fetchPriority = "auto",
 }) {
+  useParallax();
+
   const fitClass =
     objectFit === "contain"
       ? "object-contain"
@@ -47,7 +52,10 @@ export default function BgSection({
       )}
 
       <div className="relative z-10 h-auto flex items-start lg:items-center justify-start p-8 pt-12 text-gray-400 lg:text-white lg:pl-24">
-        <div className="section-content w-full lg:max-w-[55%] opacity-0 transition-opacity duration-700">
+        <div
+          className="section-content w-full lg:max-w-[55%] opacity-0 transition-opacity duration-700"
+          data-parallax="axis:y;inertia:0.12"
+        >
           {children}
         </div>
       </div>
