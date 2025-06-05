@@ -1,6 +1,10 @@
+"use client";
+
 import BgSection from "@/components/BgSection";
+import { useIntersectionObserver } from "@/components/hooks/useIO";
 
 export default function Merci() {
+  useIntersectionObserver();
   return (
     <main>
       <BgSection
