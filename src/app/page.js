@@ -6,6 +6,8 @@ import CAL from "../components/CAL";
 import Footer from "../components/Footer";
 import useLenisScroll from "@/components/hooks/useLenisScroll";
 import ReviewCard from "@/components/ReviewCard";
+import reviews from "@/components/maps/reviews";
+import ReviewCarousel from "@/components/ReviewCarousel";
 
 export default function Main() {
   useLenisScroll();
@@ -42,12 +44,7 @@ export default function Main() {
           </div>
           <small>*Rapide et sans engagement</small>
         </div>
-        <ReviewCard name="Jane Doe" photo="/HH.png" rating={5}>
-          Labinno vous accompagne dans tous vos projets avec sérieux,
-          responsabilité et transparence. Disposant d'une expérience technique
-          complexe, Hanane et son équipe sauront répondre à vos rêves pour mener
-          à bien votre opération de construction.
-        </ReviewCard>
+        <ReviewCarousel />
       </BgSection>
 
       <BgSection
@@ -324,3 +321,10 @@ export default function Main() {
     </main>
   );
 }
+/**
+ *         {reviews.map(({ name, photo, rating, content }, i) => (
+          <ReviewCard key={i} name={name} photo={photo} rating={rating}>
+            {content}
+          </ReviewCard>
+        ))}
+ */

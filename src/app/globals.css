@@ -5,6 +5,10 @@
   --foreground: #171717;
 }
 
+button {
+  cursor: pointer;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -37,4 +41,19 @@ p {
 p,
 ul li {
   font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
 }
