@@ -1,9 +1,6 @@
 export default function CAL() {
   return (
-    <div
-      id="calendrier"
-      className="w-full max-w-3xl mx-auto my-16 px-4 border-0"
-    >
+    <div id="calendrier" className="w-full mx-auto my-16 px-4 border-0">
       <iframe
         src="https://cal.com/yargh/30min?theme=light"
         width="100%"
