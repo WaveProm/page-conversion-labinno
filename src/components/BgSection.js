@@ -35,7 +35,7 @@ export default function BgSection({
               preload="auto"
               disablePictureInPicture
               fetchPriority={fetchPriority}
-              className={`${fitClass} w-full h-full`}
+              className={`${fitClass}w-full h-full`}
             />
           ) : (
             <img
