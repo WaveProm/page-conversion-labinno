@@ -11,8 +11,6 @@ class Imperator {
       ...payload,
     };
 
-    console.log("[Tracker] Event logged:", data);
-
     fetch("/api/sheet", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
