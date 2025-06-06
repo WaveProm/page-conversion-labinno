@@ -1,9 +1,31 @@
-export default function CTA({ href, onClick, children, className = "" }) {
+"use client";
+import { tracker } from "@/lib/tracker";
+
+export default function CTA({
+  href,
+  onClick,
+  type,
+  label,
+  children,
+  className = "",
+}) {
   const Component = href ? "a" : "button";
+
+  const handleClick = (e) => {
+    if (type && label) {
+      tracker.mark("CTA cliqué", { type, label });
+    }
+
+    if (onClick) {
+      onClick(e);
+    }
+  };
 
   return (
     <Component
-      {...(href ? { href } : { onClick })}
+      href={href}
+      onClick={handleClick}
+      {...(Component === "button" ? { type: "button" } : {})}
       className={`
         inline-block
         px-[clamp(1rem,5vw,1.5rem)]

@@ -2,9 +2,18 @@
 
 import BgSection from "@/components/BgSection";
 import { useIntersectionObserver } from "@/components/hooks/useIO";
+import { useEffect } from "react";
+import { tracker } from "@/lib/tracker";
 
 export default function Merci() {
   useIntersectionObserver();
+
+  useEffect(() => {
+    if (tracker) {
+      tracker.mark("rendez-vous booké", { page: "remerciements" });
+    }
+  }, []);
+
   return (
     <main>
       <BgSection

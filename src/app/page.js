@@ -4,12 +4,19 @@ import BgSection from "../components/BgSection";
 import CTA from "../components/CTA";
 import CAL from "../components/CAL";
 import Footer from "../components/Footer";
-import useLenisScroll from "@/components/hooks/useLenisScroll";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import { useIntersectionObserver } from "@/components/hooks/useIO";
+import { useEffect } from "react";
+import { tracker } from "@/lib/tracker";
 
 export default function Main() {
-  useLenisScroll();
+  useEffect(() => {
+    const key = "view:landing";
+    if (!sessionStorage.getItem(key)) {
+      tracker.mark("vue de contenu", { page: "landing" });
+      sessionStorage.setItem(key, "1");
+    }
+  }, []);
   useIntersectionObserver();
   return (
     <main className="w-screen">
@@ -34,6 +41,8 @@ export default function Main() {
           </p>
           <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
             <CTA
+              type="Réservation"
+              label="section-hero"
               onClick={() => {
                 const el = document.getElementById("calendrier");
                 if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -112,6 +121,8 @@ export default function Main() {
           </p>
           <div className="flex flex-col gap-2 my-4 text-center md:flex-row lg:flex-row">
             <CTA
+              type="Réservation"
+              label="section-autorité"
               onClick={() => {
                 const el = document.getElementById("calendrier");
                 if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -120,7 +131,9 @@ export default function Main() {
               Je réserve ma consultation offerte
             </CTA>
 
-            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
+            <CTA type="Appel" label="section-autorité" href="tel:+41766359652">
+              Appelez le [076 123 45 67]
+            </CTA>
           </div>
         </div>
       </BgSection>
@@ -167,6 +180,8 @@ export default function Main() {
           </p>
           <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
             <CTA
+              type="Réservation"
+              label="section-valeur"
               onClick={() => {
                 const el = document.getElementById("calendrier");
                 if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -175,7 +190,9 @@ export default function Main() {
               Je réserve ma consultation offerte
             </CTA>
 
-            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
+            <CTA type="Appel" label="section-valeur" href="tel:+41766359652">
+              Appelez le [076 123 45 67]
+            </CTA>
           </div>
         </div>
       </BgSection>
@@ -234,6 +251,8 @@ export default function Main() {
           </p>
           <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
             <CTA
+              type="Réservation"
+              label="section-fonctionnement"
               onClick={() => {
                 const el = document.getElementById("calendrier");
                 if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -242,7 +261,13 @@ export default function Main() {
               Je réserve ma consultation offerte
             </CTA>
 
-            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
+            <CTA
+              type="Appel"
+              label="section-fonctionnement"
+              href="tel:+41766359652"
+            >
+              Appelez le [076 123 45 67]
+            </CTA>
           </div>
         </div>
       </BgSection>
@@ -313,7 +338,13 @@ export default function Main() {
             Appelez-nous dès maintenant pour y voir plus clair en un instant.
           </p>
           <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
-            <CTA href="tel:+41766359652">Appelez le [076 123 45 67]</CTA>
+            <CTA
+              type="Appel"
+              label="section-last-chance"
+              href="tel:+41766359652"
+            >
+              Appelez le [076 123 45 67]
+            </CTA>
           </div>
         </div>
       </BgSection>
@@ -321,10 +352,3 @@ export default function Main() {
     </main>
   );
 }
-/**
- *         {reviews.map(({ name, photo, rating, content }, i) => (
-          <ReviewCard key={i} name={name} photo={photo} rating={rating}>
-            {content}
-          </ReviewCard>
-        ))}
- */
