@@ -15,8 +15,8 @@ class Imperator {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(data),
-    }).catch((err) => {
-      console.warn("[Tracker] Error sending to Google Sheets:", err);
+    }).catch((e) => {
+      console.warn("[Tracker] Error sending to Google Sheets:", e);
     });
   }
 }
