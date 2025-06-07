@@ -213,27 +213,29 @@ export default function Main() {
             transformons vos rêves en réalité.
           </p>
           <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
-            1. Réservez votre consultation offerte
+            1. Définir le projet
           </p>
           <p className="mt-4 max-w-xl  text-gray-400 lg:text-white">
-            Nous échangeons sur vos idées, vos envies et vos attentes pour
-            établir des fondations solides à votre projet.
+            Choisir un terrain : S’il n’est pas encore acquis, nous pouvons
+            aussi vous aider à l’évaluer. <br /> <br />
+            Déterminer vos besoins : Surface, nombre de pièces, style
+            architectural, orientation, budget.
           </p>
           <p className="pl-4 border-l-4 border-[#d2ba86] my-10  text-gray-400 lg:text-white">
             2. Établissez un plan clair
           </p>
           <p className="mt-4 max-w-xl  text-gray-400 lg:text-white">
-            Nous planifions la construction de votre villa dans les moindres
-            détails avec un plan financier précis pour éviter toute mauvaise
-            surprise.
+            Fixer un budget global et un délais et les valider avec un
+            engagement : Incluant construction, honoraires, taxes, aménagements
+            extérieurs.
           </p>
           <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
             3. Affinez et validez
           </p>
           <p className=" mt-4 max-w-xl  text-gray-400 lg:text-white">
-            Nous ajustons vos derniers choix ensemble pour s’assurer que tout
-            est parfaitement aligné à vos attentes avant le lancement de votre
-            chantier.
+            Études préliminaires (esquisse, avant projets) : Dépôt et obtention
+            du permis de construire ainsi que l'établissement du dossier
+            consultation des entreprises.
           </p>
           <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
             4. Nous assurons la gestion de votre chantier
