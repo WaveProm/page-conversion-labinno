@@ -21,6 +21,7 @@ export default function ReviewCard({
           alt={`Photo de ${name}`}
           width={48}
           height={48}
+          priority={true}
           className="rounded-full w-12 h-12 object-cover"
         />
         <div>
