@@ -5,7 +5,10 @@ export default function Footer() {
     <footer className="w-full text-gray-400">
       <div className="h-auto flex items-start justify-start py-8 px-8 pt-12 lg:pl-24 lg:pt-14">
         <div className="w-full lg:max-w-[55%] text-sm space-y-2">
-          <p>LABINNO | Ingénieurs & Architects</p>
+          <p>
+            LABINNO | Ingénieurs <span className="text-[#d2ba86]">&</span>{" "}
+            Architects
+          </p>
           <p>
             <a
               href="tel:+41761234567"
