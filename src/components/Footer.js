@@ -7,7 +7,10 @@ export default function Footer() {
         <div className="w-full lg:max-w-[55%] text-sm space-y-2">
           <p>LABINNO | Ingénieurs & Architects</p>
           <p>
-            <a href="tel:+41761234567" className="hover:underline">
+            <a
+              href="tel:+41761234567"
+              className="hover:underline text-[#d2ba86]"
+            >
               +41 76 123 45 67
             </a>
           </p>
@@ -18,7 +21,8 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="hover:underline"
             >
-              Suivez LABINNO sur LinkedIn
+              Suivez LABINNO sur{" "}
+              <span className="text-[#d2ba86]">LinkedIn</span>
             </a>
           </p>
 
