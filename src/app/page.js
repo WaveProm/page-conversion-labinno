@@ -112,7 +112,7 @@ export default function Main() {
             humaine que Hanane a fondé LABINNO :
           </p>
           <p
-            className="pl-4 border-l-4 border-[#d2ba86]
+            className="pl-4 border-l-2 border-[#d2ba86]
  text-sm italic lg:text-white/90 my-10"
           >
             Une entreprise alliant ingénierie de précision et technologies de
@@ -146,7 +146,7 @@ export default function Main() {
       >
         <div>
           <h1 className="font-bold text-3xl">Pourquoi LABINNO ?</h1>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             1. Budget parfaitement maîtrisé
           </p>
           <p className="text-gray-400 mt-4 max-w-xl">
@@ -154,7 +154,7 @@ export default function Main() {
             une étude budgétaire claire et réaliste qui inclut une marge de
             sécurité.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             2. Un seul expert à vos côtés, du début à la fin
           </p>
           <p className="text-gray-400 mt-4 max-w-xl ">
@@ -166,7 +166,7 @@ export default function Main() {
             qualité, tout est centralisé et maîtrisé pour un chantier fluide et
             une transparence totale.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             3. Accompagnement sur mesure
           </p>
           <p className="text-gray-400 mt-4 max-w-xl">
@@ -212,7 +212,7 @@ export default function Main() {
             Vous avez l’idée, nous avons la méthode : voici comment nous
             transformons vos rêves en réalité.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
             1. Définir le projet
           </p>
           <p className="mt-4 max-w-xl  text-gray-400 lg:text-white">
@@ -221,7 +221,7 @@ export default function Main() {
             Déterminer vos besoins : Surface, nombre de pièces, style
             architectural, orientation, budget.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10  text-gray-400 lg:text-white">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10  text-gray-400 lg:text-white">
             2. Établissez un plan clair
           </p>
           <p className="mt-4 max-w-xl  text-gray-400 lg:text-white">
@@ -229,7 +229,7 @@ export default function Main() {
             engagement : Incluant construction, honoraires, taxes, aménagements
             extérieurs.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
             3. Affinez et validez
           </p>
           <p className=" mt-4 max-w-xl  text-gray-400 lg:text-white">
@@ -237,14 +237,14 @@ export default function Main() {
             du permis de construire ainsi que l'établissement du dossier
             consultation des entreprises.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
             4. Nous assurons la gestion de votre chantier
           </p>
           <p className="mt-4 max-w-xl  text-gray-400 lg:text-white">
             Nous coordonnons les prestataires, contrôlons la qualité, le budget,
             les délais et vous tenons informé de chaque étape.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10  text-gray-400 lg:text-white">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10  text-gray-400 lg:text-white">
             5. Emménagez dans votre villa d’exception
           </p>
           <p className=" mt-4 max-w-xl  text-gray-400 lg:text-white">
@@ -288,13 +288,13 @@ export default function Main() {
             Recevez des conseils concrets adaptés à vos besoins et repartez avec
             des solutions actionnables pour donner vie à votre projet.
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             1. Expliquez-nous vos besoins et vos attentes
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             2. Obtenez des recommandations personnalisées
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             3. Bénéficiez d’une étude de conception et financière
           </p>
           <p className="text-gray-400 mt-4 max-w-xl">
@@ -323,13 +323,13 @@ export default function Main() {
           <h2 className="font-bold text-3xl">
             Si vous avez des questions, parlons-en tout de suite.
           </h2>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             1. Échangez sur votre projet avec un expert
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             2. Obtenez des réponses claires à vos questions
           </p>
-          <p className="pl-4 border-l-4 border-[#d2ba86] my-10 text-gray-400">
+          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             3. Recevez des conseils sur les prochaines étapes
           </p>
           <p className="text-gray-400 mt-4 max-w-xl">
