@@ -11,7 +11,7 @@ class Imperator {
       ...payload,
     };
 
-    fetch("/api/sheet", {
+    fetch("/api/veritas", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(data),
