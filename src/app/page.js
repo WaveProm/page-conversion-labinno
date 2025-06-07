@@ -88,7 +88,7 @@ export default function Main() {
       >
         <div>
           <h1 className="font-bold text-3xl">
-            Une méthode née du terrain… et d’une prise de conscience
+            Une méthode née du terrain… Et d’une prise de conscience
           </h1>
           <p className="mt-4">
             Forte de 15 ans à piloter des projets complexes en Suisse et à
