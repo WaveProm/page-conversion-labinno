@@ -13,7 +13,8 @@ export default function Main() {
   useEffect(() => {
     const key = "view:landing";
     if (!sessionStorage.getItem(key)) {
-      tracker.mark("vue de contenu", { page: "landing" });
+      const url = `${window.location.origin}${window.location.pathname}`;
+      tracker.mark("vue de contenu", { page: url });
       sessionStorage.setItem(key, "1");
     }
   }, []);

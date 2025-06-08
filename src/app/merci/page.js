@@ -10,7 +10,8 @@ export default function Merci() {
 
   useEffect(() => {
     if (tracker) {
-      tracker.mark("rendez-vous booké", { page: "remerciements" });
+      const url = `${window.location.origin}${window.location.pathname}`;
+      tracker.mark("rendez-vous booké", { page: url });
     }
   }, []);
 

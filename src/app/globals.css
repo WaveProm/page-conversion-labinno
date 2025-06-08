@@ -55,7 +55,7 @@ ul li {
 }
 
 .fade-in {
-  animation: fadeIn 0.3s cubic-bezier(0.27, 0.57, 0.06, 0.99);
+  animation: fadeIn 0.6s cubic-bezier(0.27, 0.57, 0.06, 0.99);
 }
 
 .section-content {
