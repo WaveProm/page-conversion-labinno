@@ -6,8 +6,8 @@ import CAL from "../components/CAL";
 import Footer from "../components/Footer";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import { useIntersectionObserver } from "@/components/hooks/useIO";
-import { useEffect } from "react";
 import { tracker } from "@/lib/tracker";
+import { useEffect } from "react";
 
 export default function Main() {
   useEffect(() => {
@@ -28,15 +28,15 @@ export default function Main() {
         className="text-white"
       >
         <div>
-          <h1 className="font-bold text-4xl mt-2">+ 15 ans d’expérience</h1>
-          <p className="font-bold text-4xl mb-2">
+          <h1>+ 15 ans d’expérience</h1>
+          <p className="font-bold mb-2">
             Futur propriétaire de villa en Suisse romande ?
           </p>
-          <h1 className="font-bold text-4xl">
+          <h1>
             Construisez votre villa d’exception sans imprévus, sans dépassement
             de budget et sans compromis.
           </h1>
-          <p className="mt-4 text-xl max-w-xl">
+          <p className="mt-4">
             Obtenez votre étude de conception et votre estimation budgétaire en
             réservant votre consultation offerte en 30 secondes.
           </p>
@@ -64,7 +64,7 @@ export default function Main() {
         className="text-white"
       >
         <div>
-          <h1 className="font-bold text-3xl">Ces situations vous parlent ?</h1>
+          <h1>Ces situations vous parlent ?</h1>
           <p className="mt-4">
             <span className="text-[#d2ba86]">&mdash;</span> Vous avez une idée
             de projet en tête, mais vous ne savez pas par où commencer
@@ -88,9 +88,7 @@ export default function Main() {
         className="text-white"
       >
         <div>
-          <h1 className="font-bold text-3xl">
-            Une méthode née du terrain… Et d’une prise de conscience
-          </h1>
+          <h1>Une méthode née du terrain… Et d’une prise de conscience</h1>
           <p className="mt-4">
             Forte de 15 ans à piloter des projets complexes en Suisse et à
             l’international, dans les plus grandes entreprises de construction,
@@ -146,7 +144,7 @@ export default function Main() {
         className="text-black"
       >
         <div>
-          <h1 className="font-bold text-3xl">Pourquoi LABINNO ?</h1>
+          <h1>Pourquoi LABINNO ?</h1>
           <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             1. Budget parfaitement maîtrisé
           </p>
@@ -277,15 +275,11 @@ export default function Main() {
 
       <BgSection overlayOpacity={0} type="image" objectFit="cover" className="">
         <div>
-          <h1 className="font-bold text-3xl">
-            Et si votre villa d’exception commençait aujourd’hui ?
-          </h1>
-          <h2 className="font-bold text-3xl">
-            Concrétisez votre projet avec votre consultation offerte
-          </h2>
+          <h1>Et si votre villa d’exception commençait aujourd’hui ?</h1>
+          <h2>Concrétisez votre projet avec votre consultation offerte</h2>
           <small>*Offert, rapide et sans engagement</small>
 
-          <p className="text-gray-400 mt-4 max-w-xl">
+          <p className="text-gray-400 mt-4">
             Recevez des conseils concrets adaptés à vos besoins et repartez avec
             des solutions actionnables pour donner vie à votre projet.
           </p>
@@ -318,12 +312,8 @@ export default function Main() {
         className=""
       >
         <div id="contact">
-          <h1 className="font-bold text-3xl">
-            Pas encore le moment pour votre consultation ?
-          </h1>
-          <h2 className="font-bold text-3xl">
-            Si vous avez des questions, parlons-en tout de suite.
-          </h2>
+          <h1>Pas encore le moment pour votre consultation ?</h1>
+          <h2>Si vous avez des questions, parlons-en tout de suite.</h2>
           <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
             1. Échangez sur votre projet avec un expert
           </p>
