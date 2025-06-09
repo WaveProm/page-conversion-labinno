@@ -12,7 +12,6 @@ export function useIntersectionObserver() {
       },
       { threshold: 0.3 }
     );
-
     const targets = document.querySelectorAll(".section-content");
     targets.forEach((el) => observer.observe(el));
 
