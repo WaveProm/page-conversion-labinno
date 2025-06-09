@@ -14,7 +14,7 @@ export default function CTA({
   const handleClick = (e) => {
     if (type && label) {
       const page = `${window.location.origin}${window.location.pathname}`;
-      tracker.mark("CTA cliqué", { type, label, page });
+      tracker.signare("CTA cliqué", { type, label, page });
     }
 
     if (onClick) {

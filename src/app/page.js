@@ -14,7 +14,7 @@ export default function Main() {
     const key = "view:landing";
     if (!sessionStorage.getItem(key)) {
       const url = `${window.location.origin}${window.location.pathname}`;
-      tracker.mark("vue de contenu", { page: url });
+      tracker.signare("vue de contenu", { page: url });
       sessionStorage.setItem(key, "1");
     }
   }, []);

@@ -11,7 +11,7 @@ export default function Merci() {
   useEffect(() => {
     if (tracker) {
       const url = `${window.location.origin}${window.location.pathname}`;
-      tracker.mark("rendez-vous booké", { page: url });
+      tracker.signare("rendez-vous booké", { page: url });
     }
   }, []);
 

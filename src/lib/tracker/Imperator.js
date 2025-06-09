@@ -3,7 +3,7 @@ class Imperator {
     this.uuid = uuid;
   }
 
-  mark(event, payload = {}) {
+  signare(event, payload = {}) {
     const data = {
       uuid: this.uuid,
       event,
