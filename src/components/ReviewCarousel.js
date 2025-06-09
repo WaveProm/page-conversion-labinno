@@ -5,16 +5,24 @@ import reviews from "@/components/maps/reviews";
 
 export default function ReviewCarousel() {
   const [index, setIndex] = useState(0);
+  const [direction, setDirection] = useState("right");
+
   const total = reviews.length;
 
-  const next = () => setIndex((prev) => (prev + 1) % total);
-  const prev = () => setIndex((prev) => (prev - 1 + total) % total);
+  const next = () => {
+    setDirection("right");
+    setIndex((prev) => (prev + 1) % total);
+  };
+
+  const prev = () => {
+    setDirection("left");
+    setIndex((prev) => (prev - 1 + total) % total);
+  };
 
   const review = reviews[index];
 
   return (
     <div className="flex items-center justify-center w-full lg:w-[60%] space-x-2 h-[220px] lg:h-[300px]">
-      
       {/* Flèche gauche */}
       <button
         onClick={prev}
@@ -39,7 +47,7 @@ export default function ReviewCarousel() {
           name={review.name}
           photo={review.photo}
           rating={review.rating}
-          className="fade-in"
+          className={direction === "right" ? "fade-in-right" : "fade-in-left"}
         >
           {review.content}
         </ReviewCard>
