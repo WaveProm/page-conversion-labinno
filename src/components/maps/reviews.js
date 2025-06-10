@@ -41,13 +41,6 @@ const reviews = [
       "Entreprise dirigée par une personne professionnelle, engagée et expérimentée. Envie de sortir des sentiers battus ? Collaborez avec Labinno !",
   },
   {
-    name: "Besim A.",
-    photo: "/besim.png",
-    rating: 5,
-    content:
-      "Je ne connais pas encore le projet, mais je connais Hanane : une superbe personne, motivée, impliquée. Je suis sûr que ça va fonctionner.",
-  },
-  {
     name: "Frédéric B.",
     photo: "/frederic.png",
     rating: 5,
