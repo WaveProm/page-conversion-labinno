@@ -107,10 +107,7 @@ export default function Main() {
           pointe à un accompagnement humain haut de gamme pour offrir une
           tranquillité d’esprit totale à ses clients.
         </p>
-        <div
-          className="flex flex-col gap-2 my-4 text-center md:flex-row lg:flex-row"
-          data-reveal="letters"
-        >
+        <div className="flex flex-col gap-2 my-4 text-center md:flex-row lg:flex-row">
           <CTA
             type="Réservation"
             label="section-autorité"

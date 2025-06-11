@@ -1,3 +1,4 @@
+// hooks/useLetterReveal.ts
 import { useEffect } from "react";
 
 export function useLetterReveal() {
@@ -18,7 +19,7 @@ export function useLetterReveal() {
         span.textContent = char;
         span.style.opacity = "0";
         span.style.display = "inline";
-        span.style.transition = `opacity 0.05s ease ${index * 0.02}s`;
+        span.style.transition = `opacity 0.2s ease ${index * 0.01}s`;
         el.appendChild(span);
       });
 
