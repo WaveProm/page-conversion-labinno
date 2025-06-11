@@ -8,7 +8,9 @@ export function useLetterReveal() {
       const text = el.textContent || "";
       el.textContent = "";
 
-      text.split("").forEach((char, index) => {
+      const spans = [];
+
+      text.split("").forEach((char) => {
         if (char === " ") {
           el.appendChild(document.createTextNode(" "));
           return;
@@ -20,17 +22,40 @@ export function useLetterReveal() {
         span.style.display = "inline";
         span.style.position = "relative";
         span.style.willChange = "opacity";
-        span.style.transition = `opacity 0.2s ease ${index * 0.01}s`;
+        span.style.transition = `opacity 0.2s ease-out`;
+        spans.push(span);
         el.appendChild(span);
       });
 
+      let hasPlayed = false;
+
+      const revealWithRAF = () => {
+        let index = 0;
+        const total = spans.length;
+
+        const step = () => {
+          const progress = index / total;
+          const eased = 1 - Math.pow(1 - progress, 4); // power4.out
+          const lettersThisFrame = Math.ceil(1 + eased * 4); // entre 1 et 5
+
+          for (let i = 0; i < lettersThisFrame && index < total; i++) {
+            spans[index].style.opacity = "1";
+            index++;
+          }
+
+          if (index < total) {
+            requestAnimationFrame(step);
+          }
+        };
+
+        requestAnimationFrame(step);
+      };
+
       const observer = new IntersectionObserver(
         ([entry]) => {
-          if (entry.isIntersecting) {
-            const spans = el.querySelectorAll("span");
-            spans.forEach((span) => {
-              span.style.opacity = "1";
-            });
+          if (entry.isIntersecting && !hasPlayed) {
+            hasPlayed = true;
+            revealWithRAF();
           }
         },
         { threshold: 0.3 }
