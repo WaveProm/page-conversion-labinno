@@ -1,6 +1,5 @@
 "use client";
 import useParallax from "@/components/hooks/useParallax";
-import { useLetterReveal } from "@/components/hooks/useLetterReveal";
 
 export default function BgSection({
   bg,
@@ -12,7 +11,6 @@ export default function BgSection({
   fetchPriority = "auto",
 }) {
   useParallax();
-  useLetterReveal();
 
   const fitClass =
     objectFit === "contain"
