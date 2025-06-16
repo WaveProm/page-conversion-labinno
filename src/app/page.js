@@ -26,7 +26,6 @@ export default function Main() {
   return (
     <main className="w-screen">
       <BgSection bg="labinno-new-hero.mp4" overlayOpacity={0.66} type="video">
-        <h1>+ 15 ans d’expérience</h1>
         <p className="font-bold mb-2">
           Futur propriétaire de villa en Suisse romande ?
         </p>
@@ -50,6 +49,7 @@ export default function Main() {
           </CTA>
         </div>
         <small>*Rapide et sans engagement</small>
+        <h2>+ 15 ans d’expérience</h2>
         <ReviewCarousel />
       </BgSection>
 
