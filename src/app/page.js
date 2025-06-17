@@ -5,6 +5,7 @@ import CTA from "../components/CTA";
 import CAL from "../components/CAL";
 import Footer from "../components/Footer";
 import ReviewCarousel from "@/components/ReviewCarousel";
+import ScrollProgress from "@/components/ScrollProgress";
 import { useIntersectionObserver } from "@/components/hooks/useIO";
 import { tracker } from "@/lib/tracker";
 import { useEffect } from "react";
@@ -25,6 +26,7 @@ export default function Main() {
   useIntersectionObserver();
   return (
     <main className="w-screen">
+      <ScrollProgress />
       <BgSection bg="labinno-new-hero.mp4" overlayOpacity={0.66} type="video">
         <p className="font-bold mb-2">
           Futur propriétaire de villa en Suisse romande ?
@@ -113,8 +115,8 @@ export default function Main() {
             Je réserve ma consultation offerte
           </CTA>
 
-          <CTA type="Appel" label="section-autorité" href="tel:+41766359652">
-            Appelez le [076 123 45 67]
+          <CTA type="Appel" label="section-autorité" href="tel:+41796589638">
+            Appelez le +41 79 658 96 38
           </CTA>
         </div>
       </BgSection>
@@ -164,8 +166,8 @@ export default function Main() {
             Je réserve ma consultation offerte
           </CTA>
 
-          <CTA type="Appel" label="section-valeur" href="tel:+41766359652">
-            Appelez le [076 123 45 67]
+          <CTA type="Appel" label="section-valeur" href="tel:+41796589638">
+            Appelez le +41 79 658 96 38
           </CTA>
         </div>
       </BgSection>
@@ -235,9 +237,9 @@ export default function Main() {
           <CTA
             type="Appel"
             label="section-fonctionnement"
-            href="tel:+41766359652"
+            href="tel:+41796589638"
           >
-            Appelez le [076 123 45 67]
+            Appelez le +41 79 658 96 38
           </CTA>
         </div>
       </BgSection>
@@ -296,9 +298,9 @@ export default function Main() {
             <CTA
               type="Appel"
               label="section-last-chance"
-              href="tel:+41766359652"
+              href="tel:+41796589638"
             >
-              Appelez le [076 123 45 67]
+              Appelez le +41 79 658 96 38
             </CTA>
           </div>
         </div>

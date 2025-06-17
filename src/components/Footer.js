@@ -11,27 +11,19 @@ export default function Footer() {
           </p>
           <p>
             <a
-              href="tel:+41761234567"
-              className="hover:underline text-[#d2ba86]"
+              href="tel:+41796589638"
+              className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
             >
-              +41 76 123 45 67
-            </a>
-          </p>
-          <p>
-            <a
-              href="https://www.linkedin.com/company/labinno"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:underline"
-            >
-              Suivez LABINNO sur{" "}
-              <span className="text-[#d2ba86]">LinkedIn</span>
+              +41 79 658 96 38
             </a>
           </p>
 
           <small className="block text-xs text-gray-400 mt-4">
             © {new Date().getFullYear()} LABINNO |{" "}
-            <Link href="/mlpc" className="hover:underline">
+            <Link
+              href="/mlpc"
+              className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
+            >
               Mentions & Politique
             </Link>
           </small>
