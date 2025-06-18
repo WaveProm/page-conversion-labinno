@@ -19,6 +19,7 @@ export default function Main() {
       sessionStorage.setItem(key, "1");
     }
   }, []);
+
   const scrollToCal = () => {
     const el = document.getElementById("calendrier");
     if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -50,9 +51,10 @@ export default function Main() {
             Je réserve ma consultation offerte
           </CTA>
         </div>
-        <small>*Rapide et sans engagement</small>
+        <small className="-translate-y-5 block">
+          *Rapide et sans engagement
+        </small>
         <h2>+ 15 ans d’expérience</h2>
-        <ReviewCarousel />
       </BgSection>
 
       <BgSection bg="lake-geneva.mp4" overlayOpacity={0.66} type="video">
@@ -270,6 +272,8 @@ export default function Main() {
           Choisissez une date qui vous arrange et réservez en un clic pour
           démarrer votre projet de villa dès maintenant.
         </p>
+        <h1 className="mt-12">Ce que nos clients disent de nous</h1>
+        <ReviewCarousel />
       </BgSection>
 
       <CAL />

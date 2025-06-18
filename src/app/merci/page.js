@@ -58,7 +58,7 @@ export default function Merci() {
               </a>
               {", "}
               <a
-                href="https://www.instagram.com/labinno" // à remplacer
+                href="https://www.instagram.com/lab_inno/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
@@ -67,7 +67,7 @@ export default function Merci() {
               </a>
               {" et "}
               <a
-                href="https://www.facebook.com/labinno" // à remplacer
+                href="https://www.facebook.com/people/LABINNO/61572885830955/#"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
