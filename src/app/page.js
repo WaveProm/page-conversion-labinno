@@ -247,6 +247,8 @@ export default function Main() {
       </BgSection>
 
       <BgSection>
+        <h1 className="mt-12">Ce que nos clients disent de nous</h1>
+        <ReviewCarousel />
         <h1>Et si votre villa d’exception commençait aujourd’hui ?</h1>
         <h2>Concrétisez votre projet avec votre consultation offerte</h2>
         <small>*Offert, rapide et sans engagement</small>
@@ -272,8 +274,6 @@ export default function Main() {
           Choisissez une date qui vous arrange et réservez en un clic pour
           démarrer votre projet de villa dès maintenant.
         </p>
-        <h1 className="mt-12">Ce que nos clients disent de nous</h1>
-        <ReviewCarousel />
       </BgSection>
 
       <CAL />

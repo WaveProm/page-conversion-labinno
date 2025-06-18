@@ -27,7 +27,7 @@ export default function ReviewCarousel() {
       <button
         onClick={prev}
         aria-label="Avis précédent"
-        className="text-xl text-gray-700"
+        className="text-xl text-gray-700 pr-6"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -57,7 +57,7 @@ export default function ReviewCarousel() {
       <button
         onClick={next}
         aria-label="Avis suivant"
-        className="text-xl text-gray-700"
+        className="text-xl text-gray-700 pl-6"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
