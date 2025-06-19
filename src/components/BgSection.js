@@ -1,5 +1,7 @@
 "use client";
 
+import { cloneElement, Children, isValidElement } from "react";
+
 export default function BgSection({
   bg,
   overlayOpacity = 0.5,
@@ -15,6 +17,15 @@ export default function BgSection({
       : objectFit === "cover"
       ? "object-cover"
       : "object-cover";
+
+  const enhancedChildren = Children.map(children, (child) => {
+    if (!isValidElement(child)) return child;
+
+    const existingClassName = child.props.className || "";
+    return cloneElement(child, {
+      className: `${existingClassName} fade-child`.trim(),
+    });
+  });
 
   return (
     <section
@@ -49,8 +60,8 @@ export default function BgSection({
       )}
 
       <div className="relative z-10 h-auto flex items-start lg:items-center justify-start p-8 pt-12 text-gray-400 lg:text-white lg:pl-24">
-        <div className="section-content w-full lg:max-w-[55%] opacity-0 transition-opacity duration-700">
-          {children}
+        <div className="section-content w-full lg:max-w-[55%]">
+          {enhancedChildren}
         </div>
       </div>
     </section>

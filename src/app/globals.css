@@ -65,11 +65,19 @@ p {
   animation: fadeInLeft 0.6s cubic-bezier(0.27, 0.57, 0.06, 0.99);
 }
 
-.section-content {
+.fade-child {
   opacity: 0;
-  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(20px);
+  transition: opacity 600ms ease-out var(--delay),
+    transform 600ms ease-out var(--delay);
 }
 
-.section-content.visible {
+.fade-in {
   opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(20px);
 }

@@ -54,12 +54,14 @@ export default function Main() {
         <small className="-translate-y-5 block">
           *Rapide et sans engagement
         </small>
-        <h2>+ 15 ans d’expérience</h2>
+        <h2>
+          + 15 ans d’expérience | Ingénieurs, architects et direction de travaux
+        </h2>
       </BgSection>
 
       <BgSection bg="lake-geneva.mp4" overlayOpacity={0.66} type="video">
         <h1>Ces situations vous parlent ?</h1>
-        <p className="mt-4">
+        <p className="mt-4 ">
           <span className="text-[#d2ba86]">&mdash;</span> Vous avez une idée de
           projet en tête, mais vous ne savez pas par où commencer.
         </p>
@@ -67,7 +69,7 @@ export default function Main() {
           <span className="text-[#d2ba86]">&mdash;</span> Vous ne savez pas à
           qui faire confiance pour un projet aussi important.
         </p>
-        <p className="mt-4">
+        <p className="mt-4 ">
           <span className="text-[#d2ba86]">&mdash;</span> Vous voulez faire les
           bons choix et valider votre projet avec un expert.
         </p>
@@ -279,34 +281,28 @@ export default function Main() {
       <CAL />
 
       <BgSection>
-        <div id="contact">
-          <h1>Pas encore le moment pour votre consultation ?</h1>
-          <h2>Si vous avez des questions, parlons-en tout de suite.</h2>
-          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
-            1. Échangez sur votre projet avec un expert
-          </p>
-          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
-            2. Obtenez des réponses claires à vos questions
-          </p>
-          <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
-            3. Recevez des conseils sur les prochaines étapes
-          </p>
-          <p className="text-gray-400 mt-4 max-w-xl">
-            Pas besoin de tout avoir défini : Une envie, une idée, ou une simple
-            question suffisent.
-          </p>
-          <p className="text-gray-400 mt-4 max-w-xl italic">
-            Appelez-nous dès maintenant pour y voir plus clair en un instant.
-          </p>
-          <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
-            <CTA
-              type="Appel"
-              label="section-last-chance"
-              href="tel:+41796589638"
-            >
-              Appelez le +41 79 658 96 38
-            </CTA>
-          </div>
+        <h1 id="contact">Pas encore le moment pour votre consultation ?</h1>
+        <h2>Si vous avez des questions, parlons-en tout de suite.</h2>
+        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
+          1. Échangez sur votre projet avec un expert
+        </p>
+        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
+          2. Obtenez des réponses claires à vos questions
+        </p>
+        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
+          3. Recevez des conseils sur les prochaines étapes
+        </p>
+        <p className="text-gray-400 mt-4 max-w-xl">
+          Pas besoin de tout avoir défini : Une envie, une idée, ou une simple
+          question suffisent.
+        </p>
+        <p className="text-gray-400 mt-4 max-w-xl italic">
+          Appelez-nous dès maintenant pour y voir plus clair en un instant.
+        </p>
+        <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
+          <CTA type="Appel" label="section-last-chance" href="tel:+41796589638">
+            Appelez le +41 79 658 96 38
+          </CTA>
         </div>
       </BgSection>
       <Footer />
