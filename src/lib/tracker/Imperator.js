@@ -1,3 +1,5 @@
+import dayjs from "dayjs";
+
 class Imperator {
   constructor(uuid) {
     this.uuid = uuid;
@@ -7,7 +9,7 @@ class Imperator {
     const data = {
       uuid: this.uuid,
       event,
-      timestamp: new Date().toISOString(),
+      timestamp: dayjs().format(),
       ...payload,
     };
 

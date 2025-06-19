@@ -15,7 +15,7 @@ export default function TopRightLogo() {
 
   return (
     <div
-      className={`fixed top-6 right-6 z-10 w-[120px] h-auto pointer-events-none transition-opacity duration-500 ${
+      className={`fixed top-6 right-6 z-10 w-[120px] lg:w-[160px] h-auto pointer-events-none transition-opacity duration-500 ${
         visible ? "opacity-80" : "opacity-0"
       } hover:opacity-100`}
     >

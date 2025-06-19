@@ -2,7 +2,7 @@ export default function CAL() {
   return (
     <div id="calendrier" className="max-w-3xl mx-auto my-16 px-4">
       <iframe
-        src="https://cal.com/yargh/30min?theme=light&embed=1"
+        src="https://cal.com/hanane-loumassine/45min?theme=light&embed=1"
         width="100%"
         height="800"
         style={{ border: "none", borderRadius: "8px" }}
