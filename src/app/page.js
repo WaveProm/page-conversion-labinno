@@ -192,28 +192,26 @@ export default function Main() {
           transformons vos rêves en réalité.
         </p>
         <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
-          1. Définir le projet
+          1. Réservez votre consultation offerte
         </p>
         <p className="mt-4 max-w-xl  text-gray-400 lg:text-white">
-          Choisir un terrain : S’il n’est pas encore acquis, nous pouvons aussi
-          vous aider à l’évaluer. <br /> <br />
-          Déterminer vos besoins : Surface, nombre de pièces, style
-          architectural, orientation, budget.
+          Nous échangeons sur vos besoins, vos envies et vos attentes pour
+          définir votre projet : Évaluation du terrain, surface, nombre de
+          pièces, style architectural, orientation, budget.
         </p>
         <p className="pl-4 border-l-2 border-[#d2ba86] my-10  text-gray-400 lg:text-white">
-          2. Établissez un plan clair
+          2. Validez le budget global et le délai final
         </p>
         <p className="mt-4 max-w-xl  text-gray-400 lg:text-white">
-          Fixer un budget global et un délais et les valider avec un engagement
-          : Incluant construction, honoraires, taxes, aménagements extérieurs.
+          Engagement incluant construction, honoraires, taxes et aménagements
+          extérieurs.
         </p>
         <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
-          3. Affinez et validez
+          3. Nous réalisons les études préliminaires
         </p>
         <p className=" mt-4 max-w-xl  text-gray-400 lg:text-white">
-          Études préliminaires (esquisse, avant projets) : Dépôt et obtention du
-          permis de construire ainsi que l'établissement du dossier consultation
-          des entreprises.
+          Dépôt et obtention du permis de construire ainsi que l'établissement
+          du dossier consultation des entreprises.
         </p>
         <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
           4. Nous assurons la gestion de votre chantier
