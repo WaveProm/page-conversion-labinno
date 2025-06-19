@@ -248,13 +248,16 @@ export default function Main() {
           </CTA>
         </div>
       </BgSection>
-
-      <BgSection>
-        <h1 className="mt-12 transform translate-y-10">Ce qu'ils en disent</h1>
+      <div className="px-8 lg:px-24">
+        <h1 className="mt-12 transform translate-y-10 lg:transform lg:translate-y-4">
+          Ce qu'ils en disent
+        </h1>
         <ReviewCarousel />
+      </div>
+      <BgSection>
         <h1>Et si votre villa d’exception commençait aujourd’hui ?</h1>
         <h2>Concrétisez votre projet avec votre consultation offerte</h2>
-        <small>*Offert, rapide et sans engagement</small>
+        <small>*Rapide et sans engagement</small>
 
         <p className="text-gray-400 mt-4">
           Recevez des conseils concrets adaptés à vos besoins et repartez avec
