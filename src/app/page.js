@@ -35,7 +35,7 @@ export default function Main() {
           Futur propriétaire de villa en Suisse romande ?
         </p>
         <h1>
-          Construisez votre villa d’exception sans imprévus, sans dépassement de
+          Construisez votre villa d’exception sans imprévu, sans dépassement de
           budget et sans compromis.
         </h1>
         <p className="mt-4 ">
@@ -87,7 +87,7 @@ export default function Main() {
         <h1>Une méthode née du terrain… Et d’une prise de conscience</h1>
         <p className="mt-4">
           Forte de 15 ans à piloter des projets complexes en Suisse et à
-          l’international, dans les plus grandes entreprises de construction,
+          l’international dans les plus grandes entreprises de construction,
           Hanane Loumassine a acquis une expertise technique rare.
         </p>
         <p className="mt-4">
@@ -211,8 +211,8 @@ export default function Main() {
           3. Nous réalisons les études préliminaires
         </p>
         <p className=" mt-4 max-w-xl  text-gray-400 lg:text-white">
-          Dépôt et obtention du permis de construire ainsi que l'établissement
-          du dossier consultation des entreprises.
+          Dépôt et obtention du permis de construire ainsi qu'établissement du
+          dossier consultation des entreprises.
         </p>
         <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
           4. Nous assurons la gestion de votre chantier
@@ -225,7 +225,7 @@ export default function Main() {
           5. Emménagez dans votre villa d’exception
         </p>
         <p className=" mt-4 max-w-xl  text-gray-400 lg:text-white">
-          Vous emménagez dans votre villa avec une tranquillité d’esprit totale
+          Vous emménagez dans votre villa avec une tranquillité d’esprit totale,
           après un chantier mené sans stress et sans imprévu.
         </p>
         <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
@@ -250,7 +250,7 @@ export default function Main() {
       </BgSection>
 
       <BgSection>
-        <h1 className="mt-12">Ce qu'ils en disent</h1>
+        <h1 className="mt-12 transform translate-y-10">Ce qu'ils en disent</h1>
         <ReviewCarousel />
         <h1>Et si votre villa d’exception commençait aujourd’hui ?</h1>
         <h2>Concrétisez votre projet avec votre consultation offerte</h2>

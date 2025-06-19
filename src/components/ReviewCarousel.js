@@ -22,7 +22,7 @@ export default function ReviewCarousel() {
   const review = reviews[index];
 
   return (
-    <div className="flex items-center justify-center w-full lg:w-[80%] space-x-1 h-[220px] lg:h-[300px]">
+    <div className="flex items-center justify-center w-full lg:w-[80%] space-x-1 h-[220px] lg:h-[200px] mb-4">
       {/* Flèche gauche */}
       <button
         onClick={prev}

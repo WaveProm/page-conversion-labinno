@@ -31,7 +31,7 @@ export default function Merci() {
             <p>
               Répondez "OK" au mail de confirmation que vous allez recevoir. (Si
               vous ne le trouvez pas, regardez dans le dossier courrier
-              indésirable / spam de votre boîte e-mail.)
+              indésirable/spam de votre boîte e-mail.)
             </p>
           </div>
 

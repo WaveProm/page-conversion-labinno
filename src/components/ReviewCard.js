@@ -14,7 +14,7 @@ export default function ReviewCard({
   ));
 
   return (
-    <div className={`text-gray-600  md:w-[60%] mt-6 ${className}`}>
+    <div className={`text-gray-600  md:w-[60%] ${className}`}>
       <div className="flex items-center space-x-4 mb-2">
         <Image
           src={photo}
