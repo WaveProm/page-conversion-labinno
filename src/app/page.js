@@ -78,15 +78,15 @@ export default function Main() {
 
       <BgSection>
         <h1>Ces situations vous parlent ?</h1>
-        <p className="mt-4 ">
+        <p className="mt-4 text-gray-400">
           <span className="text-[#d2ba86]">&mdash;</span> Vous avez une idée de
           projet en tête, mais vous ne savez pas par où commencer.
         </p>
-        <p className="mt-4 ">
+        <p className="mt-4  text-gray-400">
           <span className="text-[#d2ba86]">&mdash;</span> Vous ne savez pas à
           qui faire confiance pour un projet aussi important.
         </p>
-        <p className="mt-4 ">
+        <p className="mt-4  text-gray-400">
           <span className="text-[#d2ba86]">&mdash;</span> Vous voulez faire les
           bons choix et valider votre projet avec un expert.
         </p>
@@ -273,24 +273,24 @@ export default function Main() {
         <h2>Concrétisez votre projet avec votre consultation offerte</h2>
         <small>*Rapide et sans engagement</small>
 
-        <p className="text-gray-400 mt-4">
+        <p className="mt-4 text-gray-400 lg:text-white ">
           Recevez des conseils concrets adaptés à vos besoins et repartez avec
           des solutions actionnables pour donner vie à votre projet.
         </p>
-        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
+        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
           1. Expliquez-nous vos besoins et vos attentes
         </p>
-        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
+        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400 lg:text-white">
           2. Obtenez des recommandations personnalisées
         </p>
-        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
+        <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400lg:text-white">
           3. Bénéficiez d’une étude de conception et financière
         </p>
-        <p className="text-gray-400 mt-4 max-w-xl">
+        <p className="text-gray-400 mt-4 lg:text-white">
           Places limitées chaque mois pour garantir un accompagnement de
           qualité.
         </p>
-        <p className="text-gray-400 mt-4 max-w-xl">
+        <p className="text-gray-400 mt-4  lg:text-white">
           Choisissez une date qui vous arrange et réservez en un clic pour
           démarrer votre projet de villa dès maintenant.
         </p>
