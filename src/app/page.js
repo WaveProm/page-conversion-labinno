@@ -57,7 +57,8 @@ export default function Main() {
           *Rapide et sans engagement
         </small>
         <h2>
-          + 15 ans d’expérience | Ingénieurs, architects et direction de travaux
+          + 15 ans d’expérience | Ingénieurs, architectes et direction de
+          travaux
         </h2>
       </BgSection>
 
@@ -249,7 +250,7 @@ export default function Main() {
       </BgSection>
 
       <BgSection>
-        <h1 className="mt-12">Ce que nos clients disent de nous</h1>
+        <h1 className="mt-12">Ce qu'ils en disent</h1>
         <ReviewCarousel />
         <h1>Et si votre villa d’exception commençait aujourd’hui ?</h1>
         <h2>Concrétisez votre projet avec votre consultation offerte</h2>

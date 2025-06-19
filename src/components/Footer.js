@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="w-full lg:max-w-[55%] text-sm space-y-2">
           <p>
             LABINNO | Ingénieurs <span className="text-[#d2ba86]">&</span>{" "}
-            Architects
+            Architectes
           </p>
           <p>
             <a
