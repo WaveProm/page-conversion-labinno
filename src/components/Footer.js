@@ -14,7 +14,7 @@ export default function Footer() {
               href="tel:+41796589638"
               className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
             >
-              +41 79 658 96 38
+              079 658 96 38
             </a>
           </p>
 
