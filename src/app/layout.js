@@ -28,6 +28,20 @@ export default function RootLayout({ children }) {
             `,
           }}
         />
+        <Script
+          id="google-ads-phone"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-16919396982/JaVZCO3V0d4aEPaE5oM_', {
+        'phone_conversion_number': '+41 79 658 96 38'
+      });
+    `,
+          }}
+        />
       </head>
       <body>
         <noscript>
