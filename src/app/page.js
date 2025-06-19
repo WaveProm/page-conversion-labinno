@@ -136,8 +136,8 @@ export default function Main() {
             Je réserve ma consultation offerte
           </CTA>
 
-          <CTA type="Appel" label="section-autorité" href="tel:+41796589638">
-            Appelez le +41 79 658 96 38
+          <CTA type="Appel" label="section-autorité" href="tel:0796589638">
+            Appelez le 079 658 96 38
           </CTA>
         </div>
       </BgSection>
@@ -187,8 +187,8 @@ export default function Main() {
             Je réserve ma consultation offerte
           </CTA>
 
-          <CTA type="Appel" label="section-valeur" href="tel:+41796589638">
-            Appelez le +41 79 658 96 38
+          <CTA type="Appel" label="section-valeur" href="tel:0796589638">
+            Appelez le 079 658 96 38
           </CTA>
         </div>
       </BgSection>
@@ -256,9 +256,9 @@ export default function Main() {
           <CTA
             type="Appel"
             label="section-fonctionnement"
-            href="tel:+41796589638"
+            href="tel:0796589638"
           >
-            Appelez le +41 79 658 96 38
+            Appelez le 079 658 96 38
           </CTA>
         </div>
       </BgSection>
@@ -318,8 +318,8 @@ export default function Main() {
           Appelez-nous dès maintenant pour y voir plus clair en un instant.
         </p>
         <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
-          <CTA type="Appel" label="section-last-chance" href="tel:+41796589638">
-            Appelez le +41 79 658 96 38
+          <CTA type="Appel" label="section-last-chance" href="tel:0796589638">
+            Appelez le 079 658 96 38
           </CTA>
         </div>
       </BgSection>
