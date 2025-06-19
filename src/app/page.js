@@ -248,7 +248,7 @@ export default function Main() {
           </CTA>
         </div>
       </BgSection>
-      <div className="px-8 lg:px-24 lg:translate-y-24">
+      <div className="px-8 lg:px-24 lg:translate-y-24 overflow-x-hidden">
         <h1 className="mt-12 transform translate-y-10 lg:transform lg:translate-y-4">
           Ce qu'ils en disent
         </h1>
