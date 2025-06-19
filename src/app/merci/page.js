@@ -29,18 +29,17 @@ export default function Merci() {
           <div>
             <h2 className="mb-2">Première étape :</h2>
             <p>
-              Répondez <strong>[OK]</strong> au mail de confirmation que vous
-              allez recevoir. Si vous ne le trouvez pas, regardez dans le
-              dossier <strong>courrier indésirable / spam</strong> de votre
-              boîte e-mail.
+              Répondez "OK" au mail de confirmation que vous allez recevoir. (Si
+              vous ne le trouvez pas, regardez dans le dossier courrier
+              indésirable / spam de votre boîte e-mail.)
             </p>
           </div>
 
           <div>
             <h2 className="mb-2">Deuxième étape :</h2>
             <p>
-              Confirmez votre rendez-vous en cliquant sur le bouton encadré en
-              rouge.
+              Ajoutez votre rendez-vous à votre calendrier à l'aide du lien dans
+              votre mail de confirmation.
             </p>
           </div>
 
