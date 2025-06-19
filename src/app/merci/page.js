@@ -18,7 +18,7 @@ export default function Merci() {
   return (
     <main>
       <BgSection
-        bg="/wooden.mp4"
+        bg="/lake-city.mp4"
         type="video"
         overlayOpacity={0.6}
         className="mb-0"

@@ -30,7 +30,7 @@ export default function Main() {
     <main className="w-screen">
       <ScrollProgress />
       <Brand />
-      <BgSection bg="labinno-new-hero.mp4" overlayOpacity={0.66} type="video">
+      <BgSection bg="hero.mp4" overlayOpacity={0.66} type="video">
         <p className="font-bold mb-2">
           Futur propriétaire de villa en Suisse romande ?
         </p>
@@ -38,7 +38,7 @@ export default function Main() {
           Construisez votre villa d’exception sans imprévu, sans dépassement de
           budget et sans compromis.
         </h1>
-        <p className="mt-4 ">
+        <p className="mt-4  ">
           Obtenez votre étude de conception et votre estimation budgétaire en
           réservant votre consultation offerte en 30 secondes.
         </p>
@@ -63,6 +63,20 @@ export default function Main() {
       </BgSection>
 
       <BgSection bg="lake-geneva.mp4" overlayOpacity={0.66} type="video">
+        <h1>Spécialistes de l'arc lémanique</h1>
+        <p className="mt-4 text-gray-400 lg:text-white">
+          Nous possédons une expertise approfondie des normes de construction
+          locales spécifiques aux cantons de Genève et Vaud.
+        </p>
+        <h1 className="mt-4">Une expertise complète</h1>
+        <p className="mt-4 text-gray-400 lg:text-white">
+          Notre équipe coordonne ses compétences uniques en architecture,
+          ingénierie et direction de travaux au service de votre projet pour
+          vous garantir des résultats exceptionnels.
+        </p>
+      </BgSection>
+
+      <BgSection>
         <h1>Ces situations vous parlent ?</h1>
         <p className="mt-4 ">
           <span className="text-[#d2ba86]">&mdash;</span> Vous avez une idée de
@@ -248,13 +262,13 @@ export default function Main() {
           </CTA>
         </div>
       </BgSection>
-      <div className="px-8 lg:px-24 lg:translate-y-24 overflow-x-hidden">
-        <h1 className="mt-12 transform translate-y-10 lg:transform lg:translate-y-4">
+      <div className="px-8 lg:px-24 overflow-x-hidden">
+        <h1 className="mt-12 transform translate-y-8 lg:tranform lg:translate-y-0">
           Ce qu'ils en disent
         </h1>
         <ReviewCarousel />
       </div>
-      <BgSection>
+      <BgSection bg="enter.mp4" overlayOpacity={0.66} type="video">
         <h1>Et si votre villa d’exception commençait aujourd’hui ?</h1>
         <h2>Concrétisez votre projet avec votre consultation offerte</h2>
         <small>*Rapide et sans engagement</small>
@@ -309,6 +323,7 @@ export default function Main() {
           </CTA>
         </div>
       </BgSection>
+
       <Footer />
     </main>
   );
