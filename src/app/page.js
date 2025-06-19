@@ -6,6 +6,7 @@ import CAL from "../components/CAL";
 import Footer from "../components/Footer";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import ScrollProgress from "@/components/ScrollProgress";
+import Brand from "@/components/Brand";
 import { useIntersectionObserver } from "@/components/hooks/useIO";
 import { tracker } from "@/lib/tracker";
 import { useEffect } from "react";
@@ -28,6 +29,7 @@ export default function Main() {
   return (
     <main className="w-screen">
       <ScrollProgress />
+      <Brand />
       <BgSection bg="labinno-new-hero.mp4" overlayOpacity={0.66} type="video">
         <p className="font-bold mb-2">
           Futur propriétaire de villa en Suisse romande ?
