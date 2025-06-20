@@ -19,17 +19,14 @@ export function useIntersectionObserver() {
             child.classList.remove("fade-in", "fade-out");
             void child.offsetWidth;
 
-            const delay =
-              isIn && scrollingUp
-                ? (total - 1 - i) * 100
-                : i * 100;
+            const delay = isIn && scrollingUp ? (total - 1 - i) * 100 : i * 100;
 
             child.classList.add(isIn ? "fade-in" : "fade-out");
             child.style.setProperty("--delay", `${delay}ms`);
           });
         });
       },
-      { threshold: 0.3 }
+      { threshold: 0.4 }
     );
 
     const targets = document.querySelectorAll(".section-content");
