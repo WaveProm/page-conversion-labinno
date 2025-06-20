@@ -1,6 +1,6 @@
 export default function CAL() {
   return (
-    <div id="calendrier" className="max-w-3xl mx-auto my-16 px-4">
+    <div id="reservation" className="max-w-3xl mx-auto my-16 px-4">
       <iframe
         src="https://cal.com/hanane-loumassine/45min?theme=light&embed=1"
         width="100%"

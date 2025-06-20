@@ -30,7 +30,12 @@ export default function Main() {
     <main className="w-screen">
       <ScrollProgress />
       <Brand />
-      <BgSection bg="hero.mp4" overlayOpacity={0.66} type="video">
+      <BgSection
+        bg="hero.mp4"
+        overlayOpacityLg={0.6}
+        overlayOpacitySm={0.3}
+        type="video"
+      >
         <p className="font-bold mb-2">
           Futur propriétaire de villa en Suisse romande ?
         </p>
@@ -62,7 +67,12 @@ export default function Main() {
         </h2>
       </BgSection>
 
-      <BgSection bg="lake-geneva.mp4" overlayOpacity={0.66} type="video">
+      <BgSection
+        bg="lake-geneva.mp4"
+        overlayOpacityLg={0.6}
+        overlayOpacitySm={0.3}
+        type="video"
+      >
         <h1>Spécialistes de l'arc lémanique</h1>
         <p className="mt-4 text-gray-400 lg:text-white">
           Nous possédons une expertise approfondie des normes de construction
@@ -93,8 +103,10 @@ export default function Main() {
       </BgSection>
 
       <BgSection
+        id="notre-methode"
         bg="HH.png"
-        overlayOpacity={0.55}
+        overlayOpacityLg={0.5}
+        overlayOpacitySm={0.3}
         type="image"
         objectFit="contain"
       >
@@ -195,7 +207,8 @@ export default function Main() {
 
       <BgSection
         bg="birds.mp4"
-        overlayOpacity={0.55}
+        overlayOpacityLg={0.6}
+        overlayOpacitySm={0.3}
         type="video"
         objectFit="cover"
       >
@@ -268,10 +281,18 @@ export default function Main() {
         </h1>
         <ReviewCarousel />
       </div>
-      <BgSection bg="enter.mp4" overlayOpacity={0.66} type="video">
-        <h1>Et si votre villa d’exception commençait aujourd’hui ?</h1>
-        <h2>Concrétisez votre projet avec votre consultation offerte</h2>
-        <small>*Rapide et sans engagement</small>
+      <BgSection
+        id="consultation-offerte"
+        bg="enter.mp4"
+        overlayOpacityLg={0.6}
+        overlayOpacitySm={0.3}
+        type="video"
+      >
+        <h1>Concrétisez votre projet avec votre consultation offerte</h1>
+        <small className="-translate-y-5 block">
+          *Rapide et sans engagement
+        </small>
+        <h2>Et si votre villa d’exception commençait aujourd’hui ?</h2>
 
         <p className="mt-4 text-gray-400 lg:text-white ">
           Recevez des conseils concrets adaptés à vos besoins et repartez avec
@@ -299,7 +320,9 @@ export default function Main() {
       <CAL />
 
       <BgSection>
-        <h1 id="contact">Pas encore le moment pour votre consultation ?</h1>
+        <h1 id="nous-appeler">
+          Pas encore le moment pour votre consultation ?
+        </h1>
         <h2>Si vous avez des questions, parlons-en tout de suite.</h2>
         <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-400">
           1. Échangez sur votre projet avec un expert
