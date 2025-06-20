@@ -280,7 +280,7 @@ export default function Main() {
       <BgSection
         id="consultation-offerte"
         bg="enter.mp4"
-        overlayOpacity={0.6}
+        overlayclassName="opacity-20 lg:opacity-60"
         type="video"
       >
         <h1>Concrétisez votre projet avec votre consultation offerte</h1>
