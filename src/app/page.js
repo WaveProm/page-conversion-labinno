@@ -32,7 +32,7 @@ export default function Main() {
       <Brand />
       <BgSection
         bg="hero.mp4"
-        overlayOpacity={0.6}
+        overlayclassName="opacity-20 lg:opacity-60"
         type="video"
       >
         <p className="font-bold mb-2">
@@ -68,7 +68,7 @@ export default function Main() {
 
       <BgSection
         bg="lake-geneva.mp4"
-        overlayOpacity={0.6}
+        overlayclassName="opacity-20 lg:opacity-60"
         type="video"
       >
         <h1>Spécialistes de l'arc lémanique</h1>
@@ -103,7 +103,7 @@ export default function Main() {
       <BgSection
         id="notre-methode"
         bg="HH.png"
-        overlayOpacity={0.6}
+        overlayclassName="opacity-20 lg:opacity-50"
         type="image"
         objectFit="contain"
       >
@@ -204,7 +204,7 @@ export default function Main() {
 
       <BgSection
         bg="birds.mp4"
-        overlayOpacity={0.6}
+        overlayclassName="opacity-20 lg:opacity-60"
         type="video"
         objectFit="cover"
       >

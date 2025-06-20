@@ -5,7 +5,7 @@ import { cloneElement, Children, isValidElement } from "react";
 export default function BgSection({
   id,
   bg,
-  overlayOpacity = 0.5,
+  overlayclassName = "",
   children,
   className = "",
   type = "image",
@@ -55,8 +55,8 @@ export default function BgSection({
             />
           )}
           <div
-            className="absolute inset-0 bg-black lg:block"
-            style={{ opacity: overlayOpacity }}
+            className={`absolute inset-0 bg-black lg:block ${overlayclassName}`}
+            //style={{ opacity: overlayOpacity }}
           />
         </div>
       )}
