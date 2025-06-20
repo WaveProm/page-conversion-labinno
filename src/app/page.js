@@ -32,8 +32,7 @@ export default function Main() {
       <Brand />
       <BgSection
         bg="hero.mp4"
-        overlayOpacityLg={0.6}
-        overlayOpacitySm={0.3}
+        overlayOpacity={0.6}
         type="video"
       >
         <p className="font-bold mb-2">
@@ -69,8 +68,7 @@ export default function Main() {
 
       <BgSection
         bg="lake-geneva.mp4"
-        overlayOpacityLg={0.6}
-        overlayOpacitySm={0.3}
+        overlayOpacity={0.6}
         type="video"
       >
         <h1>Spécialistes de l'arc lémanique</h1>
@@ -105,8 +103,7 @@ export default function Main() {
       <BgSection
         id="notre-methode"
         bg="HH.png"
-        overlayOpacityLg={0.5}
-        overlayOpacitySm={0.3}
+        overlayOpacity={0.6}
         type="image"
         objectFit="contain"
       >
@@ -207,8 +204,7 @@ export default function Main() {
 
       <BgSection
         bg="birds.mp4"
-        overlayOpacityLg={0.6}
-        overlayOpacitySm={0.3}
+        overlayOpacity={0.6}
         type="video"
         objectFit="cover"
       >
@@ -275,7 +271,7 @@ export default function Main() {
           </CTA>
         </div>
       </BgSection>
-      <div className="px-8 lg:px-24 overflow-x-hidden">
+      <div className="px-8 lg:px-24 overflow-x-hidden mb-8">
         <h1 className="mt-12 transform translate-y-8 lg:tranform lg:translate-y-0">
           Ce qu'ils en disent
         </h1>
@@ -284,8 +280,7 @@ export default function Main() {
       <BgSection
         id="consultation-offerte"
         bg="enter.mp4"
-        overlayOpacityLg={0.6}
-        overlayOpacitySm={0.3}
+        overlayOpacity={0.6}
         type="video"
       >
         <h1>Concrétisez votre projet avec votre consultation offerte</h1>

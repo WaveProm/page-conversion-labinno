@@ -5,28 +5,19 @@ import { cloneElement, Children, isValidElement } from "react";
 export default function BgSection({
   id,
   bg,
-  overlayOpacitySm = 0.5,
-  overlayOpacityLg = 0.5,
+  overlayOpacity = 0.5,
   children,
   className = "",
   type = "image",
   objectFit = "cover",
   fetchPriority = "auto",
 }) {
-  const getOpacityClass = (value) => {
-    const percent = Math.round(value * 100);
-    const allowed = [0, 5, 10, 20, 25, 30, 40, 50, 60, 70, 75, 80, 90, 95, 100];
-    const closest = allowed.reduce((prev, curr) =>
-      Math.abs(curr - percent) < Math.abs(prev - percent) ? curr : prev
-    );
-    return `opacity-${closest}`;
-  };
-
-  const overlayOpacityClass = `${getOpacityClass(
-    overlayOpacitySm
-  )} lg:${getOpacityClass(overlayOpacityLg)}`;
-
-  const fitClass = objectFit === "contain" ? "object-contain" : "object-cover";
+  const fitClass =
+    objectFit === "contain"
+      ? "object-contain"
+      : objectFit === "cover"
+      ? "object-cover"
+      : "object-cover";
 
   const enhancedChildren = Children.map(children, (child) => {
     if (!isValidElement(child)) return child;
@@ -64,7 +55,8 @@ export default function BgSection({
             />
           )}
           <div
-            className={`absolute inset-0 bg-black ${overlayOpacityClass} lg:block`}
+            className="absolute inset-0 bg-black lg:block"
+            style={{ opacity: overlayOpacity }}
           />
         </div>
       )}
