@@ -20,7 +20,7 @@ export default function Merci() {
       <BgSection
         bg="/lake-city.mp4"
         type="video"
-        overlayclassName="opacity-20 lg:opacity-60"
+        overlayclassName="opacity-30 lg:opacity-60"
         className="mb-0"
       >
         <h1 className="mb-8">Merci, vous avez presque terminé.</h1>
