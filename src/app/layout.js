@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
       <body>
         <noscript>
           <iframe
-            src="https://umai.labinno-construction.ch/ns.html?id=GTM-5NQNZLBV"
+            src="https://www.googletagmanager.com/ns.html?id=GTM-5NQNZLBV"
             height="0"
             width="0"
             style={{ display: "none", visibility: "hidden" }}
