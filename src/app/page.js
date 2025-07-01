@@ -22,7 +22,7 @@ export default function Main() {
   }, []);
 
   const scrollToCal = () => {
-    const el = document.getElementById("calendrier");
+    const el = document.getElementById("reservation");
     if (el) el.scrollIntoView({ behavior: "smooth" });
   };
   useIntersectionObserver();
