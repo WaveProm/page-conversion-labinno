@@ -19,6 +19,13 @@ export default function RootLayout({ children }) {
           type="video/mp4"
           fetchPriority="high"
         />
+        <link
+          rel="preload"
+          as="video"
+          href="/lake-geneva.mp4"
+          type="video/mp4"
+          fetchPriority="high"
+        />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         {/**
          *  <Script
