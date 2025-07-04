@@ -1,8 +1,15 @@
-export default function CTA({ href, onClick, children, className = "" }) {
+"use client";
+
+export default function CTA({ type, href, children, className = "" }) {
+  const onClick = () =>
+    type === "Réservation"
+      ? document
+          .getElementById("reservation")
+          ?.scrollIntoView({ behavior: "smooth" })
+      : type === "Appel" && href && (window.location.href = href);
+
   return (
     <button
-      type=""
-      href={href}
       onClick={onClick}
       className={`
         inline-block

@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect } from "react";
 
 export function useIntersectionObserver() {
@@ -9,7 +11,6 @@ export function useIntersectionObserver() {
         entries.forEach((entry) => {
           const children = entry.target.querySelectorAll(".fade-child");
           const total = children.length;
-
           const isIn = entry.isIntersecting;
           const currentScrollY = window.scrollY;
           const scrollingUp = currentScrollY < lastScrollY;
