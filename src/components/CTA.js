@@ -1,6 +1,7 @@
 export default function CTA({ href, onClick, children, className = "" }) {
   return (
     <button
+      type=""
       href={href}
       onClick={onClick}
       className={`

@@ -12,20 +12,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="fr">
       <head>
-        <link
-          rel="preload"
-          as="video"
-          href="/hero.mp4"
-          type="video/mp4"
-          fetchPriority="high"
-        />
-        <link
-          rel="preload"
-          as="video"
-          href="/lake-geneva.mp4"
-          type="video/mp4"
-          fetchPriority="high"
-        />
+        <link rel="preload" as="video" href="/hero.webm" type="video/webm" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         {/**
          *  <Script
@@ -49,7 +36,7 @@ export default function RootLayout({ children }) {
             width="0"
             style={{ display: "none", visibility: "hidden" }}
           ></iframe>
-        </noscript>         
+        </noscript>
          */}
 
         {children}

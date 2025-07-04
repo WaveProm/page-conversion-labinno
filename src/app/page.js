@@ -20,9 +20,10 @@ export default function Main() {
       <ScrollProgress />
       <Brand />
       <BgSection
-        bg="hero.mp4"
+        bg="hero.webm"
         overlayclassName="opacity-30 lg:opacity-60"
         type="video"
+        preload="auto"
       >
         <p className="font-bold mb-2">
           Futur propriétaire de villa en Suisse romande ?
@@ -38,7 +39,6 @@ export default function Main() {
         <div className="flex flex-col gap-2 my-6 text-center md:flex-row lg:flex-row">
           <CTA
             type="Réservation"
-            label="section-hero"
             onClick={() => {
               scrollToCal();
             }}
@@ -56,9 +56,10 @@ export default function Main() {
       </BgSection>
 
       <BgSection
-        bg="lake-geneva.mp4"
+        bg="lake-geneva.webm"
         overlayclassName="opacity-30 lg:opacity-60"
         type="video"
+        preload="none"
       >
         <h1>Spécialistes de l'arc lémanique</h1>
         <p className="mt-4 text-gray-400 lg:text-white">
@@ -192,10 +193,11 @@ export default function Main() {
       </BgSection>
 
       <BgSection
-        bg="birds.mp4"
+        bg="birds.webm"
         overlayclassName="opacity-30 lg:opacity-60"
         type="video"
         objectFit="cover"
+        preload="none"
       >
         <h1 className="font-bold">
           Quelles sont les étapes jusqu’à votre villa d’exception ?
@@ -268,9 +270,10 @@ export default function Main() {
       </div>
       <BgSection
         id="consultation-offerte"
-        bg="enter.mp4"
+        bg="enter.webm"
         overlayclassName="opacity-30 lg:opacity-60"
         type="video"
+        preload="none"
       >
         <h1>Concrétisez votre projet avec votre consultation offerte</h1>
         <small className="-translate-y-5 block">

@@ -5,14 +5,15 @@ import { useIntersectionObserver } from "@/components/hooks/useIO";
 
 export default function Merci() {
   useIntersectionObserver();
-  
+
   return (
     <main>
       <BgSection
-        bg="/lake-city.mp4"
+        bg="/lake-city.webm"
         type="video"
         overlayclassName="opacity-30 lg:opacity-60"
         className="mb-0"
+        preload="auto"
       >
         <h1 className="mb-8">Merci, vous avez presque terminé.</h1>
 

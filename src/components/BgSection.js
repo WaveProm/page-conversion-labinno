@@ -11,6 +11,7 @@ export default function BgSection({
   type = "image",
   objectFit = "cover",
   fetchPriority = "auto",
+  preload = "",
 }) {
   const fitClass =
     objectFit === "contain"
@@ -42,21 +43,21 @@ export default function BgSection({
               muted
               loop
               playsInline
-              preload="auto"
+              preload={preload}
               disablePictureInPicture
-              fetchPriority={fetchPriority}
               className={`${fitClass} w-full h-full`}
             />
           ) : (
             <img
               src={bg}
+              fetchPriority="low"
+              loading="eager"
               alt=""
               className={`${fitClass} w-full h-full max-h-[50vh] md:max-h-[50vh] lg:max-h-2/3`}
             />
           )}
           <div
             className={`absolute inset-0 bg-black lg:block ${overlayclassName}`}
-            //style={{ opacity: overlayOpacity }}
           />
         </div>
       )}
