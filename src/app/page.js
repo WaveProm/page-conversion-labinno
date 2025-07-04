@@ -8,19 +8,8 @@ import ReviewCarousel from "@/components/ReviewCarousel";
 import ScrollProgress from "@/components/ScrollProgress";
 import Brand from "@/components/Brand";
 import { useIntersectionObserver } from "@/components/hooks/useIO";
-import { tracker } from "@/lib/tracker";
-import { useEffect } from "react";
 
 export default function Main() {
-  useEffect(() => {
-    const key = "view:landing";
-    if (!sessionStorage.getItem(key)) {
-      const url = `${window.location.origin}${window.location.pathname}`;
-      tracker.signare("vue de contenu", { page: url });
-      sessionStorage.setItem(key, "1");
-    }
-  }, []);
-
   const scrollToCal = () => {
     const el = document.getElementById("reservation");
     if (el) el.scrollIntoView({ behavior: "smooth" });

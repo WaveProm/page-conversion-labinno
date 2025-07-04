@@ -1,32 +1,8 @@
-"use client";
-import { tracker } from "@/lib/tracker";
-
-export default function CTA({
-  href,
-  onClick,
-  type,
-  label,
-  children,
-  className = "",
-}) {
-  const Component = href ? "a" : "button";
-
-  const handleClick = (e) => {
-    if (type && label) {
-      const page = `${window.location.origin}${window.location.pathname}`;
-      tracker.signare("CTA cliqué", { type, label, page });
-    }
-
-    if (onClick) {
-      onClick(e);
-    }
-  };
-
+export default function CTA({ href, onClick, children, className = "" }) {
   return (
-    <Component
+    <button
       href={href}
-      onClick={handleClick}
-      {...(Component === "button" ? { type: "button" } : {})}
+      onClick={onClick}
       className={`
         inline-block
         px-[clamp(1rem,5vw,1.5rem)]
@@ -42,6 +18,6 @@ export default function CTA({
       `}
     >
       {children}
-    </Component>
+    </button>
   );
 }

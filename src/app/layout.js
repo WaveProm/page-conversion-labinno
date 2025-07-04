@@ -12,8 +12,16 @@ export default function RootLayout({ children }) {
   return (
     <html lang="fr">
       <head>
+        <link
+          rel="preload"
+          as="video"
+          href="/hero.mp4"
+          type="video/mp4"
+          fetchPriority="high"
+        />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <Script
+        {/**
+         *  <Script
           id="gtm"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
@@ -22,16 +30,21 @@ export default function RootLayout({ children }) {
             `,
           }}
         />
+         * 
+         */}
       </head>
       <body>
-        <noscript>
+        {/**
+         noscript>
           <iframe
             src="https://umai.labinno-construction.ch/ns.html?id=GTM-5NQNZLBV"
             height="0"
             width="0"
             style={{ display: "none", visibility: "hidden" }}
           ></iframe>
-        </noscript>
+        </noscript>         
+         */}
+
         {children}
       </body>
     </html>
