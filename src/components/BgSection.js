@@ -18,6 +18,7 @@ export default function BgSection({
   objectFit = "cover",
   preload = "",
   delay = 0,
+  poster = "",
 }) {
   const [showBg, setShowBg] = useState(delay === 0);
 
@@ -51,6 +52,7 @@ export default function BgSection({
         <div className="relative w-full h-auto lg:absolute lg:inset-0 lg:h-full z-0">
           {type === "video" ? (
             <video
+              poster={poster}
               src={bg}
               autoPlay
               muted

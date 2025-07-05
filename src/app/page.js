@@ -14,8 +14,8 @@ export default function Main() {
       <main className="w-screen">
         <ScrollProgress />
         <Brand />
-
         <BgSection
+          poster="poster.webp"
           bg="hero.webm"
           overlayclassName="opacity-30 lg:opacity-60"
           type="video"
