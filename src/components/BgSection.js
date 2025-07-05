@@ -1,6 +1,12 @@
 "use client";
 
-import { cloneElement, Children, isValidElement } from "react";
+import {
+  useEffect,
+  useState,
+  cloneElement,
+  Children,
+  isValidElement,
+} from "react";
 
 export default function BgSection({
   id,
@@ -10,9 +16,17 @@ export default function BgSection({
   className = "",
   type = "image",
   objectFit = "cover",
-  fetchPriority = "auto",
   preload = "",
+  delay = 0,
 }) {
+  const [showBg, setShowBg] = useState(delay === 0);
+
+  useEffect(() => {
+    if (delay === 0) return;
+    const t = setTimeout(() => setShowBg(true), delay);
+    return () => clearTimeout(t);
+  }, [delay]);
+
   const fitClass =
     objectFit === "contain"
       ? "object-contain"
@@ -22,7 +36,6 @@ export default function BgSection({
 
   const enhancedChildren = Children.map(children, (child) => {
     if (!isValidElement(child)) return child;
-
     const existingClassName = child.props.className || "";
     return cloneElement(child, {
       className: `${existingClassName} fade-child`.trim(),
@@ -34,7 +47,7 @@ export default function BgSection({
       id={id}
       className={`relative w-full h-auto lg:min-h-screen flex flex-col justify-start lg:justify-center lg:mb-0 mb-12 ${className}`}
     >
-      {bg && (
+      {showBg && bg && (
         <div className="relative w-full h-auto lg:absolute lg:inset-0 lg:h-full z-0">
           {type === "video" ? (
             <video

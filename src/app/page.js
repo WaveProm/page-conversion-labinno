@@ -8,11 +8,6 @@ import Brand from "@/components/Brand";
 import IOClient from "@/components/IOClient";
 
 export default function Main() {
-  const scrollToCal = () => {
-    const el = document.getElementById("reservation");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
     <>
       <IOClient />
@@ -48,12 +43,12 @@ export default function Main() {
             travaux
           </h2>
         </BgSection>
-
         <BgSection
           bg="lake-geneva.webm"
           overlayclassName="opacity-30 lg:opacity-60"
           type="video"
           preload="none"
+          delay={300}
         >
           <h1>Spécialistes de l'arc lémanique</h1>
           <p className="mt-4 text-gray-400 lg:text-white">
@@ -180,6 +175,7 @@ export default function Main() {
           type="video"
           objectFit="cover"
           preload="none"
+          delay={1000}
         >
           <h1 className="font-bold">
             Quelles sont les étapes jusqu’à votre villa d’exception ?
@@ -250,6 +246,7 @@ export default function Main() {
           overlayclassName="opacity-30 lg:opacity-60"
           type="video"
           preload="none"
+          delay={1200}
         >
           <h1>Concrétisez votre projet avec votre consultation offerte</h1>
           <small className="-translate-y-5 block">
