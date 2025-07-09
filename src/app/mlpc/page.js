@@ -1,4 +1,4 @@
-export default function MLPC() {
+const Page = () => {
   return (
     <main className="lg:w-[50%] m-8">
       <p>Mentions légales & politique de confidentialité</p>
@@ -109,4 +109,6 @@ export default function MLPC() {
       </p>
     </main>
   );
-}
+};
+
+export default Page;

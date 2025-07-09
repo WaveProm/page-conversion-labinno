@@ -1,4 +1,4 @@
-export default function CAL() {
+const CAL = () => {
   return (
     <div id="reservation" className="max-w-3xl mx-auto my-16 px-4">
       <iframe
@@ -11,4 +11,6 @@ export default function CAL() {
       ></iframe>
     </div>
   );
-}
+};
+
+export default CAL;

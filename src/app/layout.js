@@ -8,7 +8,7 @@ export const metadata = {
     "Construction de villas sur-mesure en Suisse Romande. LABINNO vous accompagne de la conception à la réalisation, avec une direction de travaux rigoureuse et des résultats sans compromis.",
 };
 
-export default function RootLayout({ children }) {
+const RootLayout = ({ children }) => {
   return (
     <html lang="fr">
       <head>
@@ -33,7 +33,7 @@ export default function RootLayout({ children }) {
          * 
          */}
       </head>
-      <body>
+      <body className="overflow-x-hidden">
         {/**
          noscript>
           <iframe
@@ -49,4 +49,6 @@ export default function RootLayout({ children }) {
       </body>
     </html>
   );
-}
+};
+
+export default RootLayout;

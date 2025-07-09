@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 
-export default function ScrollProgress() {
+const ScrollProgress = () => {
   const [scroll, setScroll] = useState(0);
   const [visible, setVisible] = useState(true);
   const timeoutRef = useRef(null);
@@ -42,4 +42,6 @@ export default function ScrollProgress() {
       />
     </div>
   );
-}
+};
+
+export default ScrollProgress;

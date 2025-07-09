@@ -9,7 +9,7 @@ import {
   cloneElement,
 } from "react";
 
-export function useBgSection({ children, delay = 0 }) {
+export const useBgSection = ({ children, delay = 0 }) => {
   const [showBg, setShowBg] = useState(delay === 0);
 
   useEffect(() => {
@@ -31,4 +31,4 @@ export function useBgSection({ children, delay = 0 }) {
   );
 
   return { showBg, enhancedChildren };
-}
+};

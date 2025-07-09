@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-export function useIntersectionObserver() {
+export const useIntersectionObserver = () => {
   useEffect(() => {
     let lastScrollY = window.scrollY;
 
@@ -37,4 +37,4 @@ export function useIntersectionObserver() {
       targets.forEach((el) => observer.unobserve(el));
     };
   }, []);
-}
+};

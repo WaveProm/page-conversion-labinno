@@ -1,73 +1,65 @@
-"use client";
-
 import BgSection from "@/components/BgSection";
-import { useIntersectionObserver } from "@/components/hooks/useIO";
+import IOClient from "@/components/IO.client";
 
-export default function Merci() {
-  useIntersectionObserver();
-
+const Page = () => {
   return (
     <main>
+      <IOClient />
       <BgSection
         bg="/lake-city.webm"
         type="video"
         overlayclassName="opacity-30 lg:opacity-60"
-        className="mb-0"
         preload="auto"
       >
-        <h1 className="mb-8">Merci, vous avez presque terminé.</h1>
+        <h1>Merci, vous avez presque terminé.</h1>
 
-        <div className="space-y-10">
-          <h2 className="mb-2">Première étape :</h2>
-          <p>
-            Répondez "OK" au mail de confirmation que vous allez recevoir. (Si
-            vous ne le trouvez pas, regardez dans le dossier courrier
-            indésirable/spam de votre boîte e-mail.)
-          </p>
+        <h2>Première étape :</h2>
+        <p>
+          Répondez "OK" au mail de confirmation que vous allez recevoir. (Si
+          vous ne le trouvez pas, regardez dans le dossier courrier
+          indésirable/spam de votre boîte e-mail.)
+        </p>
 
-          <div>
-            <h2 className="mb-2">Deuxième étape :</h2>
-            <p>
-              Ajoutez votre rendez-vous à votre calendrier à l'aide du lien dans
-              votre mail de confirmation.
-            </p>
-          </div>
+        <h2>Deuxième étape :</h2>
+        <p>
+          Ajoutez votre rendez-vous à votre calendrier à l'aide du lien dans
+          votre mail de confirmation.
+        </p>
 
-          <div>
-            <h2 className="mb-2">Troisième étape :</h2>
-            <p>
-              Suivez LABINNO sur{" "}
-              <a
-                href="https://www.linkedin.com/company/labinno"
-                target="_blank"
-                rel="noopener"
-                className="link-underline"
-              >
-                LinkedIn
-              </a>
-              {", "}
-              <a
-                href="https://www.instagram.com/lab_inno/"
-                target="_blank"
-                rel="noopener"
-                className="link-underline"
-              >
-                Instagram
-              </a>
-              {" et "}
-              <a
-                href="https://www.facebook.com/people/LABINNO/61572885830955/#"
-                target="_blank"
-                rel="noopener"
-                className="link-underline"
-              >
-                Facebook
-              </a>
-              .
-            </p>
-          </div>
-        </div>
+        <h2>Troisième étape :</h2>
+        <p>
+          Suivez LABINNO sur{" "}
+          <a
+            href="https://www.linkedin.com/company/labinno"
+            target="_blank"
+            rel="noopener"
+            className="link-underline"
+          >
+            LinkedIn
+          </a>
+          {", "}
+          <a
+            href="https://www.instagram.com/lab_inno/"
+            target="_blank"
+            rel="noopener"
+            className="link-underline"
+          >
+            Instagram
+          </a>
+          {" et "}
+          <a
+            href="https://www.facebook.com/people/LABINNO/61572885830955/#"
+            target="_blank"
+            rel="noopener"
+            className="link-underline"
+          >
+            Facebook
+          </a>
+          .
+        </p>
       </BgSection>
     </main>
   );
-}
+};
+
+export default Page;

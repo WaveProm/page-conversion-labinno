@@ -1,15 +1,9 @@
 import Image from "next/image";
 
-export default function ReviewCard({
-  name,
-  photo,
-  rating = 5,
-  children,
-  className,
-}) {
+const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
   const stars = Array.from({ length: 5 }, (_, i) => (
     <span key={i} className={i < rating ? "text-[#d2ba86]" : "text-gray-600"}>
-      ★
+      ⭑
     </span>
   ));
 
@@ -27,11 +21,13 @@ export default function ReviewCard({
           className="rounded-full w-12 h-12 object-cover"
         />
         <div>
-          <p className="font-semibold text-sm">{name}</p>
-          <div className="text-sm">{stars}</div>
+          <p>{name}</p>
+          <div>{stars}</div>
         </div>
       </div>
-      <p className="text-sm leading-1 italic">"{children}"</p>
+      <p className="italic">"{children}"</p>
     </div>
   );
-}
+};
+
+export default ReviewCard;

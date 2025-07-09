@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-export default function TopRightLogo() {
+const TopRightLogo = () => {
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
@@ -24,4 +24,6 @@ export default function TopRightLogo() {
       <img src="/logo-labinno.svg" alt="Logo Labinno" />
     </div>
   );
-}
+};
+
+export default TopRightLogo;

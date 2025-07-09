@@ -2,15 +2,21 @@
 
 .link-underline {
   @apply relative text-[#d2ba86] no-underline;
+
+  &::after {
+    content: "";
+    @apply absolute left-0 bottom-0 h-[1px] w-0 bg-[#d2ba86] transition-all duration-300;
+  }
+
+  &:hover::after {
+    @apply w-full;
+  }
 }
 
-.link-underline::after {
-  content: "";
-  @apply absolute left-0 bottom-0 h-[1px] w-0 bg-[#d2ba86] transition-all duration-300;
-}
-
-.link-underline:hover::after {
-  @apply w-full;
+@layer utilities {
+  .golden-b-l {
+    @apply pl-4 border-l-2 border-[#d2ba86] my-3;
+  }
 }
 
 button {
@@ -25,7 +31,6 @@ body {
 
 h1 {
   font-size: clamp(1.2rem, 2.5vw, 1.6rem);
-  margin-bottom: 1.2rem;
 }
 
 h2 {
@@ -34,7 +39,7 @@ h2 {
 
 h1,
 h2 {
-  line-height: clamp(1.1, 1.2vw, 1.3);
+  line-height: clamp(1, 1.2vw, 1.2);
   color: #d2ba86;
   font-weight: 400;
 }
@@ -46,7 +51,7 @@ p {
 
 p {
   line-height: 1.2;
-  font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+  font-size: clamp(0.9rem, 2.5vw, 1.05rem);
 }
 
 @keyframes fadeInRight {

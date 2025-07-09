@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function Footer() {
+const Footer = () => {
   const year = () => new Date().getFullYear();
   return (
     <footer
@@ -31,4 +31,5 @@ export default function Footer() {
       </small>
     </footer>
   );
-}
+};
+export default Footer;

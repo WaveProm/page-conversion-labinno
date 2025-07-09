@@ -2,7 +2,7 @@
 
 import { useBgSection } from "@/components/BgSection.hook";
 
-export default function BgSectionClient({
+const BgSectionClient = ({
   id,
   bg,
   overlayclassName = "",
@@ -13,7 +13,7 @@ export default function BgSectionClient({
   preload = "",
   delay = 0,
   poster = "",
-}) {
+}) => {
   const { showBg, enhancedChildren } = useBgSection({ children, delay });
 
   const fitClass =
@@ -58,11 +58,22 @@ export default function BgSectionClient({
         </div>
       )}
 
-      <div className="relative z-10 h-auto flex items-start lg:items-center justify-start p-8 pt-12 text-gray-500 lg:text-white lg:pl-24">
-        <div className="section-content w-full lg:max-w-[55%]">
-          {enhancedChildren}
-        </div>
+      <div
+        className="
+            relative
+            flex flex-col
+            gap-4
+            z-10
+            h-auto 
+            p-8 pt-12 lg:px-24
+          text-gray-500 lg:text-white
+            w-full lg:max-w-[50%]
+            section-content"
+      >
+        {enhancedChildren}
       </div>
     </section>
   );
-}
+};
+
+export default BgSectionClient;

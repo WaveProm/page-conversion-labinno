@@ -1,5 +1,7 @@
 import BgSectionClient from "@/components/BgSection.client";
 
-export default function BgSection(props) {
+const BgSection = (props) => {
   return <BgSectionClient {...props} />;
-}
+};
+
+export default BgSection;

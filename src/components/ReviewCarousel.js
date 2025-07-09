@@ -3,7 +3,7 @@ import { useState } from "react";
 import ReviewCard from "./ReviewCard";
 import reviews from "@/components/maps/reviews";
 
-export default function ReviewCarousel() {
+const ReviewCarousel = () => {
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState("right");
 
@@ -72,4 +72,6 @@ export default function ReviewCarousel() {
       </button>
     </div>
   );
-}
+};
+
+export default ReviewCarousel;
