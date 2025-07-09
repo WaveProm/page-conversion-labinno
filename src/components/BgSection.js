@@ -66,8 +66,9 @@ export default function BgSection({
             <img
               src={bg}
               fetchPriority="low"
-              loading="eager"
+              loading="lazy"
               alt=""
+              preload="none"
               className={`${fitClass} w-full h-full max-h-[50vh] md:max-h-[50vh] lg:max-h-2/3`}
             />
           )}

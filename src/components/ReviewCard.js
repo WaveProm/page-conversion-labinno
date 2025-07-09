@@ -18,10 +18,12 @@ export default function ReviewCard({
       <div className="flex items-center space-x-4 mb-2">
         <Image
           src={photo}
-          alt={`Photo de ${name}`}
+          alt={`Miniature avis Google My Business`}
+          loading="lazy"
+          fetchPriority="low"
+          unoptimized
           width={48}
           height={48}
-          priority={true}
           className="rounded-full w-12 h-12 object-cover"
         />
         <div>

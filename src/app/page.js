@@ -57,10 +57,17 @@ export default function Main() {
             locales spécifiques aux cantons de Genève et Vaud.
           </p>
           <h1 className="mt-4">Une expertise complète</h1>
-          <p className="mt-4 lg:text-white">
-            Notre équipe coordonne ses compétences uniques en architecture,
-            ingénierie et direction de travaux au service de votre projet pour
-            vous garantir des résultats exceptionnels.
+          <p className="mt-4 text-gray-500 lg:text-white">
+            <span className="text-[#d2ba86]">&mdash; </span>Architecture &
+            Ingénierie civile
+          </p>
+          <p className="mt-4 text-gray-500 lg:text-white">
+            <span className="text-[#d2ba86]">&mdash; </span> Direction de
+            travaux & Entreprise générale
+          </p>
+          <p className="mt-4 text-gray-500 lg:text-white">
+            <span className="text-[#d2ba86]">&mdash; </span> Assistance à la
+            maîtrise d’ouvrage
           </p>
         </BgSection>
 
@@ -82,10 +89,12 @@ export default function Main() {
 
         <BgSection
           id="notre-methode"
-          bg="HH.png"
+          bg="HH.webp"
           overlayclassName="opacity-30 lg:opacity-50"
           type="image"
           objectFit="contain"
+          preload="none"
+          alt="Hanane Loumassine"
         >
           <h1>Une méthode née du terrain… Et d’une prise de conscience</h1>
           <p className="mt-4 text-gray-500 lg:text-white">
@@ -187,23 +196,24 @@ export default function Main() {
             1. Réservez votre consultation offerte
           </p>
           <p className="mt-4 text-gray-500 lg:text-white">
-            Nous échangeons sur vos besoins, vos envies et vos attentes pour
-            définir votre projet : Évaluation du terrain, surface, nombre de
-            pièces, style architectural, orientation, budget.
+            Nous échangeons sur vos idées, vos envies et vos attentes pour
+            établir des fondations solides à votre projet.
           </p>
           <p className="pl-4 border-l-2 border-[#d2ba86] my-10  text-gray-500 lg:text-white">
-            2. Validez le budget global et le délai final
+            2. Nous établissons un plan clair
           </p>
           <p className="mt-4 text-gray-500 lg:text-white">
-            Engagement incluant construction, honoraires, taxes et aménagements
-            extérieurs.
+            Nous planifions la construction de votre villa dans les moindres
+            détails avec un plan financier précis pour éviter toute mauvaise
+            surprise.
           </p>
           <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-500 lg:text-white">
-            3. Nous réalisons les études préliminaires
+            3. Affinez et validez
           </p>
           <p className=" mt-4 text-gray-500 lg:text-white">
-            Dépôt et obtention du permis de construire ainsi qu'établissement du
-            dossier consultation des entreprises.
+            Nous ajustons vos derniers choix ensemble pour s’assurer que tout
+            est parfaitement aligné à vos attentes avant le lancement de votre
+            chantier.
           </p>
           <p className="pl-4 border-l-2 border-[#d2ba86] my-10 text-gray-500 lg:text-white">
             4. Nous assurons la gestion de votre chantier
@@ -217,7 +227,7 @@ export default function Main() {
           </p>
           <p className=" mt-4 text-gray-500 lg:text-white">
             Vous emménagez dans votre villa avec une tranquillité d’esprit
-            totale, après un chantier mené sans stress et sans imprévu.
+            totale après un chantier mené sans stress et sans imprévu.
           </p>
 
           <div className="flex flex-col md:flex-row gap-2 my-6 ">
