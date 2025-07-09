@@ -18,14 +18,12 @@ export default function Merci() {
         <h1 className="mb-8">Merci, vous avez presque terminé.</h1>
 
         <div className="space-y-10">
-          <div>
-            <h2 className="mb-2">Première étape :</h2>
-            <p>
-              Répondez "OK" au mail de confirmation que vous allez recevoir. (Si
-              vous ne le trouvez pas, regardez dans le dossier courrier
-              indésirable/spam de votre boîte e-mail.)
-            </p>
-          </div>
+          <h2 className="mb-2">Première étape :</h2>
+          <p>
+            Répondez "OK" au mail de confirmation que vous allez recevoir. (Si
+            vous ne le trouvez pas, regardez dans le dossier courrier
+            indésirable/spam de votre boîte e-mail.)
+          </p>
 
           <div>
             <h2 className="mb-2">Deuxième étape :</h2>
@@ -42,8 +40,8 @@ export default function Merci() {
               <a
                 href="https://www.linkedin.com/company/labinno"
                 target="_blank"
-                rel="noopener noreferrer"
-                className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
+                rel="noopener"
+                className="link-underline"
               >
                 LinkedIn
               </a>
@@ -51,8 +49,8 @@ export default function Merci() {
               <a
                 href="https://www.instagram.com/lab_inno/"
                 target="_blank"
-                rel="noopener noreferrer"
-                className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
+                rel="noopener"
+                className="link-underline"
               >
                 Instagram
               </a>
@@ -60,8 +58,8 @@ export default function Merci() {
               <a
                 href="https://www.facebook.com/people/LABINNO/61572885830955/#"
                 target="_blank"
-                rel="noopener noreferrer"
-                className="relative text-[#d2ba86] no-underline after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-[#d2ba86] after:transition-all after:duration-300 hover:after:w-full"
+                rel="noopener"
+                className="link-underline"
               >
                 Facebook
               </a>
