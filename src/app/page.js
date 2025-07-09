@@ -74,22 +74,6 @@ export default function Main() {
           </p>
         </BgSection>
 
-        <BgSection>
-          <h1>Ces situations vous parlent ?</h1>
-          <p className="mt-4 text-gray-500">
-            <span className="text-[#d2ba86]">&mdash;</span> Vous avez une idée
-            de projet en tête, mais vous ne savez pas par où commencer.
-          </p>
-          <p className="mt-4 text-gray-500">
-            <span className="text-[#d2ba86]">&mdash;</span> Vous ne savez pas à
-            qui faire confiance pour un projet aussi important.
-          </p>
-          <p className="mt-4 text-gray-500">
-            <span className="text-[#d2ba86]">&mdash;</span> Vous voulez faire
-            les bons choix et valider votre projet avec un expert.
-          </p>
-        </BgSection>
-
         <BgSection
           id="notre-methode"
           bg="HH.webp"
