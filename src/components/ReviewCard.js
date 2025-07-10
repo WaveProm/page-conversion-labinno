@@ -3,12 +3,19 @@ import Image from "next/image";
 const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
   const stars = Array.from({ length: 5 }, (_, i) => (
     <span key={i} className={i < rating ? "text-[#d2ba86]" : "text-gray-600"}>
-      ⭑
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 260 245"
+        className="w-4 h-auto"
+        fill="#d2ba86"
+      >
+        <path d="m56,237 74-228 74,228L10,96h240" />
+      </svg>
     </span>
   ));
 
   return (
-    <div className={`text-gray-600  md:w-[60%] ${className}`}>
+    <div className={`text-gray-500  md:w-[60%] ${className}`}>
       <div className="flex items-center space-x-4 mb-2">
         <Image
           src={photo}
@@ -21,11 +28,16 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
           className="rounded-full w-12 h-12 object-cover"
         />
         <div>
-          <p>{name}</p>
-          <div>{stars}</div>
+          <p>
+            <strong className="font-medium">{name}</strong>
+          </p>
+          <div className="flex flex-row items-center">
+            <small className="text-[0.9rem] mr-0.5 text-gray-400">5.0</small>{" "}
+            {stars}
+          </div>
         </div>
       </div>
-      <p className="italic">"{children}"</p>
+      <p className="italic mt-5">"{children}"</p>
     </div>
   );
 };

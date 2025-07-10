@@ -31,7 +31,7 @@ const Page = () => {
           réservant votre consultation offerte en 30 secondes.
         </p>
         <CTAContainer />
-        <small className="-translate-y-2.5">❈ Rapide et sans engagement</small>
+        <small className="-translate-y-2.5">*Rapide et sans engagement</small>
         <h2>
           + 10 ans d’expérience | Ingénieurs, architectes et direction de
           travaux
@@ -202,7 +202,7 @@ const Page = () => {
       >
         <h1>Concrétisez votre projet avec votre consultation offerte</h1>
         <small className="-translate-y-3 block">
-          ❈ Rapide et sans engagement
+          *Rapide et sans engagement
         </small>
 
         <h2>Et si votre villa d’exception commençait aujourd’hui ?</h2>
