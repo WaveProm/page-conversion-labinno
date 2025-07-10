@@ -12,13 +12,6 @@ const RootLayout = ({ children }) => {
   return (
     <html lang="fr">
       <head>
-        <link rel="preload" as="video" href="/hero.webm" type="video/webm" />
-        <link
-          rel="preload"
-          as="video"
-          href="/lake-city.webm"
-          type="video/webm"
-        />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         {/**
          *  <Script
