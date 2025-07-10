@@ -6,7 +6,7 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 260 245"
-        className="w-4 h-auto"
+        className="w-4.5 h-auto"
         fill="#d2ba86"
       >
         <path d="m56,237 74-228 74,228L10,96h240" />
@@ -32,7 +32,9 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
             <strong className="font-medium">{name}</strong>
           </p>
           <div className="flex flex-row items-center">
-            <small className="text-[0.9rem] mr-0.5 text-gray-400">5.0</small>{" "}
+            <small className="text-[1rem] mt-0.5 mr-0.5 text-gray-400">
+              5.0
+            </small>{" "}
             {stars}
           </div>
         </div>
