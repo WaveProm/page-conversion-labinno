@@ -105,18 +105,17 @@ const Page = () => {
 
       <BgSection>
         <h1>Pourquoi LABINNO ?</h1>
-        <p className="text-gray-500 golden-b-l">
-          1. Budget parfaitement maîtrisé
-        </p>
-        <p className="text-gray-500">
+
+        <p className="golden-b-l">1. Budget parfaitement maîtrisé</p>
+        <p>
           Nous optimisons vos coûts et anticipons les risques financiers avec
           une étude budgétaire claire et réaliste qui inclut une marge de
           sécurité.
         </p>
-        <p className="text-gray-500 golden-b-l">
+        <p className="golden-b-l">
           2. Un seul expert à vos côtés, du début à la fin
         </p>
-        <p className="text-gray-500">
+        <p>
           Fini le stress des échanges dispersés, grâce à votre expert dédié qui
           gère l’intégralité de votre chantier.
           <br />
@@ -125,8 +124,8 @@ const Page = () => {
           qualité, tout est centralisé et maîtrisé pour un chantier fluide et
           une transparence totale.
         </p>
-        <p className="text-gray-500 golden-b-l">3. Accompagnement sur mesure</p>
-        <p className="text-gray-500">
+        <p className="golden-b-l">3. Accompagnement sur mesure</p>
+        <p>
           De la conception à la remise des clefs, vous êtes pleinement acteur
           des décisions, mais jamais seul pour les prendre.
           <br />
@@ -185,7 +184,7 @@ const Page = () => {
         <CTAContainer />
       </BgSection>
 
-      <div className="px-8 lg:px-24 overflow-x-hidden mb-8">
+      <div className="px-8 pb-8 lg:px-24 overflow-x-hidden">
         <h1 className="mt-12 transform translate-y-8 lg:tranform lg:translate-y-0">
           Ce qu'ils en disent
         </h1>
@@ -236,20 +235,20 @@ const Page = () => {
           Pas encore le moment pour votre consultation ?
         </h1>
         <h2>Si vous avez des questions, parlons-en tout de suite.</h2>
-        <p className="golden-b-l text-gray-500">
+        <p className="golden-b-l">
           1. Échangez sur votre projet avec un expert
         </p>
-        <p className="golden-b-l text-gray-500">
+        <p className="golden-b-l">
           2. Obtenez des réponses claires à vos questions
         </p>
-        <p className="golden-b-l text-gray-500">
+        <p className="golden-b-l">
           3. Recevez des conseils sur les prochaines étapes
         </p>
-        <p className="text-gray-500">
+        <p>
           Pas besoin de tout avoir défini : Une envie, une idée, ou une simple
           question suffisent.
         </p>
-        <p className="text-gray-500 italic">
+        <p className="italic">
           Appelez-nous dès maintenant pour y voir plus clair en un instant.
         </p>
 
@@ -263,4 +262,5 @@ const Page = () => {
     </main>
   );
 };
+
 export default Page;

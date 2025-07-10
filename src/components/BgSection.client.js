@@ -59,16 +59,17 @@ const BgSectionClient = ({
       )}
 
       <div
-        className="
+        className={`
             relative
             flex flex-col
             gap-4
             z-10
             h-auto 
             p-8 pt-12 lg:px-24
-          text-gray-500 lg:text-white
+          text-gray-500
+            ${bg ? "lg:text-white" : ""}
             w-full lg:max-w-[50%]
-            section-content"
+            section-content`}
       >
         {enhancedChildren}
       </div>
