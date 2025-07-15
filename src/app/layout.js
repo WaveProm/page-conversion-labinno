@@ -1,7 +1,4 @@
 import "./globals.css";
-import { ConsentProvider } from "@/lib/CMP/ui.consent.context";
-import { OverlaysProvider } from "@/lib/CMP/ui.cmp.overlaysCtx";
-import CmpPortals from "@/lib/CMP/ui.cmp.portals";
 import Script from "next/script";
 
 export const metadata = {
