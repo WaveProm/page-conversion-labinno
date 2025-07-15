@@ -100,3 +100,11 @@ p {
   opacity: 0;
   transform: translateY(20px);
 }
+
+.backdrop {
+  backdrop-filter: blur(8px);
+}
+
+.cmpBtnFontSize {
+  font-size: 12px;
+}

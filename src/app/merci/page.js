@@ -1,9 +1,11 @@
 import BgSection from "@/components/BgSection";
 import IOClient from "@/components/IO.client";
+import I from "@/components/px/i";
 
 const Page = () => {
   return (
     <main>
+      <I />
       <IOClient />
       <BgSection
         bg="/lake-city.webm"
