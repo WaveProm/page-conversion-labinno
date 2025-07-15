@@ -10,11 +10,15 @@ const I = () => {
   useEffect(() => {
     const renderPixel = consent.analytics_storage !== "granted";
     setShouldRender(renderPixel);
-    console.log(
+
+    /**
+    *     console.log(
       `[PixelI] analytics_storage = ${consent.analytics_storage} → ${
         renderPixel ? "pixel rendered" : "pixel removed"
       }`
     );
+    */
+   
   }, [consent.analytics_storage]);
 
   if (!shouldRender) {
