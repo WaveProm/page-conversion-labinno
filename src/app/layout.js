@@ -45,12 +45,7 @@ const RootLayout = ({ children }) => {
          */}
       </head>
       <body className="overflow-x-hidden">
-        <ConsentProvider>
-          <OverlaysProvider>
-            <CmpPortals />
-            {children}
-          </OverlaysProvider>
-        </ConsentProvider>
+        {children}
         {/**
          noscript>
           <iframe
@@ -61,8 +56,6 @@ const RootLayout = ({ children }) => {
           ></iframe>
         </noscript>
          */}
-
-        {children}
       </body>
     </html>
   );
