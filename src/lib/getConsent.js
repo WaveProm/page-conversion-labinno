@@ -1,4 +1,5 @@
-export const injectBasedOnConsent = () => {
+/**
+ * export const injectBasedOnConsent = () => {
   if (typeof window === "undefined") return;
   if (
     !window.Cookiebot.consent.marketing ||
@@ -15,3 +16,4 @@ export const injectBasedOnConsent = () => {
     console.log("success");
   }
 };
+ */

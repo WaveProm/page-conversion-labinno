@@ -2,14 +2,15 @@
 
 import BgSection from "@/components/BgSection";
 import IOClient from "@/components/IO.client";
-import { injectBasedOnConsent } from "@/lib/getConsent";
+//import { injectBasedOnConsent } from "@/lib/getConsent";
 import { useEffect } from "react";
 
 const Page = () => {
-  useEffect(() => {
+  /**
+   *   useEffect(() => {
     injectBasedOnConsent();
   }, []);
-
+  */
   return (
     <main>
       <IOClient />
