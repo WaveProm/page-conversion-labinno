@@ -1,9 +1,12 @@
 import BgSection from "@/components/BgSection";
 import IOClient from "@/components/IO.client";
+import { Slot } from "@/lib/getConsent";
+
 
 const Page = () => {
   return (
     <main>
+      <Slot slotId="s_rdv" />
       <IOClient />
       <BgSection
         bg="/lake-city.webm"
