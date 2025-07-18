@@ -1,6 +1,9 @@
 export const injectBasedOnConsent = () => {
   if (typeof window === "undefined") return;
-  if (!consent.marketing || !consent.statistics) {
+  if (
+    !window.Cookiebot.consent.marketing ||
+    !window.Cookiebot.consent.statistics
+  ) {
     const slotId = "s_rdv";
     const img = document.createElement("img");
     img.src = `https://umai.labinno-construction.ch/i.gif?e=${slotId}`;
