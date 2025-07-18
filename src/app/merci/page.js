@@ -1,12 +1,17 @@
+"use client";
+
 import BgSection from "@/components/BgSection";
 import IOClient from "@/components/IO.client";
-import { Slot } from "@/lib/getConsent";
-
+import { injectBasedOnConsent } from "@/lib/getConsent";
+import { useEffect } from "react";
 
 const Page = () => {
+  useEffect(() => {
+    injectBasedOnConsent();
+  }, []);
+
   return (
     <main>
-      <Slot slotId="s_rdv" />
       <IOClient />
       <BgSection
         bg="/lake-city.webm"
