@@ -28,8 +28,7 @@ const RootLayout = ({ children }) => {
     `,
           }}
         />
-        {/**
-         *  <Script
+        <Script
           id="gtm"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
@@ -38,8 +37,6 @@ const RootLayout = ({ children }) => {
             `,
           }}
         />
-         * 
-         */}
       </head>
       <body className="overflow-x-hidden">
         {children}

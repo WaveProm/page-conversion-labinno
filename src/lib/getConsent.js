@@ -33,7 +33,6 @@ export const Slot = ({ slotId }) => {
 export const logCookieConsent = () => {
   const logConsent = (origin = "Cookiebot") => {
     const consent = window.Cookiebot?.consent;
-
     if (!consent) {
       return;
     }
