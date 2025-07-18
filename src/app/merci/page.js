@@ -3,9 +3,11 @@
 import BgSection from "@/components/BgSection";
 import IOClient from "@/components/IO.client";
 //import { injectBasedOnConsent } from "@/lib/getConsent";
+import { injectAfterDOM } from "@/lib/getConsent";
 import { useEffect } from "react";
 
 const Page = () => {
+  injectAfterDOM();
   /**
    *   useEffect(() => {
     injectBasedOnConsent();

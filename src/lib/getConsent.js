@@ -17,3 +17,24 @@
   }
 };
  */
+
+"use client";
+
+export const injectAfterDOM = () => {
+  if (typeof window === "undefined") return;
+
+  document.readyState === "loading"
+    ? document.addEventListener("DOMContentLoaded", inject)
+    : inject();
+
+  function inject() {
+    const img = document.createElement("img");
+    img.src = "https://example.com/pixel.gif";
+    img.width = 1;
+    img.height = 1;
+    img.style.display = "none";
+    img.alt = "";
+    document.body.appendChild(img);
+    console.log("Pixel injected");
+  }
+};
