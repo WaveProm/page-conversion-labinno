@@ -47,8 +47,8 @@ const Page = () => {
       >
         <h1>Experts en villas</h1>
         <p>
-          Moderne, traditionnelle avec fintions haut de gamme, technologie
-          minergie ou ossature en bois, tout est possible.
+          Que vous souhaitiez une villa moderne à l’architecture épurée ou
+          traditionnelle avec ossature bois, nous lui donnons vie.
         </p>
         <br />
         <h1>Spécialistes de l'arc lémanique</h1>
