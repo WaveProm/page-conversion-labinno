@@ -152,7 +152,7 @@ const Page = () => {
         preload="none"
         delay={1000}
       >
-        <h1>Quelles sont les étapes jusqu’à votre villa d’exception ?</h1>
+        <h1>Les étapes jusqu’à votre villa d’exception</h1>
         <p>
           Vous avez l’idée, nous avons la méthode : voici comment nous
           transformons vos rêves en réalité.
