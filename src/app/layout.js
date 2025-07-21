@@ -1,5 +1,6 @@
 import "./globals.css";
 import Script from "next/script";
+import Ruban from "@/components/Ruban";
 
 export const metadata = {
   title: "LABINNO Villas – Construction et rénovation haut de gamme",
@@ -39,6 +40,7 @@ const RootLayout = ({ children }) => {
         />
       </head>
       <body className="overflow-x-hidden">
+        <Ruban />
         {children}
         {/**
          noscript>

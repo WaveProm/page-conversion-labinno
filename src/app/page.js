@@ -45,6 +45,12 @@ const Page = () => {
         preload="none"
         delay={300}
       >
+        <h1>Experts en villas</h1>
+        <p>
+          Moderne, traditionnelle avec fintions haut de gamme, technologie
+          minergie ou ossature en bois, tout est possible.
+        </p>
+        <br />
         <h1>Spécialistes de l'arc lémanique</h1>
         <p>
           Nous possédons une expertise approfondie des normes de construction

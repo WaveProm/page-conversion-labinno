@@ -1,7 +1,20 @@
 const Page = () => {
   return (
-    <main className="lg:w-[50%] m-8">
+    <main className="lg:w-[33%] m-8 mb-12">
       <p>Mentions légales & politique de confidentialité</p>
+      <p className="my-2">Mentions légales</p>
+      <p>Éditeur du site : WaveProm.com</p>
+      <p>Raison sociale : LABINNO Sàrl</p>
+      <p>Adresse : Chemin de l'Argile 1A, 1293 Bellevue | Suisse</p>
+      <p>Numéro IDE : CHE-182.088.332</p>
+      <p>Contact : contact@votresite.ch</p>
+      <p>Téléphone : 079 658 96 38</p>
+      <p>Hébergement : Vercel Inc.</p>
+      <p>
+        Adresse de l’hébergeur : Vercel Inc, 650 California St, San Francisco |
+        USA
+      </p>
+      <p className="my-2">Politique de confidentialité</p>
       <p className="my-2">1. Introduction</p>
       <p>
         Nous attachons une grande importance à la protection de votre vie
@@ -18,7 +31,6 @@ const Page = () => {
         Le responsable du traitement est la personne ou entité en charge de
         définir les finalités et les moyens du traitement des données.
       </p>
-
       <p className="my-2">3. Données collectées</p>
       <p>
         Les seules données collectées concernent les interactions suivantes :
@@ -48,7 +60,6 @@ const Page = () => {
         </li>
         <li>Amélioration de l’expérience utilisateur sur notre site</li>
       </ul>
-
       <p className="my-2">5. Google Tag Manager & suivi des conversions</p>
       <p>
         Nous utilisons Google Tag Manager (GTM) en mode hybride (client-side et
@@ -66,7 +77,6 @@ const Page = () => {
         pseudonymisée, exclusivement pour mesurer les résultats de nos
         campagnes.
       </p>
-
       <p className="my-2">6. Outils tiers</p>
       <p>
         Certaines interactions (comme la prise de rendez-vous) peuvent se faire
@@ -74,7 +84,6 @@ const Page = () => {
         politique de confidentialité pour plus d’informations.
       </p>
       <a href="https://cal.com/privacy">https://cal.com/privacy</a>
-
       <p className="my-2">7. Conservation des données</p>
       <p>
         Les données collectées à des fins statistiques et publicitaires sont
@@ -95,7 +104,6 @@ const Page = () => {
         Pour exercer ces droits, vous pouvez nous contacter à l’adresse suivante
         : info@waveprom.com
       </p>
-
       <p className="my-2">9. Sécurité</p>
       <p>
         Nous mettons en œuvre des mesures techniques et organisationnelles
@@ -105,7 +113,7 @@ const Page = () => {
       <p className="my-2">10. Modifications</p>
       <p>
         La présente politique peut être modifiée à tout moment. La dernière mise
-        à jour date du : 20 juin 2025
+        à jour date du : 21 juilet 2025
       </p>
     </main>
   );

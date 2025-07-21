@@ -9,7 +9,7 @@ const Footer = () => {
         flex flex-col
         items-start justify-start
         gap-2
-        mt-12
+        my-12
         py-8 px-8 pt-12
         lg:pl-24 lg:pt-14
       text-gray-500"

@@ -104,7 +104,3 @@ p {
 .backdrop {
   backdrop-filter: blur(8px);
 }
-
-.cmpBtnFontSize {
-  font-size: 12px;
-}
