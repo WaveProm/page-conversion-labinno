@@ -48,7 +48,8 @@ const Page = () => {
         <h1>Experts en villas</h1>
         <p>
           Que vous souhaitiez une villa moderne à l’architecture épurée ou
-          traditionnelle avec ossature bois, nous lui donnons vie.
+          traditionnelle avec ossature bois, nous la concevons sur mesure, pour
+          vous.
         </p>
         <br />
         <h1>Spécialistes de l'arc lémanique</h1>
