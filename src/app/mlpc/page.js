@@ -7,7 +7,7 @@ const Page = () => {
       <p>Raison sociale : LABINNO Sàrl</p>
       <p>Adresse : Chemin de l'Argile 1A, 1293 Bellevue | Suisse</p>
       <p>Numéro IDE : CHE-182.088.332</p>
-      <p>Contact : contact@votresite.ch</p>
+      <p>Contact : hh.loumassine@labinno.ch</p>
       <p>Téléphone : 079 658 96 38</p>
       <p>Hébergement : Vercel Inc.</p>
       <p>
