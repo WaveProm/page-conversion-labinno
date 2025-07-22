@@ -23,7 +23,7 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <p>Futur propriétaire de villa en dans le canton de Vaud ?</p>
+        <p>Futur propriétaire de villa dans le canton de Vaud ?</p>
         <h1>
           Construisez votre villa d’exception sans imprévu, sans dépassement de
           budget et sans compromis.
