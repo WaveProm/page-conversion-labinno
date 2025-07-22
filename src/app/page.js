@@ -7,10 +7,12 @@ import ReviewCarousel from "@/components/ReviewCarousel";
 import ScrollProgress from "@/components/ScrollProgress";
 import Brand from "@/components/Brand";
 import IOClient from "@/components/IO.client";
+import GetURLParamsWrapper from "@/lib/getURLParamsWrapper";
 
 const Page = () => {
   return (
     <main className="w-screen">
+      <GetURLParamsWrapper />
       <IOClient />
       <ScrollProgress />
       <Brand />
@@ -21,7 +23,7 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <p>Futur propriétaire de villa en Suisse romande ?</p>
+        <p>Futur propriétaire de villa en dans le canton de Vaud ?</p>
         <h1>
           Construisez votre villa d’exception sans imprévu, sans dépassement de
           budget et sans compromis.
@@ -54,7 +56,7 @@ const Page = () => {
         <h1>Spécialistes de l'arc lémanique</h1>
         <p>
           Nous possédons une expertise approfondie des normes de construction
-          locales spécifiques aux cantons de Genève et Vaud.
+          locales spécifiques au canton de Vaud.
         </p>
         <br />
         <h1>Une expertise complète</h1>
@@ -67,8 +69,8 @@ const Page = () => {
           & Entreprise générale
         </p>
         <p>
-          <span className="text-[#d2ba86]">&mdash; </span> Assistance à la
-          maîtrise d’ouvrage
+          <span className="text-[#d2ba86]">&mdash; </span> Assistance maîtrise
+          d’ouvrage
         </p>
       </BgSection>
 

@@ -1,9 +1,11 @@
 import BgSection from "@/components/BgSection";
 import IOClient from "@/components/IO.client";
+import SubmitOfflineConversion from "@/lib/submitOfflineConversion";
 
 const Page = () => {
   return (
     <main>
+      <SubmitOfflineConversion />
       <IOClient />
       <BgSection
         bg="/lake-city.webm"
