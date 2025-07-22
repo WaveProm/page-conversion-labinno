@@ -12,26 +12,12 @@ export default function SubmitOfflineConversion() {
     const trySubmit = () => {
       if (typeof window.Cookiebot === "undefined") {
         attempts++;
-        console.log(`[Cookiebot] Not ready (attempt ${attempts})`);
-
-        if (attempts < maxAttempts) {
-          timeout = setTimeout(trySubmit, 100);
-        } else {
-          console.warn("[Cookiebot] Max attempts reached. Aborting.");
-        }
+        if (attempts < maxAttempts) timeout = setTimeout(trySubmit, 100);
         return;
       }
 
-      console.log(`[Cookiebot] Ready at attempt ${attempts}`);
       const { marketing, statistics } = window.Cookiebot.consent;
-      if (!marketing || !statistics) {
-        console.log(
-          "[Cookiebot] Consent refused. Triggering fallback tracking."
-        );
-        getLocalStorage();
-      } else {
-        console.log("[Cookiebot] Consent granted. No tracking needed.");
-      }
+      if (!marketing || !statistics) getLocalStorage();
     };
 
     trySubmit();
