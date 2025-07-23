@@ -112,7 +112,7 @@ const Page = () => {
         <CTAContainer />
       </BgSection>
 
-      <BgSection>
+      <BgSection id="pourquoi-labinno">
         <h1>Pourquoi LABINNO ?</h1>
 
         <p className="golden-b-l">1. Budget parfaitement maîtrisé</p>
