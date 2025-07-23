@@ -23,10 +23,10 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <p>Futur propriétaire de villa dans le canton de Vaud ?</p>
+        <p>Propriétaire de villa dans le canton de Vaud ?</p>
         <h1>
-          Construisez votre villa d’exception sans imprévu, sans dépassement de
-          budget et sans compromis.
+          Faites rénover votre villa sans imprévu, sans dépassement de budget et
+          sans compromis.
         </h1>
         <p>
           Obtenez votre étude de conception et votre estimation budgétaire en
@@ -75,6 +75,60 @@ const Page = () => {
         </p>
       </BgSection>
 
+      <BgSection>
+        <h1>
+          Une rénovation ambitieuse, sans effort de votre part, un résultat
+          mieux que vous l’aviez imaginé.
+        </h1>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            Transformation complète de votre villa
+          </span>
+        </p>
+        <p>
+          Démolition, modification des murs porteurs, reprise de structure ?
+          <br />
+          <br />
+          Nous redistribution complètement vos espaces et nous créons pour vous
+          des pieces spacieuses, modernes et lumineuses.
+        </p>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            Votre maison, + économique, + confortable et + intelligente
+          </span>
+        </p>
+        <p>
+          Isolation complète, fenêtres, chauffage, panneaux solaires ?
+          <br />
+          <br />
+          Nous mettons en place contrôle intelligent et mises aux normes
+          énergétiques.
+        </p>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            Création de nouveaux espaces, intérieurs et extérieurs
+          </span>
+        </p>
+        <p>
+          Une véranda, une extension, une annexe ?
+          <br />
+          <br />
+          On agrandit votre maison, dedans comme dehors, avec cohérence et
+          élégance.
+        </p>
+        <p className="golden-b-l">
+          <span className="font-medium"> Votre espace bien-être privé</span>
+        </p>
+        <p>
+          Spa, sauna, salle de sport…
+          <br />
+          <br />
+          Nous créons chez vous un lieu de détente haut de gamme, pensé pour
+          votre quotidien.
+        </p>
+        <CTAContainer />
+      </BgSection>
+
       <BgSection
         id="notre-methode"
         bg="HH.webp"
@@ -115,14 +169,18 @@ const Page = () => {
       <BgSection id="pourquoi-labinno">
         <h1>Pourquoi LABINNO ?</h1>
 
-        <p className="golden-b-l">1. Budget parfaitement maîtrisé</p>
+        <p className="golden-b-l">
+          <span className="font-medium">1. Budget parfaitement maîtrisé</span>
+        </p>
         <p>
           Nous optimisons vos coûts et anticipons les risques financiers avec
           une étude budgétaire claire et réaliste qui inclut une marge de
           sécurité.
         </p>
         <p className="golden-b-l">
-          2. Un seul expert à vos côtés, du début à la fin
+          <span className="font-medium">
+            2. Un seul expert à vos côtés, du début à la fin
+          </span>
         </p>
         <p>
           Fini le stress des échanges dispersés, grâce à votre expert dédié qui
@@ -133,7 +191,9 @@ const Page = () => {
           qualité, tout est centralisé et maîtrisé pour un chantier fluide et
           une transparence totale.
         </p>
-        <p className="golden-b-l">3. Accompagnement sur mesure</p>
+        <p className="golden-b-l">
+          <span className="font-medium">3. Accompagnement sur mesure</span>
+        </p>
         <p>
           De la conception à la remise des clefs, vous êtes pleinement acteur
           des décisions, mais jamais seul pour les prendre.
@@ -160,31 +220,44 @@ const Page = () => {
           Vous avez l’idée, nous avons la méthode : voici comment nous
           transformons vos rêves en réalité.
         </p>
-        <p className="golden-b-l">1. Réservez votre consultation offerte</p>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            1. Réservez votre consultation offerte
+          </span>
+        </p>
         <p>
           Nous échangeons sur vos idées, vos envies et vos attentes pour établir
           des fondations solides à votre projet.
         </p>
-        <p className="golden-b-l">2. Nous établissons un plan clair</p>
-        <p>
-          Nous planifions la construction de votre villa dans les moindres
-          détails avec un plan financier précis pour éviter toute mauvaise
-          surprise.
+        <p className="golden-b-l">
+          <span className="font-medium">2. Nous établissons un plan clair</span>
         </p>
-        <p className="golden-b-l">3. Affinez et validez</p>
+        <p>
+          Nous planifions la rénovation de votre villa dans les moindres détails
+          avec un plan financier précis pour éviter toute mauvaise surprise.
+        </p>
+        <p className="golden-b-l">
+          <span className="font-medium">3. Affinez et validez</span>
+        </p>
         <p>
           Nous ajustons vos derniers choix ensemble pour s’assurer que tout est
           parfaitement aligné à vos attentes avant le lancement de votre
           chantier.
         </p>
         <p className="golden-b-l">
-          4. Nous assurons la gestion de votre chantier
+          <span className="font-medium">
+            4. Nous assurons la gestion de votre chantier
+          </span>
         </p>
         <p>
           Nous coordonnons les prestataires, contrôlons la qualité, le budget,
           les délais et vous tenons informé de chaque étape.
         </p>
-        <p className="golden-b-l">5. Emménagez dans votre villa d’exception</p>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            5. Emménagez dans votre villa d’exception
+          </span>
+        </p>
         <p>
           Vous emménagez dans votre villa avec une tranquillité d’esprit totale
           après un chantier mené sans stress et sans imprévu.
@@ -219,13 +292,19 @@ const Page = () => {
           des solutions actionnables pour donner vie à votre projet.
         </p>
         <p className="golden-b-l">
-          1. Expliquez-nous vos besoins et vos attentes
+          <span className="font-medium">
+            1. Expliquez-nous vos besoins et vos attentes
+          </span>
         </p>
         <p className="golden-b-l">
-          2. Obtenez des recommandations personnalisées
+          <span className="font-medium">
+            2. Obtenez des recommandations personnalisées
+          </span>
         </p>
         <p className="golden-b-l">
-          3. Bénéficiez d’une étude de conception et financière
+          <span className="font-medium">
+            3. Bénéficiez d’une étude de conception et financière
+          </span>
         </p>
         <p>
           Places limitées chaque mois pour garantir un accompagnement de
@@ -245,13 +324,19 @@ const Page = () => {
         </h1>
         <h2>Si vous avez des questions, parlons-en tout de suite.</h2>
         <p className="golden-b-l">
-          1. Échangez sur votre projet avec un expert
+          <span className="font-medium">
+            1. Échangez sur votre projet avec un expert
+          </span>
         </p>
         <p className="golden-b-l">
-          2. Obtenez des réponses claires à vos questions
+          <span className="font-medium">
+            2. Obtenez des réponses claires à vos questions
+          </span>
         </p>
         <p className="golden-b-l">
-          3. Recevez des conseils sur les prochaines étapes
+          <span className="font-medium">
+            3. Recevez des conseils sur les prochaines étapes
+          </span>
         </p>
         <p>
           Pas besoin de tout avoir défini : Une envie, une idée, ou une simple

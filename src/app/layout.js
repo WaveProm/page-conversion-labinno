@@ -3,9 +3,20 @@ import Script from "next/script";
 import Ruban from "@/components/Ruban";
 
 export const metadata = {
-  title: "LABINNO Villas | Vaud",
+  openGraph: {
+    title: "LABINNO Rénovation Villa | Vaud",
+    description:
+      "Rénovation de villas Vaud. Transformation complète | Normes énergétiques | Intérieurs/Extérieurs | Espace bien-être privé",
+    url: "https://www.labinno-construction.ch",
+    siteName: "LABINNO Rénovation",
+    locale: "fr_CH",
+    type: "website",
+  },
+  
+  title: "LABINNO Rénovation Villa | Vaud",
   description:
     "LABINNO Villas propose des services de construction et rénovation haut de gamme pour villas dans le canton de Vaud. Avec plus de 10 ans d’expérience, l’entreprise offre une expertise complète en architecture, ingénierie et direction de travaux, garantissant un budget maîtrisé et un accompagnement personnalisé. LABINNO met l’accent sur la tranquillité d’esprit du client, avec un seul expert dédié pour gérer l’intégralité du projet, de la conception à la remise des clés.",
+
   keywords: [
     "constructeur villa",
     "constructeur villa clé en main",
