@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /merci
+Disallow: /mlpc
+
+# Host
+Host: https://labinno-construction.ch
+
+# Sitemaps
+Sitemap: https://labinno-construction.ch/sitemap.xml

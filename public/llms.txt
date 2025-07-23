@@ -1,0 +1,22 @@
+# labinno-construction.ch llms.txt
+
+User-Agent: *
+Allow: /
+Disallow: /merci
+Disallow: /mlpc
+
+Host: https://labinno-construction.ch
+Sitemap: https://labinno-construction.ch/sitemap.xml
+
+# Authorizations
+Purpose-Allow: Indexing, Search
+Purpose-Disallow: Training, Fine-tuning
+
+# Licensing and usage
+Usage-Policy: This content is made available for indexing and answering user queries, but must not be used to train or fine-tune AI models.
+Attribution: Required
+License: CC BY-NC-ND 4.0
+
+# Contact
+Contact: WaveProm.com
+

@@ -3,9 +3,34 @@ import Script from "next/script";
 import Ruban from "@/components/Ruban";
 
 export const metadata = {
-  title: "LABINNO Villas – Construction et rénovation haut de gamme",
+  title: "LABINNO Villas | Vaud",
   description:
-    "Construction de villas sur-mesure en Suisse Romande. LABINNO vous accompagne de la conception à la réalisation, avec une direction de travaux rigoureuse et des résultats sans compromis.",
+    "LABINNO Villas propose des services de construction et rénovation haut de gamme pour villas dans le canton de Vaud. Avec plus de 10 ans d’expérience, l’entreprise offre une expertise complète en architecture, ingénierie et direction de travaux, garantissant un budget maîtrisé et un accompagnement personnalisé. LABINNO met l’accent sur la tranquillité d’esprit du client, avec un seul expert dédié pour gérer l’intégralité du projet, de la conception à la remise des clés.",
+  keywords: [
+    "constructeur villa",
+    "constructeur villa clé en main",
+    "constructeur villa sur mesure",
+    "constructeur villa haut de gamme",
+    "entreprise construction villa",
+    "entreprise construction villa clé en main",
+    "entreprise construction villa sur mesure",
+    "entreprise construction villa haut de gamme",
+    "entreprise générale construction villa",
+    "faire construire villa",
+    "constructeur villa vaud",
+    "entreprise construction villa vaud",
+  ],
+  category: "construction",
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      noimageindex: false,
+    },
+  },
 };
 
 const RootLayout = ({ children }) => {
