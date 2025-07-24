@@ -26,7 +26,7 @@ const Page = () => {
         <p>Propriétaire de villa dans le canton de Vaud ?</p>
         <h1>
           Offrez une rénovation ambitieuse à votre villa et profitez d’un
-          résultat mieux que vous ne l’aviez imaginé.
+          résultat au delà de vos espérances
         </h1>
         <p>
           Obtenez votre étude de conception et votre estimation budgétaire en
