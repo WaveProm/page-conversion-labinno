@@ -12,12 +12,17 @@ export const metadata = {
     locale: "fr_CH",
     type: "website",
   },
-  
+
   title: "LABINNO Rénovation Villa | Vaud",
   description:
     "LABINNO Villas propose des services de construction et rénovation haut de gamme pour villas dans le canton de Vaud. Avec plus de 10 ans d’expérience, l’entreprise offre une expertise complète en architecture, ingénierie et direction de travaux, garantissant un budget maîtrisé et un accompagnement personnalisé. LABINNO met l’accent sur la tranquillité d’esprit du client, avec un seul expert dédié pour gérer l’intégralité du projet, de la conception à la remise des clés.",
 
   keywords: [
+    "renovation villa vaud",
+    "entreprise renovation villa",
+    "renovation complete villa",
+    "faire renover villa",
+    "renovateur villa",
     "constructeur villa",
     "constructeur villa clé en main",
     "constructeur villa sur mesure",
@@ -31,7 +36,7 @@ export const metadata = {
     "constructeur villa vaud",
     "entreprise construction villa vaud",
   ],
-  category: "construction",
+  category: "renovation construction",
   robots: {
     index: true,
     follow: true,

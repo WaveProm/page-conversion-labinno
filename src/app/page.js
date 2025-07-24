@@ -48,7 +48,42 @@ const Page = () => {
         preload="none"
         delay={300}
       >
-        <h1>Experts en villas</h1>
+        <h1>
+          Nos rénovations <span className="italic">phares</span>
+        </h1>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            1. Restructuration complète de votre villa
+          </span>
+        </p>
+        <p>
+          Démolition, modification murs porteurs, reprise structure,
+          redistribution espaces
+        </p>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            2. Votre villa : + économique + intelligente et + confortable
+          </span>
+        </p>
+        <p>
+          Isolation complète, fenêtres, chauffage, ventilation, panneaux
+          solaires, auto-gestion
+        </p>
+        <p className="golden-b-l">
+          <span className="font-medium">
+            3. Création de nouveaux espaces, intérieurs et extérieurs
+          </span>
+        </p>
+        <p>Vérandas, pergola, terrasses, extensions, surélévation, annexes</p>
+        <p className="golden-b-l">
+          <span className="font-medium">4. Votre espace bien-être privé</span>
+        </p>
+        <p>Sauna, hammam, salle de sport</p>
+        <CTAContainer />
+      </BgSection>
+
+      <BgSection>
+        <h1>Experts en rénovation de villas</h1>
         <p>
           Que vous souhaitiez une villa moderne à l’architecture épurée ou
           traditionnelle avec ossature bois, nous la concevons sur mesure.
@@ -56,7 +91,7 @@ const Page = () => {
         <br />
         <h1>Spécialistes de l'arc lémanique</h1>
         <p>
-          Nous possédons une expertise approfondie des normes de construction
+          Nous possédons une expertise approfondie des normes de rénovation
           locales spécifiques au canton de Vaud.
         </p>
         <br />
@@ -73,60 +108,6 @@ const Page = () => {
           <span className="text-[#d2ba86]">&mdash; </span> Assistance maîtrise
           d’ouvrage
         </p>
-      </BgSection>
-
-      <BgSection>
-        <h1>
-          Une rénovation ambitieuse, sans effort de votre part, un résultat
-          mieux que vous l’aviez imaginé.
-        </h1>
-        <p className="golden-b-l">
-          <span className="font-medium">
-            Transformation complète de votre villa
-          </span>
-        </p>
-        <p>
-          Démolition, modification des murs porteurs, reprise de structure ?
-          <br />
-          <br />
-          Nous redistribution complètement vos espaces et nous créons pour vous
-          des pieces spacieuses, modernes et lumineuses.
-        </p>
-        <p className="golden-b-l">
-          <span className="font-medium">
-            Votre maison, + économique, + confortable et + intelligente
-          </span>
-        </p>
-        <p>
-          Isolation complète, fenêtres, chauffage, panneaux solaires ?
-          <br />
-          <br />
-          Nous mettons en place contrôle intelligent et mises aux normes
-          énergétiques.
-        </p>
-        <p className="golden-b-l">
-          <span className="font-medium">
-            Création de nouveaux espaces, intérieurs et extérieurs
-          </span>
-        </p>
-        <p>
-          Une véranda, une extension, une annexe ?
-          <br />
-          <br />
-          On agrandit votre maison, dedans comme dehors, avec cohérence et
-          élégance.
-        </p>
-        <p className="golden-b-l">
-          <span className="font-medium"> Votre espace bien-être privé</span>
-        </p>
-        <p>
-          Spa, sauna, salle de sport…
-          <br />
-          <br />
-          Nous créons chez vous un lieu de détente haut de gamme, pensé pour
-          votre quotidien.
-        </p>
-        <CTAContainer />
       </BgSection>
 
       <BgSection

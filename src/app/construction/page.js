@@ -236,9 +236,9 @@ const Page = () => {
           <span className="font-medium">2. Nous établissons un plan clair</span>
         </p>
         <p>
-          Nous planifions la construction de votre villa dans les
-          moindres détails avec un plan financier précis pour éviter toute
-          mauvaise surprise.
+          Nous planifions la construction de votre villa dans les moindres
+          détails avec un plan financier précis pour éviter toute mauvaise
+          surprise.
         </p>
         <p className="golden-b-l">
           <span className="font-medium">3. Affinez et validez</span>
