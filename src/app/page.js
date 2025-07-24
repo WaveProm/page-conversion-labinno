@@ -41,7 +41,7 @@ const Page = () => {
       </BgSection>
 
       <BgSection
-        id="specialiste-villa-vaud"
+        id="renovations-phares"
         bg="lake-geneva.webm"
         overlayclassName="opacity-30 lg:opacity-60"
         type="video"
