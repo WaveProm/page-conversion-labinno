@@ -268,7 +268,7 @@ const Page = () => {
           *Rapide et sans engagement
         </small>
 
-        <h2>Et si votre villa d’exception commençait aujourd’hui ?</h2>
+        <h2>Et si votre projet de rénovation commençait aujourd’hui ?</h2>
         <p>
           Recevez des conseils concrets adaptés à vos besoins et repartez avec
           des solutions actionnables pour donner vie à votre projet.
@@ -288,14 +288,16 @@ const Page = () => {
             3. Bénéficiez d’une étude de conception et financière
           </span>
         </p>
-        <p>
-          Places limitées chaque mois pour garantir un accompagnement de
-          qualité.
-        </p>
+
         <p>
           Choisissez une date qui vous arrange et réservez en un clic pour
           démarrer votre projet de villa dès maintenant.
         </p>
+
+        <small>
+          * Places limitées chaque mois pour garantir un accompagnement de
+          qualité.
+        </small>
       </BgSection>
 
       <CAL />
