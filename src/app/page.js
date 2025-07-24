@@ -25,8 +25,8 @@ const Page = () => {
       >
         <p>Propriétaire de villa dans le canton de Vaud ?</p>
         <h1>
-          Faites rénover votre villa sans imprévu, sans dépassement de budget et
-          sans compromis.
+          Offrez une rénovation ambitieuse à votre villa et profitez d’un
+          résultat mieux que vous ne l’aviez imaginé.
         </h1>
         <p>
           Obtenez votre étude de conception et votre estimation budgétaire en
@@ -57,8 +57,8 @@ const Page = () => {
           </span>
         </p>
         <p>
-          Démolition, modification murs porteurs, reprise structure,
-          redistribution espaces
+          Démolition, modification mur porteur, reprise structure,
+          redistribution espace
         </p>
         <p className="golden-b-l">
           <span className="font-medium">
@@ -74,7 +74,7 @@ const Page = () => {
             3. Création de nouveaux espaces, intérieurs et extérieurs
           </span>
         </p>
-        <p>Vérandas, pergola, terrasses, extensions, surélévation, annexes</p>
+        <p>Vérandas, pergolas, terrasses, extensions, surélévations, annexes</p>
         <p className="golden-b-l">
           <span className="font-medium">4. Votre espace bien-être privé</span>
         </p>
