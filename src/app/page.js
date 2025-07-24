@@ -134,6 +134,7 @@ const Page = () => {
         bg="HH.webp"
         overlayclassName="opacity-30 lg:opacity-60"
         type="image"
+        delay={300}
         objectFit="contain"
         preload="none"
         alt="Hanane Loumassine"
