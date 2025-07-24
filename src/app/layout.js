@@ -3,20 +3,20 @@ import Script from "next/script";
 import Ruban from "@/components/Ruban";
 
 export const metadata = {
+  title: "LABINNO Rénovation Villa | Vaud",
+  description:
+    "Rénovez votre villa | Vaud | Transformation complète | Normes énergétiques | Intérieurs/Extérieurs | Espaces bien-être privés",
+
   openGraph: {
     title: "LABINNO Rénovation Villa | Vaud",
     description:
-      "Rénovation de villas Vaud. Transformation complète | Normes énergétiques | Intérieurs/Extérieurs | Espace bien-être privé",
+      "LABINNO Villas propose : Construction et rénovation haut de gamme de villas dans le canton de Vaud. Avec + de 10 ans d’expérience, l’entreprise offre une expertise complète en architecture, ingénierie et direction de travaux",
     url: "https://www.labinno-construction.ch",
     siteName: "LABINNO Rénovation",
     locale: "fr_CH",
+    siteName: "LABINNO Rénovation Vaud",
     type: "website",
   },
-
-  title: "LABINNO Rénovation Villa | Vaud",
-  description:
-    "LABINNO Villas propose des services de construction et rénovation haut de gamme pour villas dans le canton de Vaud. Avec plus de 10 ans d’expérience, l’entreprise offre une expertise complète en architecture, ingénierie et direction de travaux, garantissant un budget maîtrisé et un accompagnement personnalisé. LABINNO met l’accent sur la tranquillité d’esprit du client, avec un seul expert dédié pour gérer l’intégralité du projet, de la conception à la remise des clés.",
-
   keywords: [
     "renovation villa vaud",
     "entreprise renovation villa",
@@ -50,6 +50,18 @@ export const metadata = {
 };
 
 const RootLayout = ({ children }) => {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    serviceArea: {
+      "@type": "AdministrativeArea",
+      name: "Vaud",
+    },
+    name: "LABINNO Sàrl",
+    telephone: "+41 79 658 96 38",
+    url: "https://www.labinno-construction.ch",
+  };
+
   return (
     <html lang="fr">
       <head>
@@ -70,7 +82,13 @@ const RootLayout = ({ children }) => {
     `,
           }}
         />
-        <Script
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+        <script
           id="gtm"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
