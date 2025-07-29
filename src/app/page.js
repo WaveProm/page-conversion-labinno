@@ -23,9 +23,9 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <p>Propriétaire de villa dans le canton de Vaud ?</p>
+        <p>Propriétaire de maison dans le canton de Vaud ?</p>
         <h1>
-          Offrez une rénovation ambitieuse à votre villa et profitez d’un
+          Offrez une rénovation ambitieuse à votre maison et profitez d’un
           résultat au delà de vos espérances
         </h1>
         <p>
@@ -53,7 +53,7 @@ const Page = () => {
         </h1>
         <p className="golden-b-l">
           <span className="font-medium">
-            1. Restructuration complète de votre villa
+            1. Restructuration complète de votre maison
           </span>
         </p>
         <p>
@@ -62,7 +62,7 @@ const Page = () => {
         </p>
         <p className="golden-b-l">
           <span className="font-medium">
-            2. Votre villa : + économique + intelligente et + confortable
+            2. Votre maison : + économique + intelligente et + confortable
           </span>
         </p>
         <p>
@@ -83,9 +83,9 @@ const Page = () => {
       </BgSection>
 
       <BgSection>
-        <h1>Experts en rénovation de villas</h1>
+        <h1>Experts en rénovation de maisons</h1>
         <p>
-          Que vous souhaitiez une villa moderne à l’architecture épurée ou
+          Que vous souhaitiez une maison moderne à l’architecture épurée ou
           traditionnelle avec ossature bois, nous la concevons sur mesure.
         </p>
         <br />
@@ -197,7 +197,7 @@ const Page = () => {
         preload="none"
         delay={1000}
       >
-        <h1>Les étapes jusqu’à votre villa d’exception</h1>
+        <h1>Les étapes jusqu’à votre maison d’exception</h1>
         <p>
           Vous avez l’idée, nous avons la méthode : voici comment nous
           transformons vos rêves en réalité.
@@ -215,7 +215,7 @@ const Page = () => {
           <span className="font-medium">2. Nous établissons un plan clair</span>
         </p>
         <p>
-          Nous planifions la rénovation de votre villa dans les moindres détails
+          Nous planifions la rénovation de votre maison dans les moindres détails
           avec un plan financier précis pour éviter toute mauvaise surprise.
         </p>
         <p className="golden-b-l">
@@ -237,11 +237,11 @@ const Page = () => {
         </p>
         <p className="golden-b-l">
           <span className="font-medium">
-            5. Emménagez dans votre villa d’exception
+            5. Emménagez dans votre maison d’exception
           </span>
         </p>
         <p>
-          Vous emménagez dans votre villa avec une tranquillité d’esprit totale
+          Vous emménagez dans votre maison avec une tranquillité d’esprit totale
           après un chantier mené sans stress et sans imprévu.
         </p>
 
@@ -291,7 +291,7 @@ const Page = () => {
 
         <p>
           Choisissez une date qui vous arrange et réservez en un clic pour
-          démarrer votre projet de villa dès maintenant.
+          démarrer votre projet de maison dès maintenant.
         </p>
 
         <small>

@@ -23,10 +23,10 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <p>Futur propriétaire de villa dans le canton de Vaud ?</p>
+        <p>Futur propriétaire de maison dans le canton de Vaud ?</p>
         <h1>
-          Votre votre villa d'exception sans imprévu, sans dépassement de budget
-          et sans compromis.
+          Votre maison d'exception sans imprévu, sans dépassement de
+          budget et sans compromis.
         </h1>
         <p>
           Obtenez votre étude de conception et votre estimation budgétaire en
@@ -41,16 +41,16 @@ const Page = () => {
       </BgSection>
 
       <BgSection
-        id="specialiste-villa-vaud"
+        id="specialiste-maison-vaud"
         bg="lake-geneva.webm"
         overlayclassName="opacity-30 lg:opacity-60"
         type="video"
         preload="none"
         delay={300}
       >
-        <h1>Experts en villas</h1>
+        <h1>Experts en maisons</h1>
         <p>
-          Que vous souhaitiez une villa moderne à l’architecture épurée ou
+          Que vous souhaitiez une maison moderne à l’architecture épurée ou
           traditionnelle avec ossature bois, nous la concevons sur mesure.
         </p>
         <br />
@@ -162,7 +162,7 @@ const Page = () => {
         preload="none"
         delay={1000}
       >
-        <h1>Les étapes jusqu’à votre villa d’exception</h1>
+        <h1>Les étapes jusqu’à votre maison d’exception</h1>
         <p>
           Vous avez l’idée, nous avons la méthode : voici comment nous
           transformons vos rêves en réalité.
@@ -180,7 +180,7 @@ const Page = () => {
           <span className="font-medium">2. Nous établissons un plan clair</span>
         </p>
         <p>
-          Nous planifions la construction de votre villa dans les moindres
+          Nous planifions la construction de votre maison dans les moindres
           détails avec un plan financier précis pour éviter toute mauvaise
           surprise.
         </p>
@@ -203,11 +203,11 @@ const Page = () => {
         </p>
         <p className="golden-b-l">
           <span className="font-medium">
-            5. Emménagez dans votre villa d’exception
+            5. Emménagez dans votre maison d’exception
           </span>
         </p>
         <p>
-          Vous emménagez dans votre villa avec une tranquillité d’esprit totale
+          Vous emménagez dans votre maison avec une tranquillité d’esprit totale
           après un chantier mené sans stress et sans imprévu.
         </p>
 
@@ -234,7 +234,7 @@ const Page = () => {
           *Rapide et sans engagement
         </small>
 
-        <h2>Et si votre villa d’exception commençait aujourd’hui ?</h2>
+        <h2>Et si votre maison d’exception commençait aujourd’hui ?</h2>
         <p>
           Recevez des conseils concrets adaptés à vos besoins et repartez avec
           des solutions actionnables pour donner vie à votre projet.
@@ -256,7 +256,7 @@ const Page = () => {
         </p>
         <p>
           Choisissez une date qui vous arrange et réservez en un clic pour
-          démarrer votre projet de villa dès maintenant.
+          démarrer votre projet de maison dès maintenant.
         </p>
 
         <small>
