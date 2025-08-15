@@ -3,7 +3,6 @@
 import BgSection from "@/components/BgSection";
 import CTA from "@/components/CTA";
 import CTAContainer from "@/components/CTA.container";
-import CAL from "@/components/CAL";
 import Footer from "@/components/Footer";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import ScrollProgress from "@/components/ScrollProgress";

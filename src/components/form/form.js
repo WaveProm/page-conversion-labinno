@@ -119,7 +119,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("name") : undefined}
           required
           disabled={submitting}
-          className="w-full  p-2  bg-black font-light text-[14px] lg:text-white"
+          className="w-full  p-2  bg-black font-light text-[14px] text-white shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
           placeholder="Votre nom"
         />
         {errors.name && (
@@ -139,7 +139,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("email") : undefined}
           required
           disabled={submitting}
-          className=" w-full p-2 bg-black font-light text-[14px] lg:text-white"
+          className=" w-full p-2 bg-black font-light text-[14px] text-white shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
           placeholder="Votre adresse email principale"
         />
         {errors.email && (
@@ -159,7 +159,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("phone") : undefined}
           required
           disabled={submitting}
-          className="w-full  p-2  bg-black font-light text-[14px] lg:text-white"
+          className="w-full  p-2  bg-black font-light text-[14px] text-white shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
           placeholder="Votre téléphone"
         />
         {errors.phone && (
@@ -179,7 +179,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("message") : undefined}
           required
           disabled={submitting}
-          className="w-full  p-2  bg-black font-light text-[14px] "
+          className="w-full  p-2  bg-black font-light text-[14px] shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
           placeholder="Décrivez votre besoin"
         />
         {errors.message && (
