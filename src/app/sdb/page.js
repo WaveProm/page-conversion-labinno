@@ -43,8 +43,8 @@ const Page = () => {
           surprises.
         </h1>
         <p>
-          Nous garantissons une estimation précise et adaptée à votre projet
-          sous 72 heures
+          Nous garantissons un devis précis et adapté à votre projet sous 72
+          heures
         </p>
         <small className="-translate-y-2.5">*Rapide et sans engagement</small>
         <h2>
@@ -105,7 +105,7 @@ const Page = () => {
         <CTAContainer />
       </BgSection>
 
-      <BgSection>
+      <BgSection id="experts-sdb">
         <h1>Experts en rénovation de salle de bains</h1>
         <p>
           Que vous souhaitiez une salle de bains moderne et épurée ou
@@ -180,10 +180,13 @@ const Page = () => {
       </div>
 
       <BgSection>
-        <h1 id="nous-appeler">
-          Planifiez maintenant la salle de bain de vos rêves en 3 étapes simples
-          :
-        </h1>
+        <h1 id="devis">Décrivez nous votre projet</h1>
+        <ContactForm data={data} onSubmit={handleSubmit} />
+      </BgSection>
+
+      <BgSection>
+        <h1 id="nous-appeler">Pas encore le moment pour un devis ?</h1>
+        <h2>Si vous avez des questions, parlons-en tout de suite.</h2>
         <p className="golden-b-l">
           <span className="font-medium">
             1. Échangez sur votre projet avec un expert
@@ -204,9 +207,14 @@ const Page = () => {
           question suffisent.
         </p>
         <p className="italic">
-          Contactez-nous dès maintenant pour y voir plus clair en un instant.
+          Appelez-nous dès maintenant pour y voir plus clair en un instant.
         </p>
-        <ContactForm data={data} onSubmit={handleSubmit} />
+
+        <div className="flex flex-col gap-2 md:flex-row">
+          <CTA type="Appel" href="tel:0796589638">
+            Appeler le 079 658 96 38
+          </CTA>
+        </div>
       </BgSection>
 
       <Footer />
