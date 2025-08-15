@@ -1,6 +1,6 @@
 const Ruban = () => {
   return (
-    <div className="flex justify-center items-center w-screen h-10 bg-[#d2ba86] fixed bottom-0 z-20 text-white">
+    <div className="flex justify-center items-center w-screen h-10 text-[#d2ba86] fixed bottom-0 z-20 bg-black">
       <p>
         Des questions ? Appelez-nous{" "}
         <span className="text-green-600"> 24/7</span> au{" "}

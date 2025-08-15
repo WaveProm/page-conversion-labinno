@@ -104,3 +104,12 @@ p {
 .backdrop {
   backdrop-filter: blur(8px);
 }
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+input:focus {
+  outline: none;
+}
