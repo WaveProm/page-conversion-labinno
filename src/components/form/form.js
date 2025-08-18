@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
+import { useRouter } from "next/navigation";
 import * as yup from "yup";
 
 const defaultSchema = yup.object({
@@ -40,6 +41,7 @@ export default function ContactForm({
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
   const honeypotRef = useRef(null);
+  const router = useRouter();
 
   const setField = (name, value) => setValues((v) => ({ ...v, [name]: value }));
 
@@ -80,6 +82,8 @@ export default function ContactForm({
       }
 
       onSubmit?.(payload);
+
+      router.push("/merci-sdb");
     } catch (err) {
       if (err?.name === "ValidationError") {
         const agg = {};
@@ -204,7 +208,9 @@ export default function ContactForm({
           bg-black
            -transparent
           transition-all duration-500 ease-in-out
-          hover:bg-[#d2ba86] hover:text-white hover:-[#f3f3f3]"
+          hover:bg-[#d2ba86] hover:text-white hover:-[#f3f3f3]
+          shadow-[0_0_0_1px_rgba(255,255,255,0.1)] hover:shadow-[0_0_0_1px_rgba(255,255,255,0.3)]
+          "
       >
         {submitting ? "Validation…" : "Recevoir mon devis"}
       </button>

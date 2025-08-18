@@ -2,7 +2,6 @@
 
 import BgSection from "@/components/BgSection";
 import CTA from "@/components/CTA";
-import CTAContainer from "@/components/CTA.container";
 import Footer from "@/components/Footer";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import ScrollProgress from "@/components/ScrollProgress";
@@ -56,7 +55,7 @@ const Page = () => {
       <BgSection
         id="renovations-phares"
         bg="sdb-light.mp4"
-        overlayclassName="opacity-30 lg:opacity-60"
+        overlayclassName="opacity-30 lg:opacity-80"
         type="video"
         preload="none"
         delay={300}
@@ -72,15 +71,16 @@ const Page = () => {
           baignoire
         </p>
         <p className="golden-b-l">
-          <span className="font-medium">2. Béton ciré</span>
-        </p>
-        <p>Pour un style contemporain et une surface facile d’entretien</p>
-        <p className="golden-b-l">
           <span className="font-medium">
-            3. Création de douches à l’italienne
+            2. Création de douches à l’italienne
           </span>
         </p>
         <p>Accessibles, modernes et faciles à entretenir</p>
+        <p className="golden-b-l">
+          <span className="font-medium">3. Béton ciré</span>
+        </p>
+        <p>Pour un style contemporain et une surface facile d’entretien</p>
+
         <p className="golden-b-l">
           <span className="font-medium">
             4. Installation de baignoires indépendantes
@@ -101,7 +101,11 @@ const Page = () => {
           <span className="font-medium">7. Transformation fonctionnelle</span>
         </p>
         <p>Espaces optimisés pour l’ergonomie et la circulation</p>
-        <CTAContainer />
+        <div className="flex flex-col gap-2 md:flex-row">
+          <CTA type="Appel" href="tel:0796589638">
+            Appeler le 079 658 96 38
+          </CTA>
+        </div>
       </BgSection>
 
       <BgSection id="experts-sdb">
@@ -168,7 +172,11 @@ const Page = () => {
           pointe à un accompagnement humain haut de gamme pour offrir une
           tranquillité d’esprit totale à ses clients.
         </p>
-        <CTAContainer />
+        <div className="flex flex-col gap-2 md:flex-row">
+          <CTA type="Appel" href="tel:0796589638">
+            Appeler le 079 658 96 38
+          </CTA>
+        </div>
       </BgSection>
 
       <div className="px-8 pb-8 lg:px-24 overflow-x-hidden">
