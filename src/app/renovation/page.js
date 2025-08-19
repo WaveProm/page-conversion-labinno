@@ -39,7 +39,7 @@ const Page = () => {
         </p>
         <h1>
           Offrez une rénovation ambitieuse à votre maison et profitez d’un
-          résultat au delà de vos espérances
+          résultat au-delà de vos espérances
         </h1>
         <p>
           Obtenez votre devis précis et votre estimation en envoyant le
@@ -86,7 +86,7 @@ const Page = () => {
               <Checkmark /> Murs porteurs
             </li>
             <li>
-              <Checkmark /> Surrélevation
+              <Checkmark /> Surélévation
             </li>
             <li>
               <Checkmark /> Création de nouveaux espaces et d'annexes
