@@ -223,7 +223,6 @@ const Page = () => {
           </CTA>
         </div>
       </BgSection>
-
       <Footer />
     </main>
   );

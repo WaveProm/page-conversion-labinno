@@ -39,15 +39,15 @@ export async function POST(req) {
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST,
       port: Number(process.env.SMTP_PORT),
-      secure: true, 
+      secure: true,
       auth: {
         user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASS, 
+        pass: process.env.SMTP_PASS,
       },
     });
 
     const to = process.env.FORM_TO || "contact@labinno-construction.ch";
-    const subject = "Nouvelle demande via formulaire";
+    const subject = "Nouvelle demande devis via formulaire";
     const text = `Nouvelle soumission de formulaire
 
 Nom: ${fields.name}
@@ -81,7 +81,7 @@ Horodatage: ${new Date().toISOString()}`;
     `;
 
     await transporter.sendMail({
-      from: `"Formulaire SDB" <${process.env.SMTP_USER}>`,
+      from: `"Formulaire Devis Rénovation" <${process.env.SMTP_USER}>`,
       to,
       subject,
       text,

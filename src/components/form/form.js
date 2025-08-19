@@ -31,6 +31,7 @@ export default function ContactForm({
   onSubmit,
   schema = defaultSchema,
   validateOnBlur = true,
+  redirectUrl,
 }) {
   const [values, setValues] = useState({
     name: "",
@@ -56,7 +57,7 @@ export default function ContactForm({
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (honeypotRef.current?.value) return; // bot
+    if (honeypotRef.current?.value) return;
 
     setSubmitting(true);
     setErrors({});
@@ -83,7 +84,7 @@ export default function ContactForm({
 
       onSubmit?.(payload);
 
-      router.push("/merci-sdb");
+      router.push(redirectUrl);
     } catch (err) {
       if (err?.name === "ValidationError") {
         const agg = {};
@@ -183,7 +184,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("message") : undefined}
           required
           disabled={submitting}
-          className="w-full  p-2  bg-black font-light text-[14px] shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
+          className="w-full p-2 bg-black text-white font-light text-[14px] shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
           placeholder="Décrivez votre besoin"
         />
         {errors.message && (
@@ -212,7 +213,7 @@ export default function ContactForm({
           shadow-[0_0_0_1px_rgba(255,255,255,0.1)] hover:shadow-[0_0_0_1px_rgba(255,255,255,0.3)]
           "
       >
-        {submitting ? "Validation…" : "Recevoir mon devis"}
+        {submitting ? "Validation…" : "Je reçois mon devis offert"}
       </button>
     </form>
   );
