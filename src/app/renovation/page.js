@@ -30,31 +30,23 @@ const Page = () => {
         preload="auto"
       >
         <p>
-          Propriétaire de maison dans le canton de Vaud ?
           <img
             src="/vaud.svg"
             alt="écusson du canton de vaud"
             className="ml-2 inline w-12 h-auto"
           ></img>
+          Propriétaire de maison dans le canton de Vaud ?
         </p>
         <h1>
           Offrez une rénovation ambitieuse à votre maison et profitez d’un
           résultat au-delà de vos espérances
         </h1>
         <p>
-          Obtenez votre devis précis et votre estimation en envoyant le
-          formulaire en 30 secondes (réponse sous 72h).
-        </p>
-        <div className="flex flex-col gap-2 md:flex-row">
-          <CTA type="Appel" href="tel:0796589638">
-            Appeler le 079 658 96 38
-          </CTA>
-        </div>
-        <small className="-translate-y-2.5">*Rapide et sans engagement</small>
-        <h2>
           + 10 ans d’expérience | Ingénieurs, architectes et direction de
           travaux
-        </h2>
+        </p>
+
+        <h2>Recevez votre devis en remplissant le formulaire</h2>
         <ContactForm
           data={data}
           onSubmit={handleSubmit}
@@ -74,25 +66,28 @@ const Page = () => {
           text-gray-500
             w-full lg:max-w-[50%]"
         >
-          <h1>Nos rénovations les plus demandées</h1>
+          <h1>Nos rénovations phares</h1>
           <ul className="flex flex-col gap-4 font-medium text-lg">
             <li>
-              <Checkmark /> Restructuration complète de votre maison
+              <Checkmark /> Restructuration complète
             </li>
             <li>
-              <Checkmark /> Rénovation énergétique et minergie
+              <Checkmark /> Rénovation énergétique
             </li>
             <li>
-              <Checkmark /> Murs porteurs
+              <Checkmark /> Modification murs porteurs
+            </li>
+            <li>
+              <Checkmark /> Démolition
+            </li>
+            <li>
+              <Checkmark /> Construction d'annexes
+            </li>
+            <li>
+              <Checkmark /> Création d'espace bien-être
             </li>
             <li>
               <Checkmark /> Surélévation
-            </li>
-            <li>
-              <Checkmark /> Création de nouveaux espaces et d'annexes
-            </li>
-            <li>
-              <Checkmark /> Espace bien-être privé
             </li>
           </ul>
         </div>
@@ -116,7 +111,7 @@ const Page = () => {
                 xmlns="http://www.w3.org/2000/svg"
                 width="36"
                 height="36"
-                fill="currentColor"
+                fill="oklch(72.3% 0.219 149.579)"
                 className="bi bi-currency-exchange"
                 viewBox="0 0 16 16"
               >
@@ -129,7 +124,7 @@ const Page = () => {
                 xmlns="http://www.w3.org/2000/svg"
                 width="36"
                 height="36"
-                fill="currentColor"
+                fill="oklch(72.3% 0.219 149.579)"
                 className="bi bi-clock-history"
                 viewBox="0 0 16 16"
               >
@@ -144,7 +139,7 @@ const Page = () => {
                 xmlns="http://www.w3.org/2000/svg"
                 width="36"
                 height="36"
-                fill="currentColor"
+                fill="oklch(72.3% 0.219 149.579)"
                 className="bi bi-person-raised-hand"
                 viewBox="0 0 16 16"
               >
@@ -158,7 +153,7 @@ const Page = () => {
                 xmlns="http://www.w3.org/2000/svg"
                 width="36"
                 height="36"
-                fill="currentColor"
+                fill="oklch(72.3% 0.219 149.579)"
                 className="bi bi-leaf-fill"
                 viewBox="0 0 16 16"
               >
@@ -171,7 +166,7 @@ const Page = () => {
                 xmlns="http://www.w3.org/2000/svg"
                 width="36"
                 height="36"
-                fill="currentColor"
+                fill="oklch(72.3% 0.219 149.579)"
                 className="bi bi-patch-check-fill"
                 viewBox="0 0 16 16"
               >
@@ -208,10 +203,9 @@ const Page = () => {
           text-gray-500
             w-full"
         >
-          <h1 id="nous-appeler">Pas encore le moment pour un devis ?</h1>
-          <h2>Posez-nous toutes vos questions.</h2>
-          <Card src="/HH.png" />
           <ReviewCarousel />
+          <h1>Posez-nous toutes vos questions</h1>
+          <Card src="/HH.png" />
         </div>
       </section>
 
