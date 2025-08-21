@@ -24,7 +24,7 @@ const Page = () => {
         <img
           src="/vaud.svg"
           alt="écusson du canton de vaud"
-          className="ml-2 inline w-12 h-auto"
+          className="inline w-12 h-auto"
         ></img>
         <h1>
           Entreprise générale de rénovation et de direction de travaux |
