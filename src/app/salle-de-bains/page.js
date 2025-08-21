@@ -100,8 +100,18 @@ const Page = () => {
         </div>
       </section>
 
-      <Garantie />
+      <section className="h-auto md:min-h-screen w-screen flex flex-col md:pt-12 lg:flex-row lg:px-24">
+        <img
+          className="lg:w-1/2 h-auto object-cover"
+          src="/sdb-avant.png"
+        ></img>
+        <img
+          className="lg:w-1/2 h-auto object-cover"
+          src="/sdb-après.png"
+        ></img>
+      </section>
 
+      <Garantie />
       <Steps />
 
       <section className="my-24 w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
