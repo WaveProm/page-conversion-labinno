@@ -17,7 +17,6 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
   return (
     <div className={`text-gray-500  md:w-[60%] ${className}`}>
       <div className="flex items-center space-x-4 mb-2">
-        <img className="w-12 h-12" src="/google2025.svg"></img>
         <Image
           src={photo}
           alt={`Miniature avis Google My Business`}
@@ -28,6 +27,7 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
           height={48}
           className="rounded-full w-12 h-12 object-cover"
         />
+        <img className="w-12 h-12" src="/google2025.svg"></img>
 
         <div>
           <p>
