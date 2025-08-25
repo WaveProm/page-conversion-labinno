@@ -12,6 +12,8 @@ import ContactForm from "@/components/form/form";
 import Card from "@/components/Card";
 import Garantie from "@/components/garantie";
 import Steps from "@/components/steps";
+import GoogleSticker from "@/components/googleSticker";
+import Disclaimer from "@/components/disclaimer";
 
 const Page = () => {
   const handleSubmit = () => {};
@@ -31,7 +33,7 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <p>
+        <p className="font-medium">
           <img
             src="/vaud.svg"
             alt="écusson du canton de vaud"
@@ -40,15 +42,37 @@ const Page = () => {
           Propriétaire de maison dans le canton de Vaud ?
         </p>
         <h1>
-          Transformez votre salle de bains en un espace moderne et fonctionnel,
-          dans les délais et le budget convenu, sans stress ni mauvaises
-          surprises.
+          <span className="text-4xl">
+            Faites transformer votre salle de bains en un espace moderne et
+            fonctionnel
+          </span>
         </h1>
-        <p>
-          + 10 ans d’expérience | Ingénieurs, architectes et direction de
-          travaux
+
+        <h2>
+          Dans les délais et le budget convenu, sans stress ni mauvaises
+          surprises.
+        </h2>
+
+        <p className="italic font-extralight">
+          Ingénieurs | Architectes | Direction de travaux
         </p>
-        <h2>Recevez votre devis en remplissant le formulaire</h2>
+
+        <GoogleSticker />
+
+        <h2>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="21"
+            height="21"
+            fill="oklch(72.3% 0.219 149.579)"
+            className="bi bi-info-circle-fill inline mr-1.5 mb-1.5"
+            viewBox="0 0 16 16"
+          >
+            <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2" />
+          </svg>
+          Recevez votre devis
+        </h2>
+
         <ContactForm
           data={data}
           onSubmit={handleSubmit}
@@ -59,6 +83,10 @@ const Page = () => {
             Appeler le 079 658 96 38
           </CTA>
         </div>
+        <Disclaimer
+          className="text-green-500"
+          disclaimer={"*Disponible 24/7"}
+        />
       </BgSection>
 
       <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
@@ -73,7 +101,7 @@ const Page = () => {
           text-gray-500
             w-full lg:max-w-[50%]"
         >
-          <h1>Nos rénovations phares</h1>
+          <h1>Nos rénovations les plus demandées</h1>
           <ul className="flex flex-col gap-4 font-medium text-lg">
             <li>
               <Checkmark /> Rénovation complète
@@ -99,16 +127,17 @@ const Page = () => {
           </ul>
         </div>
       </section>
-
-      <section className="h-auto md:min-h-screen w-screen flex flex-col md:pt-12 lg:flex-row lg:px-24">
+      <section className="h-auto w-screen md:min-h-2/3 flex flex-col md:pt-12 lg:flex-row lg:px-24">
         <img
           className="lg:w-1/2 h-auto object-cover"
           src="/sdb-avant.png"
-        ></img>
+          alt="Salle de bain avant"
+        />
         <img
           className="lg:w-1/2 h-auto object-cover"
           src="/sdb-après.png"
-        ></img>
+          alt="Salle de bain après"
+        />
       </section>
 
       <Garantie />
@@ -197,6 +226,10 @@ const Page = () => {
               Appeler le 079 658 96 38
             </CTA>
           </div>
+          <Disclaimer
+            className="text-green-500"
+            disclaimer={"*Disponible 24/7"}
+          />
         </div>
       </section>
 

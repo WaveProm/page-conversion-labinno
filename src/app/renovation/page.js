@@ -13,6 +13,7 @@ import Card from "@/components/Card";
 import Garantie from "@/components/garantie";
 import Steps from "@/components/steps";
 import GoogleSticker from "@/components/googleSticker";
+import Disclaimer from "@/components/disclaimer";
 
 const Page = () => {
   const handleSubmit = () => {};
@@ -32,7 +33,7 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <p>
+        <p className="font-medium">
           <img
             src="/vaud.svg"
             alt="écusson du canton de vaud"
@@ -41,12 +42,12 @@ const Page = () => {
           Propriétaire de maison dans le canton de Vaud ?
         </p>
         <h1>
-          Faites rénovez votre maison et profitez d’un résultat au-delà de vos
-          espérances
+          <span className="text-4xl">Faites rénover votre maison</span>
         </h1>
+        <h2>Et profitez d’un résultat au-delà de vos espérances</h2>
 
-        <p className="italic">
-          Ingénieurs, architectes et direction de travaux
+        <p className="italic font-extralight">
+          Ingénieurs | Architectes | Direction de travaux
         </p>
 
         <GoogleSticker />
@@ -74,6 +75,10 @@ const Page = () => {
             Appeler le 079 658 96 38
           </CTA>
         </div>
+        <Disclaimer
+          className="text-green-500"
+          disclaimer={"*Disponible 24/7"}
+        />
       </BgSection>
 
       <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
@@ -88,7 +93,7 @@ const Page = () => {
           text-gray-500
             w-full lg:max-w-[50%]"
         >
-          <h1>Nos rénovations phares</h1>
+          <h1>Nos rénovations les plus demandées</h1>
           <ul className="flex flex-col gap-4 font-medium text-lg">
             <li>
               <Checkmark /> Restructuration complète
@@ -208,6 +213,10 @@ const Page = () => {
               Appeler le 079 658 96 38
             </CTA>
           </div>
+          <Disclaimer
+            className="text-green-500"
+            disclaimer={"*Disponible 24/7"}
+          />
         </div>
       </section>
 
