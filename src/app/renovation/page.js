@@ -12,6 +12,7 @@ import ContactForm from "@/components/form/form";
 import Card from "@/components/Card";
 import Garantie from "@/components/garantie";
 import Steps from "@/components/steps";
+import GoogleSticker from "@/components/googleSticker";
 
 const Page = () => {
   const handleSubmit = () => {};
@@ -40,15 +41,29 @@ const Page = () => {
           Propriétaire de maison dans le canton de Vaud ?
         </p>
         <h1>
-          Offrez une rénovation ambitieuse à votre maison et profitez d’un
-          résultat au-delà de vos espérances
+          Faites rénovez votre maison et profitez d’un résultat au-delà de vos
+          espérances
         </h1>
-        <p>
-          + 10 ans d’expérience | Ingénieurs, architectes et direction de
-          travaux
+
+        <p className="italic">
+          Ingénieurs, architectes et direction de travaux
         </p>
 
-        <h2>Recevez votre devis en remplissant le formulaire</h2>
+        <GoogleSticker />
+
+        <h2>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="26"
+            height="26"
+            fill="oklch(72.3% 0.219 149.579)"
+            className="bi bi-filter-left inline mb-0.5 mr-0.5"
+            viewBox="0 0 16 16"
+          >
+            <path d="M2 10.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5m0-3a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m0-3a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5" />
+          </svg>
+          Recevez votre devis
+        </h2>
         <ContactForm
           data={data}
           onSubmit={handleSubmit}
@@ -101,7 +116,7 @@ const Page = () => {
       </section>
 
       <section
-        className="py-8 h-[500px] bg-cover bg-top bg-fixed"
+        className="py-8 h-[350px] bg-cover bg-top bg-fixed"
         style={{ backgroundImage: "url('/visuel-renovation.png')" }}
       ></section>
 

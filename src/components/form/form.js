@@ -203,7 +203,7 @@ export default function ContactForm({
           inline-block
           px-[clamp(1rem,5vw,1.5rem)]
           py-[clamp(0.75rem,2vw,1.25rem)]
-          my-2
+          
           text-base
           text-[#d2ba86]
           bg-black
