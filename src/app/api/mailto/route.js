@@ -5,13 +5,13 @@ const serverSchema = yup.object({
   fields: yup
     .object({
       name: yup.string().trim().min(2).max(100).required(),
-      email: yup.string().trim().email().required(),
+      email: yup.string().trim().email().notRequired(),
       phone: yup
         .string()
         .trim()
         .matches(/^[\d+\s().-]{6,20}$/)
         .required(),
-      message: yup.string().trim().min(10).max(2000).required(),
+      message: yup.string().trim().max(2000).notRequired(),
     })
     .required(),
   data: yup.object().default({}),

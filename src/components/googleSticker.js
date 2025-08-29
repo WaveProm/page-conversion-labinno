@@ -26,6 +26,9 @@ export default function GoogleSticker() {
         <span className="mr-2">5.0</span>
         {stars}
       </div>
+      <p className="italic font-extralight mt-1">
+        Ingénieurs | Architectes | Direction de travaux
+      </p>
     </div>
   );
 }

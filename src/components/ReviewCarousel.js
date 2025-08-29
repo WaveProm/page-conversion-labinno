@@ -3,31 +3,39 @@ import { useState } from "react";
 import ReviewCard from "./ReviewCard";
 import reviews from "@/components/maps/reviews";
 
+const VISIBLE_DESKTOP = 3;
+
 const ReviewCarousel = () => {
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState("right");
 
-  const total = reviews.length;
+  const total = reviews.length || 0;
+  const mod = (n) => (total ? ((n % total) + total) % total : 0);
 
   const next = () => {
     setDirection("right");
-    setIndex((prev) => (prev + 1) % total);
+    setIndex((prev) => mod(prev + 1));
   };
 
   const prev = () => {
     setDirection("left");
-    setIndex((prev) => (prev - 1 + total) % total);
+    setIndex((prev) => mod(prev - 1));
   };
 
-  const review = reviews[index];
+  const visible = Array.from({ length: VISIBLE_DESKTOP }, (_, k) => {
+    const i = mod(index + k);
+    return { ...reviews[i], _key: `${i}-${k}` };
+  });
+
+  const center = reviews[mod(index)] || {};
 
   return (
-    <div className="flex items-center justify-center w-full lg:w-[40%] space-x-1 h-[220px] lg:h-[200px] mb-4">
+    <div className="flex items-center justify-center w-full space-x-1 h-[220px] lg:h-[200px] mb-4">
       {/* Flèche gauche */}
       <button
         onClick={prev}
         aria-label="Avis précédent"
-        className="text-xl text-gray-700 pr-6"
+        className="text-xl text-gray-700 pr-3 lg:pr-6"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -41,23 +49,42 @@ const ReviewCarousel = () => {
         </svg>
       </button>
 
-      <div className="flex-1 flex justify-center">
-        <ReviewCard
-          key={index}
-          name={review.name}
-          photo={review.photo}
-          rating={review.rating}
-          className={direction === "right" ? "fade-in-right" : "fade-in-left"}
-        >
-          {review.content}
-        </ReviewCard>
+      <div className="flex justify-center items-stretch overflow-hidden">
+        <div className="w-full max-w-[520px] lg:hidden">
+          <ReviewCard
+            key={`m-${index}`}
+            name={center.name}
+            photo={center.photo}
+            rating={center.rating}
+            className={direction === "right" ? "fade-in-right" : "fade-in-left"}
+          >
+            {center.content}
+          </ReviewCard>
+        </div>
+
+        <div className="hidden lg:flex w-full gap-32 justify-between">
+          {visible.map((r) => (
+            <div key={r._key} className="flex min-w-0">
+              <ReviewCard
+                name={r.name}
+                photo={r.photo}
+                rating={r.rating}
+                className={
+                  direction === "right" ? "fade-in-right" : "fade-in-left"
+                }
+              >
+                {r.content}
+              </ReviewCard>
+            </div>
+          ))}
+        </div>
       </div>
 
       {/* Flèche droite */}
       <button
         onClick={next}
         aria-label="Avis suivant"
-        className="text-xl text-gray-700 pl-6"
+        className="text-xl text-gray-700 pl-3 lg:pl-6"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"

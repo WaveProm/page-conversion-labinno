@@ -104,9 +104,11 @@ p {
   backdrop-filter: blur(8px);
 }
 
-input::placeholder,
+input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
 textarea::placeholder {
-  color: rgba(255, 255, 255, 0.5);
+  color: oklch(72.3% 0.219 149.579);
 }
 
 input:focus {

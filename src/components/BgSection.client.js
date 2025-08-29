@@ -68,7 +68,7 @@ const BgSectionClient = ({
             p-8 pt-12 lg:px-24
           text-gray-500
             ${bg ? "lg:text-white" : ""}
-            w-full lg:max-w-[50%]
+            w-full lg:max-w-[55%]
             section-content`}
       >
         {enhancedChildren}

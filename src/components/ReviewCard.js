@@ -15,7 +15,7 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
   ));
 
   return (
-    <div className={`text-gray-500  md:w-[60%] ${className}`}>
+    <div className={`text-gray-500 md:w-[100%] ${className}`}>
       <div className="flex items-center space-x-3 mb-2">
         <Image
           src={photo}
