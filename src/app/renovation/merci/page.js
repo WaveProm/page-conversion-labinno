@@ -1,5 +1,6 @@
 import BgSection from "@/components/BgSection";
 import IOClient from "@/components/IO.client";
+import Whatsapp from "@/components/whatsapp";
 
 const Page = () => {
   return (
@@ -11,7 +12,12 @@ const Page = () => {
         overlayclassName="opacity-30 lg:opacity-60"
         preload="auto"
       >
-        <h1>Merci, nous vous contacterons sous 72H.</h1>
+        <h1>Merci, nous vous contacterons rapidement.</h1>
+        <Whatsapp
+          number="41796589638"
+          copy="Nous contacter tout de suite sur "
+          text="Bonjour, j'ai remplis le formulaire et je souhaite discuter de mon devis offert."
+        />
         <p>
           Suivez LABINNO sur{" "}
           <a

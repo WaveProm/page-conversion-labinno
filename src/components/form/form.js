@@ -254,11 +254,10 @@ export default function ContactForm({
           py-[clamp(0.75rem,2vw,1.25rem)]
           my-2
           text-base
-          bg-[#d2ba86]
-          text-white
-          border border-transparent
+          bg-[#78FAAE]
+          text-gray-800
           transition-all duration-500 ease-in-out
-          hover:bg-black hover:text-[#d2ba86] hover:border-[#f3f3f3]
+          hover:bg-green-500
         `}
       >
         {submitting ? "Validation…" : "Je reçois mon devis offert"}
