@@ -168,7 +168,7 @@ const Page = () => {
       <Garantie />
       <Steps />
 
-      <section className="my-24 w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
+      <section className="py-24 w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12 bg-[#F6F9FC]">
         <div
           className="
             relative

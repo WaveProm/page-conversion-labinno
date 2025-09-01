@@ -1,6 +1,6 @@
 export default function Steps() {
   return (
-    <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
+    <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 md:pb-12 bg-[#F6F9FC]">
       <div
         className="
             relative
@@ -13,7 +13,7 @@ export default function Steps() {
             w-full"
       >
         <h1>Les 4 étapes de votre rénovation :</h1>
-        <ul className="font-medium flex flex-col gap-8 md:text-center md:flex-row lg:gap-22">
+        <ul className="font-medium flex flex-col gap-8 lg:flex-row lg:gap-22">
           <li>
             <span className="text-2xl text-green-500">1 </span>
             <br />

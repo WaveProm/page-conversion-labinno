@@ -5,7 +5,7 @@ const serverSchema = yup.object({
   fields: yup
     .object({
       name: yup.string().trim().min(2).max(100).required(),
-      email: yup.string().trim().email().notRequired(),
+      email: yup.string().trim().email().required(),
       phone: yup
         .string()
         .trim()

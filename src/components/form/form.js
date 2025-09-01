@@ -17,6 +17,15 @@ const defaultSchema = yup.object({
     .trim()
     .matches(/^[\d+\s().-]{6,20}$/, "Téléphone invalide")
     .required("Téléphone requis"),
+
+  email: yup
+    .string()
+    .trim()
+    .email("Adresse e-mail invalide")
+    .matches(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i, "Format d’e-mail invalide")
+    .max(100, "L’e-mail ne doit pas dépasser 100 caractères")
+    .required("E-mail requis"),
+
   message: yup
     .string()
     .trim()
@@ -147,6 +156,25 @@ export default function ContactForm({
         />
         {errors.phone && (
           <small className=" text-sm text-red-400">{errors.phone}</small>
+        )}
+      </div>
+
+      {/* EMAIL */}
+      <div>
+        <label htmlFor="email"></label>
+        <input
+          id="email"
+          name="email"
+          value={values.email}
+          onChange={(e) => setField("email", e.target.value)}
+          onBlur={validateOnBlur ? () => validateField("email") : undefined}
+          required
+          disabled={submitting}
+          className="w-full  p-2  bg-black font-light text-[14px] text-white shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
+          placeholder="Votre email principal"
+        />
+        {errors.email && (
+          <small className=" text-sm text-red-400">{errors.email}</small>
         )}
       </div>
 

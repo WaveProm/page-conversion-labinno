@@ -8,7 +8,7 @@ export const metadata = {
     "Rénovez votre maison | Vaud | Transformation complète | Normes énergétiques | Intérieurs/Extérieurs | Espaces bien-être privés",
 
   openGraph: {
-    title: "LABINNO Rénovation maison | Vaud",
+    title: "LABINNO Rénovation Maison | Vaud",
     description:
       "LABINNO maisons propose : Construction et rénovation haut de gamme de maisons dans le canton de Vaud. Avec + de 10 ans d’expérience, l’entreprise offre une expertise complète en architecture, ingénierie et direction de travaux",
     url: "https://www.labinno-construction.ch",

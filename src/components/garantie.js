@@ -1,6 +1,6 @@
 export default function Garantie() {
   return (
-    <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
+    <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:pb-0 pb-12">
       <div
         className="
             relative
@@ -13,8 +13,8 @@ export default function Garantie() {
             w-full"
       >
         <h1 className="mb-4">Ce que nous vous garantissons :</h1>
-        <ul className="font-medium flex flex-col md:flex-row gap-12">
-          <li className="flex flex-col md:text-center items-start md:items-center gap-4">
+        <ul className="font-medium flex flex-col lg:flex-row gap-12">
+          <li className="flex flex-col lg:text-center items-start lg:items-center gap-4">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="36"
@@ -27,7 +27,7 @@ export default function Garantie() {
             </svg>{" "}
             Budget parfaitement maîtrisé
           </li>
-          <li className="flex flex-col md:text-center items-start md:items-center gap-4">
+          <li className="flex flex-col lg:text-center items-start lg:items-center gap-4">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="36"
@@ -42,7 +42,7 @@ export default function Garantie() {
             </svg>{" "}
             Délais parfaitement respectés
           </li>
-          <li className="flex flex-col md:text-center items-start md:items-center gap-4">
+          <li className="flex flex-col lg:text-center items-start lg:items-center gap-4">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="36"
@@ -56,7 +56,7 @@ export default function Garantie() {
             </svg>{" "}
             Interlocuteur unique, de A à Z
           </li>
-          <li className="flex flex-col md:text-center items-start md:items-center gap-4">
+          <li className="flex flex-col lg:text-center items-start lg:items-center gap-4">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="36"
@@ -69,7 +69,7 @@ export default function Garantie() {
             </svg>{" "}
             Rénovation durable et écologique
           </li>
-          <li className="flex flex-col md:text-center items-start md:items-center gap-4">
+          <li className="flex flex-col lg:text-center items-start lg:items-center gap-4">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="36"
@@ -82,7 +82,7 @@ export default function Garantie() {
             </svg>{" "}
             Partenaires certifiés
           </li>
-          <li className="flex flex-col md:text-center items-start md:items-center gap-4">
+          <li className="flex flex-col lg:text-center items-start lg:items-center gap-4">
             <svg
               width={36}
               height={36}

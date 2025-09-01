@@ -155,14 +155,14 @@ const Page = () => {
       </section>
 
       <section
-        className="py-8 h-[350px] bg-cover bg-fixed bg-left md:bg-center"
+        className="py-8 h-[350px] bg-cover bg-left md:bg-center"
         style={{ backgroundImage: "url('/visuel-renovation.png')" }}
       ></section>
 
       <Garantie />
       <Steps />
 
-      <section className="my-24 w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
+      <section className="py-24 w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12 bg-[#F6F9FC]">
         <div
           className="
             relative
