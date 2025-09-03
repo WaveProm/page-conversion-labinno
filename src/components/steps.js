@@ -1,6 +1,6 @@
 export default function Steps() {
   return (
-    <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 md:pb-12 bg-[#F6F9FC]">
+    <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 md:pb-12 ">
       <div
         className="
             relative

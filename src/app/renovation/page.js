@@ -13,7 +13,6 @@ import Card from "@/components/Card";
 import Garantie from "@/components/garantie";
 import Steps from "@/components/steps";
 import GoogleSticker from "@/components/googleSticker";
-import Disclaimer from "@/components/disclaimer";
 import fournisseursRenovation from "@/components/maps/fournisseursRenovation";
 import Fournisseurs from "@/components/fournisseurs";
 import Whatsapp from "@/components/whatsapp";
@@ -36,30 +35,17 @@ const Page = () => {
         type="video"
         preload="auto"
       >
-        <div className="flex flex-row lg:-translate-x-14">
-          <img
-            src="/vaud.svg"
-            alt="logo du canton de vaud"
-            className="mr-4 inline w-11 h-auto"
-          ></img>
-          <div className="flex flex-col justify-center gap-2">
-            <p className="font-medium">
-              Un projet de rénovation dans le canton de Vaud ?
-            </p>
-            <h1>
-              <span className="text-2xl md:text-4xl">
-                Nous réalisons tous vos projets de rénovation de maison
-              </span>
-            </h1>
-            <h2>
-              <span className="text-gray-500 lg:text-white font-medium">
-                {" "}
-                Toujours dans les délais et le budget convenus, pour une
-                rénovation sans stress ni mauvaises surprises.
-              </span>
-            </h2>
-          </div>
-        </div>
+        <h1>
+          <span className="text-xl md:text-2xl lg:text-4xl">
+            Nous réalisons tous vos projets de rénovation dans le canton de
+            <span className="text-[#25d366]"> canton de Vaud</span>
+          </span>
+        </h1>
+        <h2>
+          <span className="text-gray-500 lg:text-white italic font-light">
+            Dans les délais et le budget convenus.
+          </span>
+        </h2>
 
         <GoogleSticker />
 
@@ -68,7 +54,7 @@ const Page = () => {
             xmlns="http://www.w3.org/2000/svg"
             width="21"
             height="21"
-            fill="oklch(72.3% 0.219 149.579)"
+            fill="#25d366"
             className="bi bi-info-circle-fill inline mr-1.5 mb-1.5"
             viewBox="0 0 16 16"
           >
@@ -76,9 +62,8 @@ const Page = () => {
           </svg>
           Je veux obtenir mon devis détaillé
         </h2>
-        <p>
-          Un premier échange rapide pour bien comprendre vos besoins, puis un
-          devis précis et personnalisé.
+        <p className="font-light italic">
+          Un premier échange rapide pour comprendre vos besoins
         </p>
 
         <ContactForm
@@ -162,23 +147,26 @@ const Page = () => {
       <Garantie />
       <Steps />
 
-      <section className="py-24 w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12 bg-[#F6F9FC]">
+      <section className="py-24 w-full flex justify-center items-center mb-12 lg:mb-0">
         <div
           className="
-            relative
-            flex flex-col
-            gap-4
-            z-10
-            h-auto 
-            p-8 pt-12 lg:px-24
-          text-gray-500
-            w-full"
+      relative
+      flex flex-col
+      gap-4
+      z-10
+      h-auto
+      p-8 pt-12 lg:px-24
+      text-gray-500
+      w-full
+      lg:w-1/2
+      mx-auto
+    "
         >
           <ReviewCarousel />
         </div>
       </section>
 
-      <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
+      <section className="bg-[#F6F9FC] w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2">
         <div
           className="
             relative
@@ -190,7 +178,7 @@ const Page = () => {
           text-gray-500
             w-full"
         >
-          <h1>Et si tout commençait aujourd’hui ?</h1>
+          <h1>Je commence aujourd’hui</h1>
           <p>
             {" "}
             <svg
@@ -220,27 +208,31 @@ const Page = () => {
         type="video"
         preload="none"
         delay={1000}
+        className="bg-[#F6F9FC]"
       >
-        <h1>Posez-nous toutes vos questions</h1>
-        <p className="italic">
-          Obtenez des réponse claires et nettes de votre interlocuteur unique en
-          un clic :
-        </p>
+        <div
+          className="
+            backdrop bg-transparent rounded-[12px] px-8 py-8 md:w-[600px]
+            shadow-[0_18px_36px_-18px_rgba(0,0,0,0.1),0_30px_45px_-30px_rgba(50,50,93,0.25),0_0px_1px_rgba(0,0,0,0.2)]
+            lg:shadow-[0_18px_36px_-18px_rgba(0,0,0,0.4),0_30px_45px_-30px_rgba(50,50,93,0.25),0_0px_1px_rgba(255,255,255,0.4)]
+  "
+        >
+          <h1>Posez-nous toutes vos questions</h1>
+          <p className="font-light italic">
+            Je contact mon interlocuteur unique en un clic
+          </p>
 
-        <Card
-          src="/HH.png"
-          href="mailto:hh.loumassine@labinno.ch?subject=R%C3%A9novation%20LABINNO&body=Bonjour%2C%0A%0AJe%20souhaite%20obtenir%20plus%20d'informations%20concernant%20mon%20projet%20de%20r%C3%A9novation.%0A%0APr%C3%A9nom%20%3A%0A%0AT%C3%A9l%C3%A9phone%20%3A%0A%0AMerci%20de%20me%20recontacter."
-        />
+          <Card
+            src="/HH.png"
+            href="mailto:hh.loumassine@labinno.ch?subject=R%C3%A9novation%20LABINNO&body=Bonjour%2C%0A%0AJe%20souhaite%20obtenir%20plus%20d'informations%20concernant%20mon%20projet%20de%20r%C3%A9novation.%0A%0APr%C3%A9nom%20%3A%0A%0AT%C3%A9l%C3%A9phone%20%3A%0A%0AMerci%20de%20me%20recontacter."
+          />
 
-        <div className="flex flex-col gap-2 md:flex-row">
-          <CTA type="Appel" href="tel:0796589638">
-            Appeler le 079 658 96 38
-          </CTA>
+          <div className="flex flex-col gap-2 md:flex-row">
+            <CTA type="Appel" href="tel:0796589638">
+              Appeler le 079 658 96 38
+            </CTA>
+          </div>
         </div>
-        <Disclaimer
-          className="text-green-500"
-          disclaimer={"*Disponible 24/7"}
-        />
       </BgSection>
 
       <Footer />

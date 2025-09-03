@@ -4,7 +4,7 @@ export default function Checkmark() {
       xmlns="http://www.w3.org/2000/svg"
       width="16"
       height="16"
-      fill="oklch(72.3% 0.219 149.579)"
+      fill="#25d366"
       className="bi bi-stack inline mb-0.5"
       viewBox="0 0 16 16"
     >

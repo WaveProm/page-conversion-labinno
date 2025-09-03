@@ -3,98 +3,74 @@ import { useState } from "react";
 import ReviewCard from "./ReviewCard";
 import reviews from "@/components/maps/reviews";
 
-const VISIBLE_DESKTOP = 3;
+const VISIBLE = 3;
 
 const ReviewCarousel = () => {
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState("right");
 
   const total = reviews.length || 0;
+  const clampVisible = Math.min(VISIBLE, Math.max(total, 0));
   const mod = (n) => (total ? ((n % total) + total) % total : 0);
 
   const next = () => {
     setDirection("right");
-    setIndex((prev) => mod(prev + 1));
+    if (total) setIndex((prev) => mod(prev + 1));
   };
 
   const prev = () => {
     setDirection("left");
-    setIndex((prev) => mod(prev - 1));
+    if (total) setIndex((prev) => mod(prev - 1));
   };
 
-  const visible = Array.from({ length: VISIBLE_DESKTOP }, (_, k) => {
+  const visible = Array.from({ length: clampVisible }, (_, k) => {
     const i = mod(index + k);
     return { ...reviews[i], _key: `${i}-${k}` };
   });
 
-  const center = reviews[mod(index)] || {};
-
   return (
-    <div className="flex items-center justify-center w-full space-x-1 h-[220px] lg:h-[200px] mb-4">
-      {/* Flèche gauche */}
-      <button
-        onClick={prev}
-        aria-label="Avis précédent"
-        className="text-xl text-gray-700 pr-3 lg:pr-6"
-      >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="16"
-          height="16"
-          className="bi bi-chevron-left"
-          viewBox="0 0 16 16"
-          fill="currentColor"
-        >
-          <path d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0" />
-        </svg>
-      </button>
+    <div
+      className="
+       relative h-[640px] flex items-center justify-center w-full mb-4 
+     bg-[#F6F9FC] py-24 px-4 rounded-[6px]
+      shadow-[0_18px_36px_-18px_rgba(0,0,0,0.1),0_30px_45px_-30px_rgba(50,50,93,0.25)]
+"
+    >
+      <div className="absolute m-4 top-0 left-0 flex flex-row gap-2 items-center">
+        <img className="w-12 h-12" src="/google2025.svg" alt="Google 2025" />
 
-      <div className="flex justify-center items-stretch overflow-hidden">
-        <div className="w-full max-w-[520px] lg:hidden">
-          <ReviewCard
-            key={`m-${index}`}
-            name={center.name}
-            photo={center.photo}
-            rating={center.rating}
-            className={direction === "right" ? "fade-in-right" : "fade-in-left"}
-          >
-            {center.content}
-          </ReviewCard>
-        </div>
+        <p className="font-medium text-gray-800">labinno-construction.ch</p>
+      </div>
 
-        <div className="hidden lg:flex w-full gap-32 justify-between">
+      <div className="flex-1 flex justify-center items-stretch overflow-hidden">
+        <div className="flex w-full max-w-[520px] flex-col gap-12">
           {visible.map((r) => (
-            <div key={r._key} className="flex min-w-0">
-              <ReviewCard
-                name={r.name}
-                photo={r.photo}
-                rating={r.rating}
-                className={
-                  direction === "right" ? "fade-in-right" : "fade-in-left"
-                }
-              >
-                {r.content}
-              </ReviewCard>
-            </div>
+            <ReviewCard
+              key={r._key}
+              name={r.name}
+              photo={r.photo}
+              rating={r.rating}
+              className={
+                direction === "right" ? "fade-in-right" : "fade-in-left"
+              }
+            >
+              {r.content}
+            </ReviewCard>
           ))}
         </div>
       </div>
 
       {/* Flèche droite */}
-      <button
-        onClick={next}
-        aria-label="Avis suivant"
-        className="text-xl text-gray-700 pl-3 lg:pl-6"
-      >
+      <button onClick={next} aria-label="Avis suivant" disabled={total === 0}>
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          width="16"
-          height="16"
-          className="bi bi-chevron-right"
+          width="22"
+          height="22"
+          fill="#25d366"
+          className="bi bi-plus-circle-fill"
           viewBox="0 0 16 16"
-          fill="currentColor"
         >
-          <path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708" />
+          <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v3h-3a.5.5 0 0 0 0 1h3v3a.5.5 0 0 0 1 0v-3h3a.5.5 0 0 0 0-1h-3z" />
         </svg>
       </button>
     </div>

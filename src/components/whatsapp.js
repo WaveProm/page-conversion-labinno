@@ -5,12 +5,12 @@ export default function Whatsapp({ number, className, text, copy }) {
       href={`https://wa.me/${number}?text=${endcodedMessage}`}
       className={className}
     >
-      {copy} <span className="font-medium text-green-500">WhatsApp</span>{" "}
+      {copy} <span className="font-medium text-[#25d366]">WhatsApp</span>{" "}
       <svg
         xmlns="http://www.w3.org/2000/svg"
         width="16"
         height="16"
-        fill="oklch(72.3% 0.219 149.579)"
+        fill="#25d366"
         className="bi bi-whatsapp inline mb-1.5"
         viewBox="0 0 16 16"
       >

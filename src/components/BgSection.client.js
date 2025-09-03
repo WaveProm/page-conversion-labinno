@@ -26,7 +26,7 @@ const BgSectionClient = ({
   return (
     <section
       id={id}
-      className={`relative w-full h-auto lg:min-h-screen flex flex-col justify-start lg:justify-center lg:mb-0 mb-12 ${className}`}
+      className={`relative w-full h-auto lg:min-h-screen flex flex-col justify-start lg:justify-center mb-0 ${className}`}
     >
       {showBg && bg && (
         <div className="relative w-full h-auto lg:absolute lg:inset-0 lg:h-full z-0">

@@ -131,7 +131,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("name") : undefined}
           required
           disabled={submitting}
-          className="w-full  p-2  bg-black font-light text-[14px] text-white shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
+          className="w-full p-2  bg-[#F6F9FC] font-light text-[14px] shadow-[0_0_0_1px_rgba(0,0,0,0.1)] focus:shadow-[0_0_0_1px_rgba(0,0,0,0.2)] transition-shadow duration-300 ease-in"
           placeholder="Votre nom"
         />
         {errors.name && (
@@ -151,7 +151,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("phone") : undefined}
           required
           disabled={submitting}
-          className="w-full  p-2  bg-black font-light text-[14px] text-white shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
+          className="w-full p-2  bg-[#F6F9FC] font-light text-[14px] shadow-[0_0_0_1px_rgba(0,0,0,0.1)] focus:shadow-[0_0_0_1px_rgba(0,0,0,0.2)] transition-shadow duration-300 ease-in"
           placeholder="Votre téléphone"
         />
         {errors.phone && (
@@ -170,7 +170,7 @@ export default function ContactForm({
           onBlur={validateOnBlur ? () => validateField("email") : undefined}
           required
           disabled={submitting}
-          className="w-full  p-2  bg-black font-light text-[14px] text-white shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
+          className="w-full p-2  bg-[#F6F9FC] font-light text-[14px] shadow-[0_0_0_1px_rgba(0,0,0,0.1)] focus:shadow-[0_0_0_1px_rgba(0,0,0,0.2)] transition-shadow duration-300 ease-in"
           placeholder="Votre email principal"
         />
         {errors.email && (
@@ -189,7 +189,7 @@ export default function ContactForm({
           onChange={(e) => setField("message", e.target.value)}
           onBlur={validateOnBlur ? () => validateField("message") : undefined}
           disabled={submitting}
-          className="w-full p-2 bg-black text-white font-light text-[14px] shadow-[0_0_0_1px_rgba(255,255,255,0.1)] focus:shadow-[0_0_0_1px_rgba(255,255,255,0.3)] transition-shadow duration-300 ease-in"
+          className="w-full p-2  bg-[#F6F9FC] font-light text-[14px] shadow-[0_0_0_1px_rgba(0,0,0,0.1)] focus:shadow-[0_0_0_1px_rgba(0,0,0,0.2)] transition-shadow duration-300 ease-in"
           placeholder="Décrivez votre besoin (optionnel)"
         />
         {errors.message && (
@@ -200,48 +200,9 @@ export default function ContactForm({
       {errors._form && (
         <small className="text-sm text-red-400">{errors._form}</small>
       )}
-      <div className="flex flex-row gap-2">
-        <small>
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            fill="oklch(72.3% 0.219 149.579)"
-            className="bi bi-check2-all inline"
-            viewBox="0 0 16 16"
-          >
-            <path d="M12.354 4.354a.5.5 0 0 0-.708-.708L5 10.293 1.854 7.146a.5.5 0 1 0-.708.708l3.5 3.5a.5.5 0 0 0 .708 0zm-4.208 7-.896-.897.707-.707.543.543 6.646-6.647a.5.5 0 0 1 .708.708l-7 7a.5.5 0 0 1-.708 0" />
-            <path d="m5.354 7.146.896.897-.707.707-.897-.896a.5.5 0 1 1 .708-.708" />
-          </svg>{" "}
-          zéro engagements
-        </small>
-        <small>
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            fill="oklch(72.3% 0.219 149.579)"
-            className="bi bi-check2-all inline"
-            viewBox="0 0 16 16"
-          >
-            <path d="M12.354 4.354a.5.5 0 0 0-.708-.708L5 10.293 1.854 7.146a.5.5 0 1 0-.708.708l3.5 3.5a.5.5 0 0 0 .708 0zm-4.208 7-.896-.897.707-.707.543.543 6.646-6.647a.5.5 0 0 1 .708.708l-7 7a.5.5 0 0 1-.708 0" />
-            <path d="m5.354 7.146.896.897-.707.707-.897-.896a.5.5 0 1 1 .708-.708" />
-          </svg>{" "}
-          données protégées
-        </small>
-        <small>
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            fill="oklch(72.3% 0.219 149.579)"
-            className="bi bi-check2-all inline"
-            viewBox="0 0 16 16"
-          >
-            <path d="M12.354 4.354a.5.5 0 0 0-.708-.708L5 10.293 1.854 7.146a.5.5 0 1 0-.708.708l3.5 3.5a.5.5 0 0 0 .708 0zm-4.208 7-.896-.897.707-.707.543.543 6.646-6.647a.5.5 0 0 1 .708.708l-7 7a.5.5 0 0 1-.708 0" />
-            <path d="m5.354 7.146.896.897-.707.707-.897-.896a.5.5 0 1 1 .708-.708" />
-          </svg>{" "}
-          réponse max. 72H
+      <div className="flex flex-row gap-2 -translate-y-2.5">
+        <small className="text-[#25d366]">
+          zéro engagement | données protégées | réponse max. 72H
         </small>
       </div>
 
@@ -249,15 +210,16 @@ export default function ContactForm({
         type="submit"
         disabled={submitting}
         className={`
+          italic
           inline-block
           px-[clamp(1rem,5vw,1.5rem)]
           py-[clamp(0.75rem,2vw,1.25rem)]
-          my-2
           text-base
           bg-[#78FAAE]
+          shadow-[0_6px_12px_rgba(0,0,0,0.10),0_0_0_1px_rgba(0,0,0,0.05)]
           text-gray-800
           transition-all duration-500 ease-in-out
-          hover:bg-green-500
+          hover:text-white
         `}
       >
         {submitting ? "Validation…" : "Je reçois mon devis offert"}

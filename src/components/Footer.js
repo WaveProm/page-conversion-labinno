@@ -9,14 +9,19 @@ const Footer = () => {
         flex flex-col
         items-start justify-start
         gap-2
-        my-12
+        mb-12
         py-8 px-8 pt-12
         lg:pl-24 lg:pt-14
-      text-gray-500"
+      text-gray-500
+      bg-[#F6F9FC]
+      "
     >
-      <p>
-        LABINNO | Ingénieurs <span className="text-[#d2ba86]">&</span>{" "}
-        Architectes
+      <p className="font-medium">
+        LABINNO
+        <span className="font-extralight italic">
+          {" "}
+          Ingénieurs | Architectes | Direction de travaux
+        </span>
       </p>
       <small>Technologie & savoir-être au service de la construction</small>
       <a href="tel:+41796589638" className="link-underline">
@@ -24,10 +29,7 @@ const Footer = () => {
       </a>
 
       <small>
-        © {year()} LABINNO |{" "}
-        <Link href="/mlpc" className="link-underline">
-          Mentions & Politique
-        </Link>
+        © {year()} LABINNO | <Link href="/mlpc">Mentions & Politique</Link>
       </small>
     </footer>
   );

@@ -27,7 +27,6 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
           height={48}
           className="rounded-full w-12 h-12 object-cover"
         />
-        <img className="w-12 h-12" src="/google2025.svg"></img>
 
         <div>
           <p className="font-medium text-gray-600">{name}</p>
@@ -39,7 +38,9 @@ const ReviewCard = ({ name, photo, rating = 5, children, className }) => {
           </div>
         </div>
       </div>
-      <p className="italic mt-5">"{children}"</p>
+      <p className="mt-2.5">
+        <span className="text-[0.9rem] text-gray-600">{children}</span>
+      </p>
     </div>
   );
 };
