@@ -37,7 +37,7 @@ const Page = () => {
         preload="auto"
       >
         <h1>
-          <span className="text-4xl">
+          <span className="text-xl md:text-2xl lg:text-4xl">
             Nous réalisons tous vos projets de salle de bains dans le canton de
             <span className="text-[#25d366]"> canton de Vaud</span>
           </span>
