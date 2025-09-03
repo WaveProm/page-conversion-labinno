@@ -16,12 +16,9 @@ const Footer = () => {
       bg-[#F6F9FC]
       "
     >
-      <p className="font-medium">
-        LABINNO
-        <span className="font-extralight italic">
-          {" "}
-          Ingénieurs | Architectes | Direction de travaux
-        </span>
+      <p className="font-medium">LABINNO</p>
+      <p className="font-extralight italic">
+        Ingénieurs | Architectes | Direction de travaux
       </p>
       <small>Technologie & savoir-être au service de la construction</small>
       <a href="tel:+41796589638" className="link-underline">
