@@ -9,17 +9,17 @@ const Card = ({ src, href }) => {
         alt="Miniature"
         width={120}
         height={120}
-        className="rounded-full w-22 h-22 object-cover border border-gray-200 lg:border-0"
+        className="rounded-full w-20 h-20 md:w-22 md:h-22 object-cover border border-gray-200 lg:border-0"
       />
       <div className="flex flex-col justify-center gap-1 translate-y-1">
         <p className="font-medium">Hanane Loumassine | LABINNO</p>
         <Whatsapp
           number="41796589638"
-          copy="Directement sur"
+          copy=""
           text="Bonjour, j'ai une question par rapport à ..."
         />
         <a className="-translate-y-1" href={href}>
-          hh.loumassine@labinno.ch{" "}
+          Email{" "}
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="16"
