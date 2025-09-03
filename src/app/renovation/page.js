@@ -37,7 +37,7 @@ const Page = () => {
       >
         <h1>
           <span className="text-xl md:text-2xl lg:text-4xl">
-            réalisez tous vos projets de rénovation dans le canton de
+            Réalisez tous vos projets de rénovation dans le canton de
             <span className="text-[#25d366]"> canton de Vaud</span>
           </span>
         </h1>
