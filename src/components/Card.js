@@ -12,7 +12,7 @@ const Card = ({ src, href }) => {
         className="rounded-full w-20 h-20 md:w-22 md:h-22 object-cover border border-gray-200 lg:border-0"
       />
       <div className="flex flex-col justify-center gap-1 translate-y-1">
-        <p className="font-medium">Hanane Loumassine | LABINNO</p>
+        <p className="font-medium">Hanane Loumassine</p>
         <Whatsapp
           number="41796589638"
           copy=""

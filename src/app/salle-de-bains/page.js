@@ -226,7 +226,7 @@ const Page = () => {
         >
           <h1>Posez-nous toutes vos questions</h1>
           <p className="font-light italic">
-            Je contact mon interlocuteur unique en un clic
+            Je contact mon interlocuteur en un clic
           </p>
 
           <Card
