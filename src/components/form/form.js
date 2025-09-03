@@ -109,6 +109,9 @@ export default function ContactForm({
 
   return (
     <form onSubmit={handleSubmit} className="max-w-xl space-y-4">
+      <p className="text-[#25d366] mb-2">
+        Zéro engagement | Données protégées | Réponse max. 72H
+      </p>
       {/* honeypot */}
       <input
         ref={honeypotRef}
@@ -200,16 +203,12 @@ export default function ContactForm({
       {errors._form && (
         <small className="text-sm text-red-400">{errors._form}</small>
       )}
-      <div className="flex flex-row gap-2 -translate-y-2.5">
-        <small className="text-[#25d366]">
-          zéro engagement | données protégées | réponse max. 72H
-        </small>
-      </div>
 
       <button
         type="submit"
         disabled={submitting}
         className={`
+          -translate-y-1.5
           italic
           inline-block
           px-[clamp(1rem,5vw,1.5rem)]

@@ -5,7 +5,7 @@ export default function Fournisseurs({ fournisseurs = [] }) {
       {fournisseurs.map((f, i) => (
         <img
           key={i}
-          className="block shrink-0 h-10 md:h-14 w-auto"
+          className="block shrink-0 h-10 md:h-12 w-auto"
           src={f.src}
           alt={f.alt}
         />

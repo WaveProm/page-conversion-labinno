@@ -38,7 +38,7 @@ const Page = () => {
       >
         <h1>
           <span className="text-xl md:text-2xl lg:text-4xl">
-            Nous réalisons tous vos projets de salle de bains dans le canton de
+            Réalisez tous vos projets de salle de bains dans le canton de
             <span className="text-[#25d366]"> canton de Vaud</span>
           </span>
         </h1>
@@ -63,9 +63,6 @@ const Page = () => {
           </svg>
           Je veux obtenir mon devis détaillé
         </h2>
-        <p className="font-light italic">
-          Un premier échange rapide pour comprendre vos besoins
-        </p>
 
         <ContactForm
           data={data}
