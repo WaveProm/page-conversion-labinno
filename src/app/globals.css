@@ -19,7 +19,9 @@
   }
 }
 
-button {
+button,
+a,
+select {
   cursor: pointer;
 }
 
@@ -45,12 +47,11 @@ h2 {
 }
 
 small {
-  font-weight: 400;
+  font-weight: 200;
 }
 
 p {
-  line-height: 1.2;
-  font-size: clamp(0.9rem, 2.5vw, 1.05rem);
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
 }
 
 @keyframes fadeInRight {
@@ -72,8 +73,9 @@ p {
   animation: fadeInLeft 1s cubic-bezier(0.25, 0.55, 0.05, 1);
 }
 
+/* Opacité à zéro pour activer l'intersection observer*/
 .fade-child {
-  opacity: 0;
+  opacity: 1;
   transform: translateY(20px);
   transition: opacity 600ms ease-out var(--delay),
     transform 600ms ease-out var(--delay);
@@ -103,7 +105,7 @@ textarea::placeholder {
 input,
 textarea {
   color: oklch(27.8% 0.033 256.848);
-  border-radius: 2px;
+  border-radius: 4px;
   background: #fff;
 }
 
@@ -114,3 +116,19 @@ input:focus {
 textarea:focus {
   outline: none;
 }
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+
+

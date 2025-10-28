@@ -1,4 +1,4 @@
-"use client"; //temporaire
+"use client"; //temporaire (depuis longtemps)
 
 import BgSection from "@/components/BgSection";
 import CTA from "@/components/CTA";
@@ -6,7 +6,6 @@ import Footer from "@/components/Footer";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import ScrollProgress from "@/components/ScrollProgress";
 import Brand from "@/components/Brand";
-import IOClient from "@/components/IO.client";
 import Checkmark from "@/components/checkmark";
 import ContactForm from "@/components/form/form";
 import Card from "@/components/Card";
@@ -25,7 +24,6 @@ const Page = () => {
   };
   return (
     <main className="w-screen">
-      <IOClient />
       <ScrollProgress />
       <Brand />
       <BgSection
@@ -37,7 +35,7 @@ const Page = () => {
       >
         <h1>
           <span className="text-xl md:text-2xl lg:text-4xl">
-            Réalisez tous vos projets de rénovation dans le canton de
+            Réalisez tous vos projets de rénovation dans le
             <span className="text-[#25d366]"> canton de Vaud</span>
           </span>
         </h1>
@@ -49,31 +47,28 @@ const Page = () => {
 
         <GoogleSticker />
 
-        <h2>
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="21"
-            height="21"
-            fill="#25d366"
-            className="bi bi-info-circle-fill inline mr-1.5 mb-1.5"
-            viewBox="0 0 16 16"
-          >
-            <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2" />
-          </svg>
-          Je veux obtenir mon devis détaillé
-        </h2>
+        <div
+          className="
+            backdrop bg-transparent rounded-[12px] px-8 py-8 md:w-[720px]
+            shadow-[0_18px_36px_-18px_rgba(0,0,0,0.1),0_30px_45px_-30px_rgba(50,50,93,0.25),0_0px_1px_rgba(0,0,0,0.2)]
+            lg:shadow-[0_18px_36px_-18px_rgba(0,0,0,0.4),0_30px_45px_-30px_rgba(50,50,93,0.25),0_0px_1px_rgba(255,255,255,0.4)]
+          "
+        >
+          <h2>Je veux obtenir mon devis détaillé</h2>
 
-        <ContactForm
-          data={data}
-          onSubmit={handleSubmit}
-          redirectUrl={"/renovation/merci"}
-        />
-
-        <Whatsapp
-          number="41796589638"
-          copy="Je veux mon devis plus rapidement sur "
-          text="Bonjour, je souhaite discuter de mon devis offert."
-        />
+          <ContactForm
+            data={data}
+            onSubmit={handleSubmit}
+            redirectUrl={"/renovation/merci"}
+          />
+        </div>
+        <div className=" backdrop bg-transparent rounded-[10px] px-8 py-2 md:w-[720px] shadow-[0_18px_36px_-18px_rgba(0,0,0,0.1),0_30px_45px_-30px_rgba(50,50,93,0.25),0_0px_1px_rgba(0,0,0,0.2)] lg:shadow-[0_18px_36px_-18px_rgba(0,0,0,0.4),0_30px_45px_-30px_rgba(50,50,93,0.25),0_0px_1px_rgba(255,255,255,0.4)] ">
+          <Whatsapp
+            number="41796589638"
+            copy="Je veux mon devis rapidement sur "
+            text="Bonjour, je souhaite discuter de mon devis offert."
+          />
+        </div>
       </BgSection>
 
       <section className="w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2 lg:mb-0 mb-12">
@@ -163,33 +158,25 @@ const Page = () => {
         </div>
       </section>
 
-      <section className="bg-[#F6F9FC] w-full h-auto flex flex-col justify-start lg:justify-center lg:h-1/2 lg:min-h-1/2">
+      <section className="p-8  w-full h-screen flex flex-col justify-start lg:justify-center items-center">
         <div
           className="
-            relative
-            flex flex-col
-            gap-4
-            z-10
-            h-auto 
-            p-8 pt-12 lg:px-24
-          text-gray-500
-            w-full"
+            gap-4 p-8 pt-12 lg:px-24 lg:max-w-[940px] h-[640px] z-10 
+            relative flex flex-col text-left justify-center
+           bg-[#F6F9FC] py-24 px-4 rounded-[6px] w-full
+            shadow-[0_18px_36px_-18px_rgba(0,0,0,0.1),0_30px_45px_-30px_rgba(50,50,93,0.25)]
+            "
         >
-          <h1>Je commence aujourd’hui</h1>
-          <p>
-            {" "}
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
-              fill="oklch(72.3% 0.219 149.579)"
-              className="bi bi-asterisk inline mb-1"
-              viewBox="0 0 16 16"
-            >
-              <path d="M8 0a1 1 0 0 1 1 1v5.268l4.562-2.634a1 1 0 1 1 1 1.732L10 8l4.562 2.634a1 1 0 1 1-1 1.732L9 9.732V15a1 1 0 1 1-2 0V9.732l-4.562 2.634a1 1 0 1 1-1-1.732L6 8 1.438 5.366a1 1 0 0 1 1-1.732L7 6.268V1a1 1 0 0 1 1-1" />
-            </svg>{" "}
+          <h1>Je commence aujourd’hui !</h1>
+          <p className="flex items-center gap-2 text-gray-600">
+            {/* LIVE */}
+            <span className="relative flex h-3 w-3">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#25d366] opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-3 w-3 bg-[#25d366]"></span>
+            </span>
             Définissons vos besoins ensemble
           </p>
+
           <ContactForm
             data={data}
             onSubmit={handleSubmit}

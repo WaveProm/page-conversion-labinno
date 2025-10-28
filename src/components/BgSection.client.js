@@ -26,7 +26,12 @@ const BgSectionClient = ({
   return (
     <section
       id={id}
-      className={`relative w-full h-auto lg:min-h-screen flex flex-col justify-start lg:justify-center mb-0 ${className}`}
+      className={`
+        relative
+        w-full
+        lg:min-h-[400px]
+        ${className}
+      `}
     >
       {showBg && bg && (
         <div className="relative w-full h-auto lg:absolute lg:inset-0 lg:h-full z-0">
@@ -48,10 +53,10 @@ const BgSectionClient = ({
               fetchPriority="low"
               loading="lazy"
               alt=""
-              preload="none"
-              className={`${fitClass} w-full h-full max-h-[50vh] md:max-h-[50vh] lg:max-h-2/3`}
+              className={`${fitClass} w-full h-full max-h-[50vh] md:max-h-[50vh] lg:max-h-[66vh]`}
             />
           )}
+
           <div
             className={`absolute inset-0 bg-black lg:block ${overlayclassName}`}
           />
@@ -60,16 +65,17 @@ const BgSectionClient = ({
 
       <div
         className={`
-            relative
-            flex flex-col
-            gap-4
-            z-10
-            h-auto 
-            p-8 pt-12 lg:px-24
+          relative
+          flex flex-col
+          gap-4
+          z-10
+          h-auto 
+          p-8 pt-12 lg:px-24
           text-gray-500
-            ${bg ? "lg:text-white" : ""}
-            w-full lg:max-w-[55%]
-            section-content`}
+          ${bg ? "lg:text-white" : ""}
+          w-full lg:max-w-[55%]
+          section-content
+        `}
       >
         {enhancedChildren}
       </div>

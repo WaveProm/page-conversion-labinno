@@ -35,7 +35,7 @@ const ScrollProgress = () => {
   return (
     <div className="fixed top-0 left-0 z-50 w-full h-[2px] bg-transparent pointer-events-none">
       <div
-        className={`h-full bg-[#d2ba86] transition-opacity duration-300 ease-out ${
+        className={`h-full bg-[#78FAAE] transition-opacity duration-300 ease-out ${
           visible ? "opacity-100" : "opacity-0"
         }`}
         style={{ width: `${scroll}%` }}

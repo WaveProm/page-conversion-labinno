@@ -66,7 +66,8 @@ const RootLayout = ({ children }) => {
     <html lang="fr">
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <Script
+        {/** 
+         *         <Script
           id="consent-default"
           strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
@@ -82,13 +83,17 @@ const RootLayout = ({ children }) => {
     `,
           }}
         />
+        */}
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
           }}
         />
-        <script
+
+        {/**
+         *         <script
           id="gtm"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
@@ -97,6 +102,7 @@ const RootLayout = ({ children }) => {
             `,
           }}
         />
+         */}
       </head>
       <body className="overflow-x-hidden">
         <Ruban />

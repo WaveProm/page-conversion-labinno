@@ -3,6 +3,8 @@
 import { useState, useRef } from "react";
 import { useRouter } from "next/navigation";
 import * as yup from "yup";
+import PhoneInputCHFR from "./PhoneCHFR";
+import FormGuarantee from "./FormGuarantee";
 
 const defaultSchema = yup.object({
   name: yup
@@ -21,10 +23,10 @@ const defaultSchema = yup.object({
   email: yup
     .string()
     .trim()
-    .email("Adresse e-mail invalide")
-    .matches(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i, "Format d’e-mail invalide")
+    .email("Adresse Email invalide")
+    .matches(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/i, "Format d’Email invalide")
     .max(100, "L’e-mail ne doit pas dépasser 100 caractères")
-    .required("E-mail requis"),
+    .required("Email requis"),
 
   message: yup
     .string()
@@ -109,9 +111,7 @@ export default function ContactForm({
 
   return (
     <form onSubmit={handleSubmit} className="max-w-xl space-y-4">
-      <p className="text-[#25d366] mb-2">
-        Zéro engagement | Données protégées | Réponse max. 72H
-      </p>
+      <FormGuarantee />
       {/* honeypot */}
       <input
         ref={honeypotRef}
@@ -142,26 +142,6 @@ export default function ContactForm({
         )}
       </div>
 
-      {/* TÉLÉPHONE */}
-      <div>
-        <label htmlFor="phone"></label>
-        <input
-          id="phone"
-          name="phone"
-          inputMode="tel"
-          value={values.phone}
-          onChange={(e) => setField("phone", e.target.value)}
-          onBlur={validateOnBlur ? () => validateField("phone") : undefined}
-          required
-          disabled={submitting}
-          className="w-full p-2  bg-[#F6F9FC] font-light text-[14px] shadow-[0_0_0_1px_rgba(0,0,0,0.1)] focus:shadow-[0_0_0_1px_rgba(0,0,0,0.2)] transition-shadow duration-300 ease-in"
-          placeholder="Votre téléphone"
-        />
-        {errors.phone && (
-          <small className=" text-sm text-red-400">{errors.phone}</small>
-        )}
-      </div>
-
       {/* EMAIL */}
       <div>
         <label htmlFor="email"></label>
@@ -181,6 +161,9 @@ export default function ContactForm({
         )}
       </div>
 
+      {/* TÉLÉPHONE */}
+      <PhoneInputCHFR />
+
       {/* DESCRIPTION */}
       <div>
         <label htmlFor="message"></label>
@@ -192,7 +175,7 @@ export default function ContactForm({
           onChange={(e) => setField("message", e.target.value)}
           onBlur={validateOnBlur ? () => validateField("message") : undefined}
           disabled={submitting}
-          className="w-full p-2  bg-[#F6F9FC] font-light text-[14px] shadow-[0_0_0_1px_rgba(0,0,0,0.1)] focus:shadow-[0_0_0_1px_rgba(0,0,0,0.2)] transition-shadow duration-300 ease-in"
+          className="w-full p-2 bg-[#F6F9FC] font-light text-[14px] shadow-[0_0_0_1px_rgba(0,0,0,0.1)] focus:shadow-[0_0_0_1px_rgba(0,0,0,0.2)] transition-shadow duration-300 ease-in"
           placeholder="Décrivez votre besoin (optionnel)"
         />
         {errors.message && (
@@ -214,6 +197,7 @@ export default function ContactForm({
           px-[clamp(1rem,5vw,1.5rem)]
           py-[clamp(0.75rem,2vw,1.25rem)]
           text-base
+          rounded-[2px]
           bg-[#78FAAE]
           shadow-[0_6px_12px_rgba(0,0,0,0.10),0_0_0_1px_rgba(0,0,0,0.05)]
           text-gray-800

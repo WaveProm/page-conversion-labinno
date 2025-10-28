@@ -17,6 +17,7 @@ const CTA = ({ type, href, children, className = "" }) => {
           py-[clamp(0.75rem,2vw,1.25rem)]
           my-2
           text-base
+          rounded-[2px]
           bg-[#78FAAE]
           shadow-[0_6px_12px_rgba(0,0,0,0.10),0_0_0_1px_rgba(0,0,0,0.05)]
           text-gray-600        
