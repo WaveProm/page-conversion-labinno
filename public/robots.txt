@@ -5,9 +5,5 @@ Allow: /
 # Host
 Host: https://labinno-construction.ch
 
-# validation pages
-Disallow: /renovation/merci
-Disallow: /salle-de-bains/merci
-
 # Sitemaps
 Sitemap: https://labinno-construction.ch/sitemap.xml
